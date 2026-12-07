@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+gensim
+torch
+transformers
+underthesea
+sentencepiece
+joblib
+matplotlib
+seaborn
+wordcloud
+streamlit
+Pillow
+pytest
