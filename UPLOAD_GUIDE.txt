@@ -1,0 +1,16 @@
+UPLOAD TO GITHUB
+
+1. Download and extract this ZIP on your computer.
+2. Open your GitHub repository and select the main branch.
+3. Choose Add file > Upload files.
+4. Upload the CONTENTS of the extracted folder (not the outer ZIP file).
+5. Review the paths before committing.
+6. Commit with message: Add initial Python project files.
+
+IMPORTANT:
+- This package is a scaffold with TODO placeholders, not a completed implementation.
+- Do not overwrite an existing README.md without reviewing it.
+- If GitHub's web upload does not preserve folders when dragging them, use VS Code
+  or GitHub Desktop to add the extracted files.
+- Existing .gitkeep files can remain temporarily; remove them later if a folder
+  contains real tracked files.
