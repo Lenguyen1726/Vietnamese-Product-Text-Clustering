@@ -42,4 +42,4 @@ streamlit run app/app.py
 - Không commit dữ liệu cá nhân, dữ liệu lớn, model weights hoặc artifacts lớn nếu chưa thống nhất với nhóm. Có thể bàn giao qua Google Drive và ghi rõ phiên bản trong báo cáo.
 
 ## Lưu ý về đánh giá
-Đây là bài toán không giám sát. Các chỉ số nội tại như Compactness, Separation và Silhouette được tính dựa trên cosine distance. Precision@5 chỉ có ý nghĩa khi có định nghĩa relevance/ground truth độc lập; nếu không có, cần báo cáo rõ chỉ số thay thế như Coverage@5 hoặc Cluster-consistency@5, không gọi đó là Precision@5 chuẩn.
+Đây là bài toán không giám sát. Các chỉ số nội tại như Compactness, Separation và Silhouette được tính dựa trên cosine distance. 
