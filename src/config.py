@@ -27,6 +27,8 @@ SEED = 42            # do nhóm đề xuất
 TRAIN_SIZE = 0.70
 DEV_SIZE = 0.15
 TEST_SIZE = 0.15
+RAW_TARGET = 3000    # số bài thô cố định
+CLEAN_TARGET = 2500  # số bài sạch cố định sau lọc
 MIN_WORDS = 20       # mô tả ngắn hơn thì loại
 NEAR_DUP = 0.95      # cosine >= ngưỡng này coi là gần trùng
 

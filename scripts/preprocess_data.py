@@ -1,5 +1,7 @@
 # Làm sạch -> kiểm tra -> tách từ -> chia tập
 import sys
+
+import pandas as pd
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -13,6 +15,13 @@ from src.utils.io import read_csv, save_csv, save_excel, to_output
 df = read_csv(config.RAW_CSV)
 df["clean_text"] = [build_text(n, d) for n, d in zip(df["product_name"], df["description"])]
 clean, removed = validate(df)
+if len(clean) > config.CLEAN_TARGET:  # dư bài sạch: giữ CLEAN_TARGET dòng đầu
+    extra = clean.iloc[config.CLEAN_TARGET:].copy()
+    clean = clean.iloc[:config.CLEAN_TARGET].reset_index(drop=True)
+    extra["reason"] = "dư so với chỉ tiêu"
+    removed = pd.concat([removed, extra], ignore_index=True)
+elif len(clean) < config.CLEAN_TARGET:
+    print(f"CẢNH BÁO: chỉ có {len(clean)}/{config.CLEAN_TARGET} bài sạch, chạy lại collect_data.py để cào thêm.")
 clean["tokens"] = [" ".join(tokenize(t)) for t in clean["clean_text"]]
 splits = split_data(clean)
 
