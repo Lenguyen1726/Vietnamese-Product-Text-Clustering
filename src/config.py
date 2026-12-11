@@ -6,12 +6,11 @@ RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
 ARTIFACT_DIR = ROOT / "artifacts"
 REPORT_DIR = ROOT / "reports"
-OUTPUT_DIR = ROOT / "output"   # thư mục bàn giao của TV1
 
 EDA_DIR = ARTIFACT_DIR / "eda"
 VECTOR_DIR = ARTIFACT_DIR / "vectors"
 VECTORIZER_DIR = ARTIFACT_DIR / "vectorizers"
-for folder in [RAW_DIR, PROCESSED_DIR, EDA_DIR, VECTOR_DIR, VECTORIZER_DIR, REPORT_DIR, OUTPUT_DIR]:
+for folder in [RAW_DIR, PROCESSED_DIR, EDA_DIR, VECTOR_DIR, VECTORIZER_DIR, REPORT_DIR]:
     folder.mkdir(parents=True, exist_ok=True)
 
 RAW_CSV = RAW_DIR / "listings_raw.csv"
