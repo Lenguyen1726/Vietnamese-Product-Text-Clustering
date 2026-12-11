@@ -1,3 +1,13 @@
-"""Starter file. Owner: Theo MODULE được phân công."""
+import sys
+from pathlib import Path
 
-# TODO: Implement this module according to the project plan.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src import config
+from src.utils.io import read_csv, to_output
+from src.vectorization.tfidf import make_tfidf
+
+df = read_csv(config.CLEAN_CSV)
+splits = read_csv(config.SPLITS_CSV)
+assert list(df["listing_id"]) == list(splits["listing_id"]), "Sai thứ tự listing_id"
+df["tokens"] = df["tokens"].fillna("")
+make_tfidf(df, splits)
