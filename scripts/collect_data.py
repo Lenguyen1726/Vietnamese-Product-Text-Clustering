@@ -32,3 +32,4 @@ print(f"Đã lưu {len(df)} dòng trong {time.time() - start:.0f} giây: {config
 to_output(config.RAW_CSV, config.RAW_XLSX, sub="data")
 if len(df) <= 1600:
     sys.exit(f"CHƯA ĐỦ trên 1600 bài thô ({len(df)}). Chạy lại (checkpoint chạy tiếp) hoặc thêm --target 2200")
+print("Đã lưu kết quả vào", config.OUTPUT_DIR)

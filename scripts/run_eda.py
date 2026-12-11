@@ -2,11 +2,12 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import pandas as pd
 from scipy import sparse
 
 from src import config
 from src.analysis.eda import run_eda
-from src.utils.io import read_csv, to_output
+from src.utils.io import read_csv, table_md, to_output
 
 raw = read_csv(config.RAW_CSV)
 clean = read_csv(config.CLEAN_CSV)
@@ -18,9 +19,10 @@ to_output(config.EDA_DIR / "eda_summary.csv", config.EDA_DIR / "missing_values.c
 to_output(config.EDA_DIR)
 
 # Báo cáo TV1 (mục 2.2, tiền xử lý, 3.3) điền số liệu thật -> output/BAO_CAO_TV1.md
-summary = dict(zip(read_csv(config.EDA_DIR / "eda_summary.csv")["chi_so"],
-                   read_csv(config.EDA_DIR / "eda_summary.csv")["gia_tri"]))
-reasons = read_csv(config.EDA_DIR / "removed_reasons.csv")
+table = read_csv(config.EDA_DIR / "eda_summary.csv")
+summary = {k: int(v) if float(v).is_integer() else v for k, v in zip(table["chi_so"], table["gia_tri"])}
+reasons_file = config.EDA_DIR / "removed_reasons.csv"
+reasons = read_csv(reasons_file) if reasons_file.exists() else pd.DataFrame({"ly_do": ["không có"], "so_bai": [0]})
 splits = read_csv(config.SPLITS_CSV)["split"].value_counts()
 shape = sparse.load_npz(config.X_TFIDF).shape if config.X_TFIDF.exists() else ("chưa chạy", "")
 report = (config.ROOT / "docs" / "BAO_CAO_TV1.md").read_text(encoding="utf-8")
@@ -35,7 +37,7 @@ report = report.split("| Chỉ số |")[0] + f"""| Chỉ số | Giá trị | Ngu
 
 Lý do loại bài:
 
-{reasons.to_markdown(index=False) if hasattr(reasons, "to_markdown") else reasons.to_string(index=False)}
+{table_md(reasons)}
 
 TF-IDF dùng unigram và bigram, min_df=2, max_df=0.8, tối đa 20000 đặc trưng, sublinear_tf;
 vocabulary và IDF chỉ fit trên Train rồi transform toàn bộ theo thứ tự trong vector_index.csv.
@@ -45,4 +47,4 @@ Biểu đồ: xem thư mục output/eda/.
 """
 (config.OUTPUT_DIR / "BAO_CAO_TV1.md").write_text(report, encoding="utf-8")
 to_output(config.ROOT / "app" / "app.py", sub="app")
-print("-> output/BAO_CAO_TV1.md")
+print("Đã lưu kết quả vào", config.OUTPUT_DIR)

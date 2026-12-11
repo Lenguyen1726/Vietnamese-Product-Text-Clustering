@@ -13,3 +13,4 @@ df["tokens"] = df["tokens"].fillna("")
 make_tfidf(df, splits)
 
 to_output(config.X_TFIDF, config.VECTORIZER, config.VECTOR_INDEX, sub="vectors")
+print("Đã lưu kết quả vào", config.OUTPUT_DIR)

@@ -27,3 +27,4 @@ if len(clean) <= 1000:
 
 to_output(config.CLEAN_CSV, config.CLEAN_XLSX, config.SPLITS_CSV,
           config.PROCESSED_DIR / "listings_removed.csv", sub="data")
+print("Đã lưu kết quả vào", config.OUTPUT_DIR)
