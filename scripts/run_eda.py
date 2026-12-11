@@ -22,8 +22,26 @@ reasons_file = config.EDA_DIR / "removed_reasons.csv"
 reasons = read_csv(reasons_file) if reasons_file.exists() else pd.DataFrame({"ly_do": ["không có"], "so_bai": [0]})
 splits = read_csv(config.SPLITS_CSV)["split"].value_counts()
 shape = sparse.load_npz(config.X_TFIDF).shape if config.X_TFIDF.exists() else ("chưa chạy", "")
-report = (config.ROOT / "docs" / "BAO_CAO_TV1.md").read_text(encoding="utf-8")
-report = report.split("| Chỉ số |")[0] + f"""| Chỉ số | Giá trị | Nguồn |
+HEADER = """# Phần báo cáo của TV1
+
+## 2.2 Dữ liệu
+Dữ liệu là bài đăng sản phẩm tiếng Việt thu từ Chợ Tốt (chotot.com), thuộc 8 nhóm danh mục đồ điện tử.
+Mỗi bài gồm mã bài (listing_id, dạng "ct" + mã tin), tiêu đề, mô tả, thông số, danh mục và đường dẫn.
+Chương trình lấy danh sách tin theo danh mục (song song), bài nào thiếu mô tả thì gọi thêm trang chi tiết;
+chạy đa luồng, có thử lại khi lỗi và lưu checkpoint. Cào tối thiểu 1700 bài thô rồi mới lọc ở bước tiền xử lý.
+
+## Tiền xử lý
+Chuẩn hóa Unicode NFC, bỏ HTML, liên kết, email, số điện thoại, câu mẫu của sàn; chuẩn hóa khoảng trắng
+và đơn vị đo (ví dụ "1,5 Lít" thành "1.5l"). Loại bài thiếu trường bắt buộc, mô tả dưới 20 từ, trùng mã,
+trùng nội dung, gần trùng (cosine từ 0.95). Tách từ bằng pyvi, tách token bằng NLTK, bỏ stopword.
+Đầu vào mô hình gồm tên và mô tả, không ghép danh mục để tránh lộ nhãn.
+
+## 3.3
+Số liệu lấy từ artifacts/eda/:
+
+"""
+
+report = HEADER + f"""| Chỉ số | Giá trị | Nguồn |
 |---|---|---|
 | Số bài thu / loại / sạch | {summary.get("Số bài thu thập")} / {summary.get("Số bài bị loại")} / {summary.get("Số bài sạch")} | eda_summary.csv |
 | Tỷ lệ thiếu mô tả | {summary.get("Tỷ lệ thiếu mô tả (%)")}% | eda_summary.csv, missing_values.csv |
