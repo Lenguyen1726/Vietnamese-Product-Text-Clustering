@@ -1,4 +1,4 @@
-# Các hàm đọc
+# Các hàm đọc / lưu dữ liệu
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
@@ -48,3 +48,14 @@ def save_excel(sheets, path):
         ws.freeze_panes = "A2"
         ws.auto_filter.ref = ws.dimensions
     wb.save(path)
+
+
+def table_md(df):
+    """Bảng markdown; thiếu thư viện tabulate thì tự viết bảng"""
+    try:
+        return df.to_markdown(index=False)
+    except ImportError:
+        head = "| " + " | ".join(map(str, df.columns)) + " |"
+        line = "|" + "---|" * len(df.columns)
+        rows = ["| " + " | ".join(map(str, r)) + " |" for r in df.itertuples(index=False)]
+        return "\n".join([head, line, *rows])

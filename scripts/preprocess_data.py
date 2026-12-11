@@ -8,7 +8,7 @@ from src.data.split import split_data
 from src.data.validate import validate
 from src.text.cleaning import build_text
 from src.text.tokenization import tokenize
-from src.utils.io import read_csv, save_csv, save_excel, to_output
+from src.utils.io import read_csv, save_csv, save_excel
 
 df = read_csv(config.RAW_CSV)
 df["clean_text"] = [build_text(n, d) for n, d in zip(df["product_name"], df["description"])]
@@ -24,7 +24,3 @@ print(f"Thô {len(df)} | loại {len(removed)} | sạch {len(clean)}")
 print(splits["split"].value_counts())
 if len(clean) <= 1000:
     print("CẢNH BÁO: dữ liệu sạch chưa trên 1000 dòng, hãy cào thêm.")
-
-to_output(config.CLEAN_CSV, config.CLEAN_XLSX, config.SPLITS_CSV,
-          config.PROCESSED_DIR / "listings_removed.csv", sub="data")
-print("Đã lưu kết quả vào", config.OUTPUT_DIR)

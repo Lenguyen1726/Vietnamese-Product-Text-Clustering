@@ -1,4 +1,4 @@
-# python run_all.py   (toàn bộ phần TV1: thu thập -> tiền xử lý -> TF-IDF -> EDA, kết quả chép vào output/)
+# python run_all.py   (toàn bộ phần TV1: thu thập -> tiền xử lý -> TF-IDF -> EDA)
 import subprocess
 import sys
 from pathlib import Path

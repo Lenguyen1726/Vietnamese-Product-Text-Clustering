@@ -7,18 +7,15 @@ from scipy import sparse
 
 from src import config
 from src.analysis.eda import run_eda
-from src.utils.io import read_csv, table_md, to_output
+from src.utils.io import read_csv, table_md
 
 raw = read_csv(config.RAW_CSV)
 clean = read_csv(config.CLEAN_CSV)
 removed = read_csv(config.PROCESSED_DIR / "listings_removed.csv")
 run_eda(raw, clean, removed)
 
-# Bảng tổng quan + thiếu dữ liệu ra thẳng output/, biểu đồ vào output/eda/
-to_output(config.EDA_DIR / "eda_summary.csv", config.EDA_DIR / "missing_values.csv")
-to_output(config.EDA_DIR)
 
-# Báo cáo TV1 (mục 2.2, tiền xử lý, 3.3) điền số liệu thật -> output/BAO_CAO_TV1.md
+# Báo cáo TV1 (mục 2.2, tiền xử lý, 3.3) điền số liệu thật -> reports/BAO_CAO_TV1.md
 table = read_csv(config.EDA_DIR / "eda_summary.csv")
 summary = {k: int(v) if float(v).is_integer() else v for k, v in zip(table["chi_so"], table["gia_tri"])}
 reasons_file = config.EDA_DIR / "removed_reasons.csv"
@@ -43,8 +40,7 @@ TF-IDF dùng unigram và bigram, min_df=2, max_df=0.8, tối đa 20000 đặc tr
 vocabulary và IDF chỉ fit trên Train rồi transform toàn bộ theo thứ tự trong vector_index.csv.
 
 {(config.EDA_DIR / "nhan_xet.md").read_text(encoding="utf-8")}
-Biểu đồ: xem thư mục output/eda/.
+Biểu đồ: xem thư mục artifacts/eda/.
 """
-(config.OUTPUT_DIR / "BAO_CAO_TV1.md").write_text(report, encoding="utf-8")
-to_output(config.ROOT / "app" / "app.py", sub="app")
-print("Đã lưu kết quả vào", config.OUTPUT_DIR)
+(config.REPORT_DIR / "BAO_CAO_TV1.md").write_text(report, encoding="utf-8")
+print("Đã lưu báo cáo:", config.REPORT_DIR / "BAO_CAO_TV1.md")

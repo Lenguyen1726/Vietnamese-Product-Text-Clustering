@@ -1,4 +1,5 @@
 # Thu thập bài đăng sản phẩm tiếng Việt từ API công khai của Chợ Tốt (chotot.com)
+# Đa luồng, dùng lại kết nối, thử lại khi lỗi, lưu checkpoint để chạy tiếp
 import html
 import json
 import re

@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import config
 from src.data import collect
-from src.utils.io import save_csv, save_excel, to_output
+from src.utils.io import save_csv, save_excel
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--check", action="store_true", help="chỉ thử kết nối")
@@ -29,7 +29,5 @@ excel = df[["listing_id", "product_name", "description", "product_details", "cat
 excel.columns = ["Mã bài", "Tên sản phẩm", "Mô tả sản phẩm", "Chi tiết sản phẩm", "Danh mục", "Đường dẫn danh mục", "Link"]
 save_excel({"San pham": excel}, config.RAW_XLSX)
 print(f"Đã lưu {len(df)} dòng trong {time.time() - start:.0f} giây: {config.RAW_CSV}")
-to_output(config.RAW_CSV, config.RAW_XLSX, sub="data")
 if len(df) <= 1600:
     sys.exit(f"CHƯA ĐỦ trên 1600 bài thô ({len(df)}). Chạy lại (checkpoint chạy tiếp) hoặc thêm --target 2200")
-print("Đã lưu kết quả vào", config.OUTPUT_DIR)
