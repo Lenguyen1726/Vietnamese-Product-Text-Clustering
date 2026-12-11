@@ -1,6 +1,4 @@
-# Các hàm đọc / lưu dữ liệu
-import shutil
-
+# Các hàm đọc
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
@@ -50,19 +48,3 @@ def save_excel(sheets, path):
         ws.freeze_panes = "A2"
         ws.auto_filter.ref = ws.dimensions
     wb.save(path)
-
-
-def to_output(*paths, sub=""):
-    """Chép file (hoặc cả thư mục) đầu ra vào output/ để bàn giao"""
-    from src import config
-    dest = config.OUTPUT_DIR / sub
-    dest.mkdir(parents=True, exist_ok=True)
-    for path in paths:
-        if path.is_dir():
-            shutil.copytree(path, dest / path.name, dirs_exist_ok=True)
-        elif path.exists():
-            shutil.copy2(path, dest / path.name)
-        else:
-            print("Thiếu file, bỏ qua:", path)
-            continue
-        print("-> output/" + (f"{sub}/" if sub else "") + path.name)
