@@ -87,18 +87,22 @@ def parse_ad(ad, group):
     }
 
 
-def list_ads(cg, limit):
+def list_ads(cg, limit, start_page=0):
+    """Lấy danh sách bài từ trang start_page; nếu trang đó rỗng thì quay về trang 0"""
     ads, seen = [], set()
-    for page in range(0, 100):
-        data = _get(LIST_URL, {"cg": cg, "limit": PAGE, "o": page * PAGE, "st": "s,k"})
-        items = (data or {}).get("ads") or []
-        new = [a for a in items if a.get("list_id") and a["list_id"] not in seen]
-        if not new:
-            break
-        for a in new:
-            seen.add(a["list_id"])
-        ads += new
-        if len(ads) >= limit:
+    for first in dict.fromkeys([start_page, 0]):  # thử vị trí ngẫu nhiên trước, rỗng thì lùi về đầu
+        for page in range(first, first + 100):
+            data = _get(LIST_URL, {"cg": cg, "limit": PAGE, "o": page * PAGE, "st": "s,k"})
+            items = (data or {}).get("ads") or []
+            new = [a for a in items if a.get("list_id") and a["list_id"] not in seen]
+            if not new:
+                break
+            for a in new:
+                seen.add(a["list_id"])
+            ads += new
+            if len(ads) >= limit:
+                break
+        if ads:
             break
     return ads[:limit]
 
@@ -130,20 +134,34 @@ def check_source():
     return ok
 
 
-def collect(target=1700, workers=8):
-    """Cào đến khi có ít nhất target bài thô. Lọc để sau"""
-    rows = load_checkpoint()
-    print(f"Đã có sẵn {len(rows)} bài trong checkpoint")
-    cats = config.CATEGORIES
+def collect(target=1700, workers=8, resume=False, seed=None):
+    """Cào đến khi có ít nhất target bài thô. Lọc để sau.
+
+    Mặc định mỗi lần chạy là một lần cào MỚI: bỏ checkpoint cũ và bốc bài ở vị trí ngẫu nhiên
+    trong từng danh mục nên mỗi lần ra một tập dữ liệu khác nhau.
+    resume=True: chạy tiếp từ checkpoint cũ (hành vi trước đây).
+    seed: cố định ngẫu nhiên để lặp lại đúng một kết quả (mặc định None = mỗi lần một khác).
+    """
+    rng = random.Random(seed)
+    if resume:
+        rows = load_checkpoint()
+        print(f"Chạy tiếp: đã có sẵn {len(rows)} bài trong checkpoint")
+    else:
+        rows = {}
+        config.CHECKPOINT.write_text("", encoding="utf-8")  # bắt đầu mới, xóa checkpoint cũ
+        print("Cào mới: bỏ qua checkpoint cũ")
+    cats = list(config.CATEGORIES)
     per_category = -(-int(target * 1.15) // len(cats))
     for round_ in range(3):
         if len(rows) >= target:
             break
         todo = []
+        starts = {cg: rng.randint(0, 30) for cg, _ in cats}  # trang bắt đầu ngẫu nhiên cho từng danh mục
         with ThreadPoolExecutor(max_workers=len(cats)) as pool:  # lấy danh sách các danh mục song song
-            for (cg, group), ads in zip(cats, pool.map(lambda c: list_ads(c[0], per_category), cats)):
-                print(f"{group}: {len(ads)} bài")
+            for (cg, group), ads in zip(cats, pool.map(lambda c: list_ads(c[0], per_category, starts[c[0]]), cats)):
+                print(f"{group}: {len(ads)} bài (từ trang {starts[cg]})")
                 todo += [(a, group) for a in ads if "ct" + str(a["list_id"]) not in rows]
+        rng.shuffle(todo)  # trộn thứ tự để checkpoint không phụ thuộc thứ tự danh mục
         print(f"Vòng {round_ + 1}: xử lý {len(todo)} bài...")
         with open(config.CHECKPOINT, "a", encoding="utf-8") as ck, ThreadPoolExecutor(max_workers=workers) as pool:
             futures = [pool.submit(fetch_one, a, g) for a, g in todo]
@@ -160,4 +178,7 @@ def collect(target=1700, workers=8):
         per_category = int(per_category * 1.5)
     if not rows:
         raise RuntimeError("Không lấy được dữ liệu từ Chợ Tốt. Kiểm tra mạng hoặc mã danh mục (--check).")
-    return pd.DataFrame(list(rows.values()))
+    # as_completed trả về theo thứ tự luồng (không cố định) nên phải sắp theo mã bài trước khi trộn,
+    # nhờ vậy cùng seed + cùng dữ liệu nguồn thì thứ tự dòng luôn y hệt
+    df = pd.DataFrame(list(rows.values())).sort_values("listing_id").reset_index(drop=True)
+    return df.sample(frac=1, random_state=seed).reset_index(drop=True)
