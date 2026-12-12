@@ -35,11 +35,11 @@ NEAR_DUP = 0.95      # cosine >= ngưỡng này coi là gần trùng
 # Danh mục Chợ Tốt: (mã cg, tên nhóm). Mã lấy từ tham số cg trên URL chotot.com, kiểm tra bằng --check
 CATEGORIES = [
     (5010, "Điện thoại"),
-    (5020, "Máy tính bảng"),
+    (5020, "Tivi, Âm thanh"),
     (5030, "Laptop"),
-    (5040, "Máy tính để bàn"),
+    (5040, "Máy tính bảng"),
     (5050, "Máy ảnh, máy quay"),
-    (5060, "Tivi, âm thanh"),
-    (5070, "Thiết bị đeo thông minh"),
+    (5060, "Phụ kiện (Màn hình, Chuột...)"),
+    (5070, "Máy tính để bàn"),
     (5080, "Linh kiện máy tính"),
 ]

@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 from src import config
-from src.data.validate import check_missing, normalize
+from src.data.validate import check_missing, fix_category_group, normalize
 from src.utils.io import save_csv
 
 try:
@@ -89,6 +89,7 @@ def eda_text(raw, clean):
 
 
 def run_eda(raw, clean, removed):
+    raw, _ = fix_category_group(raw)  # dữ liệu thô còn nhãn nhóm cũ, sửa để cột "trước" khớp với "sau"
     missing = eda_missing(raw)
     eda_duplicates(raw, removed)
     eda_distribution(raw, clean)

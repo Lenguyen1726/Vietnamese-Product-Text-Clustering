@@ -19,16 +19,14 @@ def check_missing(df):
 def normalize(series):
     return series.fillna("").astype(str).str.lower().str.replace(r"\s+", " ", regex=True).str.strip()
 
-
-# Tên nhóm đúng ứng với từng category thật do Chợ Tốt trả về (category lấy từ API nên đáng tin hơn)
 CATEGORY_TO_GROUP = {
     "điện thoại": "Điện thoại",
     "máy tính bảng": "Máy tính bảng",
     "laptop": "Laptop",
     "máy tính để bàn": "Máy tính để bàn",
     "máy ảnh, máy quay": "Máy ảnh, máy quay",
-    "tivi, âm thanh": "Tivi, âm thanh",
-    "phụ kiện (màn hình, chuột...)": "Thiết bị đeo thông minh",
+    "tivi, âm thanh": "Tivi, Âm thanh",
+    "phụ kiện (màn hình, chuột...)": "Phụ kiện (Màn hình, Chuột...)",
     "linh kiện (ram, card...)": "Linh kiện máy tính",
 }
 

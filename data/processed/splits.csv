@@ -1,44 +1,44 @@
 ﻿listing_id,category_group,split
 ct136340983,Laptop,train
-ct136172420,Máy tính để bàn,test
+ct136172420,Máy tính để bàn,train
 ct133705557,Máy tính để bàn,train
 ct136314682,Linh kiện máy tính,test
 ct136122914,Máy tính để bàn,train
 ct136252933,"Máy ảnh, máy quay",train
 ct136339372,Điện thoại,train
-ct114207555,"Tivi, âm thanh",dev
-ct136286807,"Máy ảnh, máy quay",train
-ct136250572,Máy tính bảng,dev
+ct114207555,"Tivi, Âm thanh",dev
+ct136286807,"Máy ảnh, máy quay",dev
+ct136250572,Máy tính bảng,test
 ct136337833,Linh kiện máy tính,train
-ct136332031,Thiết bị đeo thông minh,train
+ct136332031,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136259176,Máy tính bảng,train
-ct136182611,Máy tính để bàn,train
-ct133875211,Máy tính để bàn,dev
-ct136342755,Laptop,dev
+ct136182611,Máy tính để bàn,dev
+ct133875211,Máy tính để bàn,train
+ct136342755,Laptop,test
 ct136268122,"Máy ảnh, máy quay",train
-ct136281670,"Máy ảnh, máy quay",train
+ct136281670,"Máy ảnh, máy quay",dev
 ct136316046,Linh kiện máy tính,train
 ct136313431,Linh kiện máy tính,train
-ct136327742,Thiết bị đeo thông minh,train
-ct133146352,"Tivi, âm thanh",train
-ct136308137,Thiết bị đeo thông minh,train
+ct136327742,"Phụ kiện (Màn hình, Chuột...)",train
+ct133146352,"Tivi, Âm thanh",train
+ct136308137,"Phụ kiện (Màn hình, Chuột...)",train
 ct136311523,"Máy ảnh, máy quay",train
 ct136313920,"Máy ảnh, máy quay",train
-ct136306863,Linh kiện máy tính,test
+ct136306863,Linh kiện máy tính,dev
 ct136253756,Máy tính bảng,dev
 ct120399385,Điện thoại,dev
-ct136282071,Thiết bị đeo thông minh,test
-ct136308873,Thiết bị đeo thông minh,train
+ct136282071,"Phụ kiện (Màn hình, Chuột...)",train
+ct136308873,"Phụ kiện (Màn hình, Chuột...)",test
 ct136280794,"Máy ảnh, máy quay",dev
-ct136265310,"Máy ảnh, máy quay",train
-ct136227733,"Máy ảnh, máy quay",train
+ct136265310,"Máy ảnh, máy quay",test
+ct136227733,"Máy ảnh, máy quay",test
 ct136247912,"Máy ảnh, máy quay",train
 ct136306138,Linh kiện máy tính,train
 ct136196342,Máy tính để bàn,train
 ct136341925,Điện thoại,test
 ct136242960,"Máy ảnh, máy quay",dev
-ct136277606,Thiết bị đeo thông minh,train
-ct136271910,Máy tính để bàn,train
+ct136277606,"Phụ kiện (Màn hình, Chuột...)",train
+ct136271910,Máy tính để bàn,test
 ct136273365,"Máy ảnh, máy quay",dev
 ct136022484,"Máy ảnh, máy quay",train
 ct136250722,"Máy ảnh, máy quay",test
@@ -46,68 +46,68 @@ ct136342369,Laptop,train
 ct136218391,Điện thoại,train
 ct136341223,Laptop,train
 ct136263070,"Máy ảnh, máy quay",train
-ct136324103,Thiết bị đeo thông minh,test
-ct136331075,Thiết bị đeo thông minh,test
-ct136274578,"Máy ảnh, máy quay",test
-ct136324002,Thiết bị đeo thông minh,dev
+ct136324103,"Phụ kiện (Màn hình, Chuột...)",train
+ct136331075,"Phụ kiện (Màn hình, Chuột...)",test
+ct136274578,"Máy ảnh, máy quay",train
+ct136324002,"Phụ kiện (Màn hình, Chuột...)",train
 ct136263524,"Máy ảnh, máy quay",dev
-ct136330009,Thiết bị đeo thông minh,train
+ct136330009,"Phụ kiện (Màn hình, Chuột...)",test
 ct136224455,Máy tính để bàn,train
-ct136343331,"Tivi, âm thanh",test
+ct136343331,"Tivi, Âm thanh",test
 ct135762435,Linh kiện máy tính,train
-ct136283257,Thiết bị đeo thông minh,dev
+ct136283257,"Phụ kiện (Màn hình, Chuột...)",train
 ct136138593,Máy tính để bàn,train
-ct123817976,Máy tính để bàn,test
+ct123817976,Máy tính để bàn,train
 ct136339735,Điện thoại,dev
-ct136340213,"Tivi, âm thanh",train
+ct136340213,"Tivi, Âm thanh",dev
 ct108930435,Máy tính để bàn,train
-ct136280905,Thiết bị đeo thông minh,test
+ct136280905,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136257771,"Máy ảnh, máy quay",train
-ct136327422,Thiết bị đeo thông minh,train
-ct136339017,Điện thoại,test
+ct136327422,"Phụ kiện (Màn hình, Chuột...)",train
+ct136339017,Điện thoại,dev
 ct136324024,Laptop,train
 ct136301479,Linh kiện máy tính,train
-ct134144594,Thiết bị đeo thông minh,train
-ct136324396,Thiết bị đeo thông minh,dev
+ct134144594,"Phụ kiện (Màn hình, Chuột...)",train
+ct136324396,"Phụ kiện (Màn hình, Chuột...)",train
 ct135987818,Linh kiện máy tính,train
 ct136313568,Linh kiện máy tính,test
-ct136250363,Máy tính bảng,test
-ct136294147,Thiết bị đeo thông minh,train
+ct136250363,Máy tính bảng,train
+ct136294147,"Phụ kiện (Màn hình, Chuột...)",train
 ct136325131,Laptop,train
 ct136324471,Laptop,train
 ct136060807,Máy tính bảng,dev
 ct136340281,Điện thoại,train
-ct136282866,Máy tính bảng,test
+ct136282866,Máy tính bảng,train
 ct136313405,Linh kiện máy tính,train
 ct136329274,Linh kiện máy tính,train
 ct136294741,Máy tính bảng,train
 ct136238466,"Máy ảnh, máy quay",train
-ct136281661,"Máy ảnh, máy quay",train
+ct136281661,"Máy ảnh, máy quay",test
 ct136323713,Laptop,train
-ct136067893,Máy tính để bàn,train
-ct136286337,Thiết bị đeo thông minh,train
-ct136226026,Máy tính để bàn,dev
-ct136300839,Thiết bị đeo thông minh,train
-ct136332923,"Tivi, âm thanh",train
-ct117331762,Laptop,dev
-ct134521757,Máy tính để bàn,dev
+ct136067893,Máy tính để bàn,test
+ct136286337,"Phụ kiện (Màn hình, Chuột...)",train
+ct136226026,Máy tính để bàn,test
+ct136300839,"Phụ kiện (Màn hình, Chuột...)",train
+ct136332923,"Tivi, Âm thanh",dev
+ct117331762,Laptop,test
+ct134521757,Máy tính để bàn,train
 ct136279603,Máy tính bảng,train
-ct136340648,Điện thoại,train
-ct136292227,Thiết bị đeo thông minh,train
-ct135782745,Máy tính bảng,train
+ct136340648,Điện thoại,dev
+ct136292227,"Phụ kiện (Màn hình, Chuột...)",train
+ct135782745,Máy tính bảng,dev
 ct136339142,Điện thoại,train
 ct136249800,"Máy ảnh, máy quay",train
-ct136310327,Máy tính để bàn,dev
+ct136310327,Máy tính để bàn,train
 ct136341236,Điện thoại,train
 ct136341339,Điện thoại,train
-ct136248325,Thiết bị đeo thông minh,train
+ct136248325,"Phụ kiện (Màn hình, Chuột...)",test
 ct136332613,Laptop,train
 ct135831522,Laptop,train
-ct136326760,Thiết bị đeo thông minh,dev
-ct136337827,"Tivi, âm thanh",train
+ct136326760,"Phụ kiện (Màn hình, Chuột...)",train
+ct136337827,"Tivi, Âm thanh",dev
 ct136341732,Laptop,train
 ct136238999,Máy tính bảng,dev
-ct136305512,Thiết bị đeo thông minh,dev
+ct136305512,"Phụ kiện (Màn hình, Chuột...)",train
 ct136333891,Laptop,train
 ct136338525,Điện thoại,test
 ct135422938,Máy tính để bàn,train
@@ -116,297 +116,297 @@ ct136342388,Laptop,test
 ct136340635,Điện thoại,train
 ct136312386,"Máy ảnh, máy quay",train
 ct135241929,Điện thoại,train
-ct136219784,Máy tính để bàn,train
+ct136219784,Máy tính để bàn,dev
 ct136285119,"Máy ảnh, máy quay",train
 ct136322557,Laptop,train
 ct136343302,Laptop,train
-ct136344049,"Tivi, âm thanh",train
-ct131290338,"Tivi, âm thanh",train
-ct136329231,Thiết bị đeo thông minh,train
+ct136344049,"Tivi, Âm thanh",train
+ct131290338,"Tivi, Âm thanh",train
+ct136329231,"Phụ kiện (Màn hình, Chuột...)",train
 ct136337315,Linh kiện máy tính,train
 ct136309201,Linh kiện máy tính,train
 ct136296435,Laptop,train
-ct135946194,"Tivi, âm thanh",dev
+ct135946194,"Tivi, Âm thanh",train
 ct136272645,Máy tính bảng,test
 ct136145487,Máy tính để bàn,train
-ct136298926,Thiết bị đeo thông minh,dev
+ct136298926,"Phụ kiện (Màn hình, Chuột...)",train
 ct136240613,Máy tính bảng,train
 ct136251991,Laptop,train
 ct136278640,Máy tính để bàn,train
 ct136341350,Điện thoại,train
-ct136343215,"Tivi, âm thanh",train
+ct136343215,"Tivi, Âm thanh",test
 ct136245546,"Máy ảnh, máy quay",train
-ct136332221,Thiết bị đeo thông minh,train
+ct136332221,"Phụ kiện (Màn hình, Chuột...)",train
 ct136307704,Linh kiện máy tính,train
-ct136117518,Máy tính để bàn,dev
-ct135908816,"Tivi, âm thanh",dev
+ct136117518,Máy tính để bàn,train
+ct135908816,"Tivi, Âm thanh",test
 ct136181143,Máy tính để bàn,train
 ct136344897,Laptop,train
-ct136341664,Laptop,test
-ct136257590,"Máy ảnh, máy quay",test
-ct136289201,Thiết bị đeo thông minh,test
-ct136260346,"Máy ảnh, máy quay",dev
+ct136341664,Laptop,dev
+ct136257590,"Máy ảnh, máy quay",train
+ct136289201,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136260346,"Máy ảnh, máy quay",train
 ct134363968,Linh kiện máy tính,test
-ct133393669,"Tivi, âm thanh",train
-ct136142437,Laptop,dev
-ct136286449,Thiết bị đeo thông minh,test
-ct136259713,"Máy ảnh, máy quay",dev
-ct136298256,Thiết bị đeo thông minh,train
+ct133393669,"Tivi, Âm thanh",dev
+ct136142437,Laptop,test
+ct136286449,"Phụ kiện (Màn hình, Chuột...)",train
+ct136259713,"Máy ảnh, máy quay",test
+ct136298256,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136244494,"Máy ảnh, máy quay",train
 ct136332737,Laptop,train
-ct136341375,"Tivi, âm thanh",test
+ct136341375,"Tivi, Âm thanh",train
 ct128380693,Laptop,train
-ct136339656,Điện thoại,dev
+ct136339656,Điện thoại,test
 ct136343243,Laptop,train
-ct136292872,Máy tính để bàn,train
+ct136292872,Máy tính để bàn,dev
 ct134998220,Điện thoại,train
-ct136293739,Thiết bị đeo thông minh,dev
+ct136293739,"Phụ kiện (Màn hình, Chuột...)",train
 ct136333037,Laptop,train
 ct136335788,Laptop,train
-ct120958492,"Tivi, âm thanh",train
+ct120958492,"Tivi, Âm thanh",train
 ct136128286,Máy tính để bàn,dev
 ct136311249,"Máy ảnh, máy quay",test
-ct136330146,"Tivi, âm thanh",train
+ct136330146,"Tivi, Âm thanh",train
 ct136312150,Linh kiện máy tính,train
 ct136275673,"Máy ảnh, máy quay",train
-ct136244875,Máy tính bảng,train
+ct136244875,Máy tính bảng,test
 ct136318859,Linh kiện máy tính,train
 ct136342112,Điện thoại,train
 ct136204108,Máy tính để bàn,train
 ct131794443,Laptop,test
-ct135125028,"Tivi, âm thanh",train
-ct136236683,Máy tính bảng,train
-ct136327321,"Tivi, âm thanh",train
-ct91938163,"Tivi, âm thanh",train
+ct135125028,"Tivi, Âm thanh",train
+ct136236683,Máy tính bảng,dev
+ct136327321,"Tivi, Âm thanh",train
+ct91938163,"Tivi, Âm thanh",train
 ct136298708,Máy tính để bàn,train
 ct136340503,Laptop,train
-ct136178954,Máy tính để bàn,test
+ct136178954,Máy tính để bàn,dev
 ct136279782,Máy tính bảng,train
-ct136300755,Thiết bị đeo thông minh,train
+ct136300755,"Phụ kiện (Màn hình, Chuột...)",train
 ct116874533,Điện thoại,train
 ct136283299,"Máy ảnh, máy quay",train
 ct136309647,Máy tính để bàn,train
 ct136272799,Máy tính bảng,train
-ct136323888,Thiết bị đeo thông minh,train
-ct136327357,Thiết bị đeo thông minh,test
+ct136323888,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136327357,"Phụ kiện (Màn hình, Chuột...)",train
 ct136283334,Máy tính để bàn,train
 ct136327290,Linh kiện máy tính,train
-ct135853591,Máy tính bảng,train
+ct135853591,Máy tính bảng,test
 ct136344913,Laptop,train
 ct136337314,Linh kiện máy tính,train
-ct136305058,Thiết bị đeo thông minh,test
+ct136305058,"Phụ kiện (Màn hình, Chuột...)",test
 ct136266492,Máy tính bảng,train
 ct136273579,Máy tính bảng,train
 ct136241117,Máy tính bảng,train
-ct136219208,Máy tính để bàn,train
-ct136337501,"Tivi, âm thanh",test
+ct136219208,Máy tính để bàn,test
+ct136337501,"Tivi, Âm thanh",train
 ct129506287,"Máy ảnh, máy quay",train
 ct136318608,Linh kiện máy tính,train
-ct136296822,Thiết bị đeo thông minh,train
+ct136296822,"Phụ kiện (Màn hình, Chuột...)",train
 ct136256100,"Máy ảnh, máy quay",train
-ct136270182,"Máy ảnh, máy quay",train
+ct136270182,"Máy ảnh, máy quay",test
 ct136331385,Linh kiện máy tính,dev
 ct136326820,Linh kiện máy tính,test
 ct136287051,"Máy ảnh, máy quay",train
 ct136068499,Máy tính để bàn,train
-ct136294163,Máy tính để bàn,train
+ct136294163,Máy tính để bàn,test
 ct136290389,Máy tính để bàn,train
 ct135700303,Điện thoại,train
 ct134556239,Điện thoại,train
 ct136332799,Laptop,train
-ct136283340,"Máy ảnh, máy quay",dev
+ct136283340,"Máy ảnh, máy quay",test
 ct136342043,Điện thoại,train
-ct136341552,"Tivi, âm thanh",train
+ct136341552,"Tivi, Âm thanh",train
 ct136309463,Linh kiện máy tính,train
 ct136278467,"Máy ảnh, máy quay",train
 ct136276043,"Máy ảnh, máy quay",train
 ct136310832,Linh kiện máy tính,train
-ct136268611,"Máy ảnh, máy quay",dev
-ct136185487,Máy tính để bàn,train
+ct136268611,"Máy ảnh, máy quay",train
+ct136185487,Máy tính để bàn,dev
 ct136332933,Laptop,train
 ct118652300,Điện thoại,test
-ct136316293,"Máy ảnh, máy quay",train
+ct136316293,"Máy ảnh, máy quay",test
 ct136317310,Linh kiện máy tính,train
 ct136335257,Laptop,dev
 ct136310176,Linh kiện máy tính,train
 ct136230409,Máy tính bảng,train
 ct136334006,Linh kiện máy tính,train
-ct136298951,Thiết bị đeo thông minh,train
+ct136298951,"Phụ kiện (Màn hình, Chuột...)",test
 ct136197355,Máy tính để bàn,train
 ct135979589,Điện thoại,train
-ct136286560,Thiết bị đeo thông minh,train
+ct136286560,"Phụ kiện (Màn hình, Chuột...)",train
 ct135897082,Điện thoại,train
-ct136327089,"Tivi, âm thanh",train
-ct136307009,Thiết bị đeo thông minh,train
-ct128152538,"Tivi, âm thanh",train
-ct136263856,"Máy ảnh, máy quay",train
-ct135629908,Thiết bị đeo thông minh,train
-ct136341748,"Tivi, âm thanh",dev
+ct136327089,"Tivi, Âm thanh",train
+ct136307009,"Phụ kiện (Màn hình, Chuột...)",train
+ct128152538,"Tivi, Âm thanh",train
+ct136263856,"Máy ảnh, máy quay",test
+ct135629908,"Phụ kiện (Màn hình, Chuột...)",train
+ct136341748,"Tivi, Âm thanh",test
 ct129773001,Linh kiện máy tính,dev
 ct136254130,"Máy ảnh, máy quay",dev
-ct136324594,Thiết bị đeo thông minh,dev
+ct136324594,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136288717,"Máy ảnh, máy quay",train
 ct136257366,Laptop,train
 ct136324540,Laptop,dev
 ct135124775,Laptop,train
-ct136204381,Máy tính để bàn,test
-ct136330236,Thiết bị đeo thông minh,train
-ct136332771,"Tivi, âm thanh",train
+ct136204381,Máy tính để bàn,train
+ct136330236,"Phụ kiện (Màn hình, Chuột...)",train
+ct136332771,"Tivi, Âm thanh",train
 ct136276331,Máy tính để bàn,train
 ct136303443,Linh kiện máy tính,train
-ct136325111,Thiết bị đeo thông minh,dev
-ct136336867,"Tivi, âm thanh",train
-ct133790939,"Máy ảnh, máy quay",test
+ct136325111,"Phụ kiện (Màn hình, Chuột...)",train
+ct136336867,"Tivi, Âm thanh",train
+ct133790939,"Máy ảnh, máy quay",train
 ct136242531,"Máy ảnh, máy quay",train
-ct136152071,Máy tính để bàn,train
-ct136180928,Máy tính để bàn,test
-ct125811578,"Tivi, âm thanh",test
+ct136152071,Máy tính để bàn,dev
+ct136180928,Máy tính để bàn,train
+ct125811578,"Tivi, Âm thanh",dev
 ct136332327,Laptop,train
-ct136281560,"Máy ảnh, máy quay",test
+ct136281560,"Máy ảnh, máy quay",train
 ct136276653,Máy tính bảng,train
-ct136273984,"Máy ảnh, máy quay",dev
-ct136333305,"Tivi, âm thanh",train
-ct136337856,"Tivi, âm thanh",train
+ct136273984,"Máy ảnh, máy quay",train
+ct136333305,"Tivi, Âm thanh",test
+ct136337856,"Tivi, Âm thanh",train
 ct136326544,Linh kiện máy tính,train
 ct136323895,"Máy ảnh, máy quay",train
-ct136109229,Máy tính để bàn,test
+ct136109229,Máy tính để bàn,dev
 ct136340939,Điện thoại,train
 ct136326455,Linh kiện máy tính,train
 ct136304905,Laptop,train
 ct136309290,Linh kiện máy tính,dev
 ct136299914,Linh kiện máy tính,dev
-ct136216262,Máy tính để bàn,train
+ct136216262,Máy tính để bàn,test
 ct136292547,Máy tính để bàn,train
-ct136203382,"Tivi, âm thanh",train
-ct136214322,Máy tính để bàn,test
+ct136203382,"Tivi, Âm thanh",train
+ct136214322,Máy tính để bàn,train
 ct136335447,Laptop,train
 ct136345565,Laptop,train
-ct136288178,Thiết bị đeo thông minh,train
-ct136334178,"Tivi, âm thanh",train
+ct136288178,"Phụ kiện (Màn hình, Chuột...)",train
+ct136334178,"Tivi, Âm thanh",train
 ct136276809,"Máy ảnh, máy quay",train
 ct136242607,"Máy ảnh, máy quay",train
-ct136329348,"Tivi, âm thanh",train
-ct136332123,"Tivi, âm thanh",train
+ct136329348,"Tivi, Âm thanh",train
+ct136332123,"Tivi, Âm thanh",dev
 ct136165744,Máy tính để bàn,train
-ct136286953,"Máy ảnh, máy quay",train
-ct136341250,Laptop,test
-ct136299084,Thiết bị đeo thông minh,train
-ct136322421,Thiết bị đeo thông minh,train
-ct134760812,"Tivi, âm thanh",train
-ct136292515,Máy tính bảng,test
+ct136286953,"Máy ảnh, máy quay",dev
+ct136341250,Laptop,dev
+ct136299084,"Phụ kiện (Màn hình, Chuột...)",train
+ct136322421,"Phụ kiện (Màn hình, Chuột...)",test
+ct134760812,"Tivi, Âm thanh",train
+ct136292515,Máy tính bảng,train
 ct134620882,Laptop,train
 ct136343634,Laptop,train
 ct136311369,Máy tính để bàn,train
-ct136281106,Thiết bị đeo thông minh,train
+ct136281106,"Phụ kiện (Màn hình, Chuột...)",train
 ct136249090,"Máy ảnh, máy quay",train
 ct136331910,Điện thoại,train
-ct136329489,Thiết bị đeo thông minh,dev
+ct136329489,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136299686,Linh kiện máy tính,train
-ct136133612,"Tivi, âm thanh",train
+ct136133612,"Tivi, Âm thanh",dev
 ct136341168,Điện thoại,train
-ct136324564,Laptop,test
-ct136197501,Máy tính để bàn,train
+ct136324564,Laptop,dev
+ct136197501,Máy tính để bàn,dev
 ct136310790,Laptop,train
 ct136228118,Máy tính bảng,train
 ct135770304,Máy tính bảng,train
-ct136260067,"Máy ảnh, máy quay",train
+ct136260067,"Máy ảnh, máy quay",test
 ct136340646,Điện thoại,train
-ct136142118,Máy tính để bàn,train
-ct136288801,"Máy ảnh, máy quay",train
-ct136302961,Máy tính để bàn,test
-ct136298618,Thiết bị đeo thông minh,train
+ct136142118,Máy tính để bàn,dev
+ct136288801,"Máy ảnh, máy quay",dev
+ct136302961,Máy tính để bàn,train
+ct136298618,"Phụ kiện (Màn hình, Chuột...)",test
 ct136321340,Linh kiện máy tính,train
 ct135770077,Điện thoại,test
 ct136300003,Linh kiện máy tính,train
-ct136340859,Điện thoại,train
+ct136340859,Điện thoại,dev
 ct136311814,Máy tính để bàn,train
-ct135434130,"Tivi, âm thanh",test
+ct135434130,"Tivi, Âm thanh",dev
 ct136343257,Laptop,train
 ct136332865,Linh kiện máy tính,train
 ct136330457,Laptop,train
 ct136340475,Điện thoại,dev
-ct136275381,"Máy ảnh, máy quay",test
-ct136309075,Thiết bị đeo thông minh,train
+ct136275381,"Máy ảnh, máy quay",dev
+ct136309075,"Phụ kiện (Màn hình, Chuột...)",test
 ct136162458,Máy tính để bàn,train
-ct134249967,Máy tính bảng,test
-ct136291087,Laptop,dev
-ct136338300,"Tivi, âm thanh",train
-ct136342370,Laptop,dev
-ct136291484,Máy tính bảng,test
+ct134249967,Máy tính bảng,train
+ct136291087,Laptop,test
+ct136338300,"Tivi, Âm thanh",train
+ct136342370,Laptop,test
+ct136291484,Máy tính bảng,train
 ct134027421,Điện thoại,train
 ct136162022,Máy tính bảng,train
-ct128972250,Laptop,test
+ct128972250,Laptop,dev
 ct136313312,"Máy ảnh, máy quay",train
-ct136242448,"Máy ảnh, máy quay",test
+ct136242448,"Máy ảnh, máy quay",train
 ct136339210,Điện thoại,train
 ct136259442,Máy tính bảng,train
 ct136309646,"Máy ảnh, máy quay",train
 ct136285118,Máy tính bảng,test
-ct136336235,"Tivi, âm thanh",train
+ct136336235,"Tivi, Âm thanh",train
 ct136142037,Máy tính để bàn,train
 ct126290941,Máy tính bảng,train
-ct136285082,Thiết bị đeo thông minh,train
-ct136283463,Điện thoại,test
-ct131641218,Thiết bị đeo thông minh,test
+ct136285082,"Phụ kiện (Màn hình, Chuột...)",train
+ct136283463,Điện thoại,train
+ct131641218,"Phụ kiện (Màn hình, Chuột...)",train
 ct136311968,Linh kiện máy tính,dev
-ct136282774,"Máy ảnh, máy quay",test
+ct136282774,"Máy ảnh, máy quay",dev
 ct136314714,Linh kiện máy tính,train
-ct136336499,"Tivi, âm thanh",train
-ct136277584,Thiết bị đeo thông minh,train
-ct136295400,Thiết bị đeo thông minh,train
+ct136336499,"Tivi, Âm thanh",train
+ct136277584,"Phụ kiện (Màn hình, Chuột...)",train
+ct136295400,"Phụ kiện (Màn hình, Chuột...)",train
 ct136281724,"Máy ảnh, máy quay",train
-ct136299886,Laptop,test
-ct136278223,Máy tính bảng,dev
-ct136282785,"Máy ảnh, máy quay",test
-ct136329290,Thiết bị đeo thông minh,train
-ct136332819,"Tivi, âm thanh",train
+ct136299886,Laptop,dev
+ct136278223,Máy tính bảng,train
+ct136282785,"Máy ảnh, máy quay",train
+ct136329290,"Phụ kiện (Màn hình, Chuột...)",test
+ct136332819,"Tivi, Âm thanh",dev
 ct136310001,"Máy ảnh, máy quay",train
 ct136340092,Linh kiện máy tính,train
-ct136283625,Thiết bị đeo thông minh,test
-ct136286165,Thiết bị đeo thông minh,train
-ct136246595,Máy tính bảng,dev
+ct136283625,"Phụ kiện (Màn hình, Chuột...)",train
+ct136286165,"Phụ kiện (Màn hình, Chuột...)",train
+ct136246595,Máy tính bảng,train
 ct136199180,Máy tính để bàn,train
-ct136341902,Điện thoại,test
+ct136341902,Điện thoại,dev
 ct136339138,Điện thoại,train
 ct136259875,"Máy ảnh, máy quay",train
 ct136327657,Laptop,train
 ct136299921,Điện thoại,dev
-ct136341745,"Tivi, âm thanh",train
+ct136341745,"Tivi, Âm thanh",train
 ct136303824,Linh kiện máy tính,train
 ct136340219,Điện thoại,train
-ct134819240,Laptop,test
+ct134819240,Laptop,dev
 ct136316802,Linh kiện máy tính,train
 ct136197603,Máy tính để bàn,train
-ct136307699,Thiết bị đeo thông minh,train
-ct136272290,"Máy ảnh, máy quay",test
+ct136307699,"Phụ kiện (Màn hình, Chuột...)",train
+ct136272290,"Máy ảnh, máy quay",train
 ct136320153,"Máy ảnh, máy quay",train
-ct136059261,Laptop,dev
+ct136059261,Laptop,test
 ct136323975,Laptop,dev
 ct136321890,Laptop,train
-ct136303660,Thiết bị đeo thông minh,train
+ct136303660,"Phụ kiện (Màn hình, Chuột...)",train
 ct136320281,Linh kiện máy tính,train
-ct136280401,Thiết bị đeo thông minh,test
-ct135787909,Máy tính bảng,dev
+ct136280401,"Phụ kiện (Màn hình, Chuột...)",train
+ct135787909,Máy tính bảng,train
 ct135752814,Máy tính bảng,test
 ct136308515,Máy tính để bàn,train
-ct136330367,"Tivi, âm thanh",train
+ct136330367,"Tivi, Âm thanh",train
 ct132151147,"Máy ảnh, máy quay",train
-ct136237554,"Máy ảnh, máy quay",train
-ct136334848,"Tivi, âm thanh",train
-ct136280056,Thiết bị đeo thông minh,train
-ct114954260,Thiết bị đeo thông minh,test
+ct136237554,"Máy ảnh, máy quay",dev
+ct136334848,"Tivi, Âm thanh",train
+ct136280056,"Phụ kiện (Màn hình, Chuột...)",dev
+ct114954260,"Phụ kiện (Màn hình, Chuột...)",train
 ct136341000,Điện thoại,train
-ct136330161,"Tivi, âm thanh",train
+ct136330161,"Tivi, Âm thanh",train
 ct136308619,Linh kiện máy tính,train
-ct135197982,"Tivi, âm thanh",train
+ct135197982,"Tivi, Âm thanh",train
 ct136267440,"Máy ảnh, máy quay",train
 ct136234037,Máy tính bảng,train
 ct127949089,Điện thoại,train
 ct126720144,Máy tính để bàn,train
-ct136253123,Máy tính bảng,train
-ct136274454,"Máy ảnh, máy quay",test
-ct136339870,"Tivi, âm thanh",train
-ct136339137,Điện thoại,test
+ct136253123,Máy tính bảng,test
+ct136274454,"Máy ảnh, máy quay",train
+ct136339870,"Tivi, Âm thanh",train
+ct136339137,Điện thoại,train
 ct132956049,Laptop,train
 ct136283332,"Máy ảnh, máy quay",train
 ct136324254,Linh kiện máy tính,train
@@ -415,238 +415,238 @@ ct136132872,Máy tính để bàn,train
 ct119790805,Điện thoại,train
 ct136322547,Laptop,test
 ct136236792,"Máy ảnh, máy quay",train
-ct134297578,Máy tính để bàn,train
+ct134297578,Máy tính để bàn,test
 ct136278722,"Máy ảnh, máy quay",train
-ct136299564,Thiết bị đeo thông minh,train
-ct136328387,Linh kiện máy tính,dev
+ct136299564,"Phụ kiện (Màn hình, Chuột...)",train
+ct136328387,Linh kiện máy tính,test
 ct135263629,Laptop,train
 ct136345464,Laptop,train
-ct136300627,Thiết bị đeo thông minh,train
-ct136247709,"Máy ảnh, máy quay",dev
-ct136339927,Laptop,dev
+ct136300627,"Phụ kiện (Màn hình, Chuột...)",train
+ct136247709,"Máy ảnh, máy quay",train
+ct136339927,Laptop,test
 ct136204906,Máy tính để bàn,train
 ct129679691,Laptop,dev
 ct136343880,Laptop,train
-ct136223735,Máy tính để bàn,train
-ct133732035,"Tivi, âm thanh",train
-ct136322068,Laptop,test
-ct136331058,"Tivi, âm thanh",train
-ct136269085,Máy tính bảng,train
-ct136295964,Thiết bị đeo thông minh,train
-ct136339346,"Tivi, âm thanh",test
-ct134940968,Điện thoại,train
-ct135954264,Thiết bị đeo thông minh,dev
+ct136223735,Máy tính để bàn,test
+ct133732035,"Tivi, Âm thanh",test
+ct136322068,Laptop,dev
+ct136331058,"Tivi, Âm thanh",train
+ct136269085,Máy tính bảng,dev
+ct136295964,"Phụ kiện (Màn hình, Chuột...)",train
+ct136339346,"Tivi, Âm thanh",train
+ct134940968,Điện thoại,dev
+ct135954264,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136276942,Laptop,train
 ct136238091,Laptop,train
-ct136279374,Thiết bị đeo thông minh,train
-ct136029469,Máy tính để bàn,train
-ct128670474,Máy tính bảng,dev
+ct136279374,"Phụ kiện (Màn hình, Chuột...)",train
+ct136029469,Máy tính để bàn,dev
+ct128670474,Máy tính bảng,train
 ct136339718,Điện thoại,train
 ct135687167,Máy tính để bàn,dev
 ct136340760,Điện thoại,train
-ct136063738,Máy tính bảng,train
+ct136063738,Máy tính bảng,test
 ct135935750,Laptop,train
-ct136343832,"Tivi, âm thanh",dev
+ct136343832,"Tivi, Âm thanh",train
 ct136269510,"Máy ảnh, máy quay",train
 ct136184610,Máy tính để bàn,train
-ct134697111,Máy tính để bàn,test
-ct136329692,"Tivi, âm thanh",train
-ct136141245,Máy tính để bàn,test
-ct136323795,"Máy ảnh, máy quay",train
+ct134697111,Máy tính để bàn,train
+ct136329692,"Tivi, Âm thanh",test
+ct136141245,Máy tính để bàn,train
+ct136323795,"Máy ảnh, máy quay",test
 ct136121274,Máy tính để bàn,train
 ct136312433,Linh kiện máy tính,dev
 ct136172287,Laptop,train
 ct136145879,Máy tính để bàn,train
-ct136273738,"Máy ảnh, máy quay",train
+ct136273738,"Máy ảnh, máy quay",dev
 ct136240819,"Máy ảnh, máy quay",train
-ct132778337,"Tivi, âm thanh",train
+ct132778337,"Tivi, Âm thanh",dev
 ct116789626,Máy tính để bàn,train
-ct135805269,Máy tính để bàn,test
+ct135805269,Máy tính để bàn,train
 ct117794825,Máy tính để bàn,train
-ct136331657,"Tivi, âm thanh",train
+ct136331657,"Tivi, Âm thanh",train
 ct136256303,Máy tính bảng,train
 ct136327015,Linh kiện máy tính,train
-ct136299925,"Tivi, âm thanh",dev
-ct136238030,Máy tính bảng,train
+ct136299925,"Tivi, Âm thanh",test
+ct136238030,Máy tính bảng,dev
 ct136333403,Laptop,train
-ct136299581,Thiết bị đeo thông minh,train
+ct136299581,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136338343,Linh kiện máy tính,train
 ct136276369,Máy tính bảng,train
-ct136283478,Thiết bị đeo thông minh,train
+ct136283478,"Phụ kiện (Màn hình, Chuột...)",train
 ct136235193,Máy tính bảng,train
 ct136129485,Laptop,train
-ct135945394,"Tivi, âm thanh",test
-ct133618448,"Tivi, âm thanh",train
+ct135945394,"Tivi, Âm thanh",train
+ct133618448,"Tivi, Âm thanh",dev
 ct136225319,Máy tính bảng,train
-ct136341862,"Tivi, âm thanh",train
-ct136288082,Máy tính bảng,test
-ct136311858,"Máy ảnh, máy quay",train
-ct135855490,Điện thoại,train
+ct136341862,"Tivi, Âm thanh",train
+ct136288082,Máy tính bảng,train
+ct136311858,"Máy ảnh, máy quay",dev
+ct135855490,Điện thoại,test
 ct136340387,Điện thoại,train
 ct134890518,Laptop,dev
 ct136270644,"Máy ảnh, máy quay",train
 ct136337500,Linh kiện máy tính,train
-ct136330579,"Tivi, âm thanh",train
+ct136330579,"Tivi, Âm thanh",train
 ct136259169,Máy tính bảng,test
 ct106037856,Laptop,train
 ct136341022,Laptop,train
-ct136112861,Máy tính để bàn,dev
-ct136253162,"Máy ảnh, máy quay",dev
+ct136112861,Máy tính để bàn,train
+ct136253162,"Máy ảnh, máy quay",train
 ct136306762,Linh kiện máy tính,train
-ct136336906,"Tivi, âm thanh",train
-ct136293699,Thiết bị đeo thông minh,train
+ct136336906,"Tivi, Âm thanh",train
+ct136293699,"Phụ kiện (Màn hình, Chuột...)",train
 ct136159797,Máy tính để bàn,train
-ct136316729,"Máy ảnh, máy quay",dev
+ct136316729,"Máy ảnh, máy quay",test
 ct136307705,Linh kiện máy tính,test
 ct136205209,Máy tính để bàn,train
-ct133818718,"Tivi, âm thanh",train
+ct133818718,"Tivi, Âm thanh",test
 ct136158399,Máy tính để bàn,train
-ct131038248,"Tivi, âm thanh",test
+ct131038248,"Tivi, Âm thanh",train
 ct136331556,Laptop,train
-ct136332919,"Tivi, âm thanh",train
+ct136332919,"Tivi, Âm thanh",train
 ct136218022,Laptop,train
-ct135196739,Điện thoại,dev
+ct135196739,Điện thoại,test
 ct136333888,Linh kiện máy tính,dev
 ct136292714,Máy tính bảng,train
 ct136294622,Máy tính để bàn,train
-ct136319155,"Máy ảnh, máy quay",test
+ct136319155,"Máy ảnh, máy quay",dev
 ct136109111,Máy tính để bàn,dev
-ct136256038,Máy tính bảng,train
+ct136256038,Máy tính bảng,dev
 ct136103658,Điện thoại,train
-ct136332952,"Tivi, âm thanh",train
+ct136332952,"Tivi, Âm thanh",train
 ct136340277,Điện thoại,train
 ct136304708,Máy tính để bàn,train
 ct136327519,Linh kiện máy tính,train
-ct136321620,Thiết bị đeo thông minh,train
+ct136321620,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136295511,Máy tính bảng,train
-ct136333422,Thiết bị đeo thông minh,train
+ct136333422,"Phụ kiện (Màn hình, Chuột...)",train
 ct136272279,"Máy ảnh, máy quay",train
 ct136321699,"Máy ảnh, máy quay",train
-ct136309017,"Máy ảnh, máy quay",train
-ct136331103,"Tivi, âm thanh",test
-ct136310619,"Tivi, âm thanh",train
-ct135625567,"Máy ảnh, máy quay",dev
-ct136138139,Máy tính để bàn,test
-ct136319213,"Máy ảnh, máy quay",train
-ct136329983,"Tivi, âm thanh",dev
-ct136335605,"Tivi, âm thanh",train
-ct136212129,Máy tính để bàn,train
+ct136309017,"Máy ảnh, máy quay",test
+ct136331103,"Tivi, Âm thanh",test
+ct136310619,"Tivi, Âm thanh",train
+ct135625567,"Máy ảnh, máy quay",train
+ct136138139,Máy tính để bàn,train
+ct136319213,"Máy ảnh, máy quay",dev
+ct136329983,"Tivi, Âm thanh",test
+ct136335605,"Tivi, Âm thanh",train
+ct136212129,Máy tính để bàn,dev
 ct136327617,Laptop,train
-ct136279723,Thiết bị đeo thông minh,train
-ct136279326,Máy tính để bàn,test
-ct136238936,"Máy ảnh, máy quay",train
-ct136249722,"Máy ảnh, máy quay",dev
-ct136339025,"Tivi, âm thanh",train
+ct136279723,"Phụ kiện (Màn hình, Chuột...)",train
+ct136279326,Máy tính để bàn,train
+ct136238936,"Máy ảnh, máy quay",dev
+ct136249722,"Máy ảnh, máy quay",train
+ct136339025,"Tivi, Âm thanh",train
 ct136328538,Laptop,train
 ct136288702,"Máy ảnh, máy quay",train
-ct136262842,Máy tính bảng,dev
-ct136303794,Thiết bị đeo thông minh,test
-ct136169259,Máy tính để bàn,train
+ct136262842,Máy tính bảng,train
+ct136303794,"Phụ kiện (Màn hình, Chuột...)",test
+ct136169259,Máy tính để bàn,dev
 ct136340129,Điện thoại,train
 ct136338915,Điện thoại,train
 ct136342694,Laptop,train
 ct136321544,Linh kiện máy tính,train
 ct136241067,"Máy ảnh, máy quay",train
-ct136329430,Thiết bị đeo thông minh,train
+ct136329430,"Phụ kiện (Màn hình, Chuột...)",train
 ct136340746,Điện thoại,train
 ct135731256,Máy tính để bàn,train
 ct136328518,Laptop,train
-ct136128942,Máy tính để bàn,train
+ct136128942,Máy tính để bàn,test
 ct136279588,Máy tính bảng,train
-ct136304545,Thiết bị đeo thông minh,train
-ct136137402,Máy tính để bàn,train
-ct116704092,Điện thoại,test
-ct136322174,Thiết bị đeo thông minh,test
+ct136304545,"Phụ kiện (Màn hình, Chuột...)",train
+ct136137402,Máy tính để bàn,test
+ct116704092,Điện thoại,dev
+ct136322174,"Phụ kiện (Màn hình, Chuột...)",train
 ct129097167,Laptop,test
-ct136249168,"Máy ảnh, máy quay",train
+ct136249168,"Máy ảnh, máy quay",test
 ct136227025,Máy tính để bàn,train
 ct136320869,Linh kiện máy tính,train
 ct136340230,Laptop,train
-ct136294848,Máy tính để bàn,test
+ct136294848,Máy tính để bàn,train
 ct136241198,"Máy ảnh, máy quay",train
 ct136313760,"Máy ảnh, máy quay",train
 ct136318495,"Máy ảnh, máy quay",train
 ct136325072,Laptop,train
-ct136341374,"Tivi, âm thanh",dev
+ct136341374,"Tivi, Âm thanh",train
 ct136274377,Điện thoại,train
 ct136306661,Linh kiện máy tính,test
 ct135196741,Điện thoại,train
-ct131346233,"Tivi, âm thanh",test
+ct131346233,"Tivi, Âm thanh",train
 ct136160238,Máy tính để bàn,train
 ct136307431,Linh kiện máy tính,train
-ct136327370,Thiết bị đeo thông minh,test
-ct136294973,"Tivi, âm thanh",train
-ct136267597,Máy tính bảng,dev
+ct136327370,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136294973,"Tivi, Âm thanh",train
+ct136267597,Máy tính bảng,train
 ct136343552,Laptop,train
-ct136133376,Máy tính để bàn,test
+ct136133376,Máy tính để bàn,train
 ct136283887,Máy tính bảng,train
 ct136117681,Máy tính để bàn,train
-ct136289319,Thiết bị đeo thông minh,train
-ct135024999,"Tivi, âm thanh",train
-ct136243034,"Máy ảnh, máy quay",train
-ct136296092,Máy tính bảng,test
-ct136278697,Máy tính bảng,test
-ct136323522,Thiết bị đeo thông minh,train
+ct136289319,"Phụ kiện (Màn hình, Chuột...)",train
+ct135024999,"Tivi, Âm thanh",train
+ct136243034,"Máy ảnh, máy quay",dev
+ct136296092,Máy tính bảng,train
+ct136278697,Máy tính bảng,train
+ct136323522,"Phụ kiện (Màn hình, Chuột...)",train
 ct136340159,Điện thoại,train
 ct135912514,Máy tính bảng,train
-ct136302214,Thiết bị đeo thông minh,dev
+ct136302214,"Phụ kiện (Màn hình, Chuột...)",train
 ct136334715,Laptop,train
 ct136342167,Điện thoại,train
 ct136326672,Linh kiện máy tính,test
 ct136119172,Máy tính để bàn,train
 ct136330968,Laptop,train
-ct136327374,Thiết bị đeo thông minh,test
-ct133462414,Máy tính để bàn,test
-ct136267975,"Máy ảnh, máy quay",train
+ct136327374,"Phụ kiện (Màn hình, Chuột...)",test
+ct133462414,Máy tính để bàn,train
+ct136267975,"Máy ảnh, máy quay",test
 ct136334874,Linh kiện máy tính,train
-ct136303984,"Tivi, âm thanh",test
+ct136303984,"Tivi, Âm thanh",dev
 ct136117762,Máy tính để bàn,test
 ct135198994,Laptop,train
 ct134921903,Điện thoại,test
 ct136314938,"Máy ảnh, máy quay",test
 ct135321626,Máy tính để bàn,train
 ct136241992,Máy tính bảng,train
-ct136284367,Thiết bị đeo thông minh,train
-ct136311560,Máy tính để bàn,train
-ct136339195,"Tivi, âm thanh",dev
+ct136284367,"Phụ kiện (Màn hình, Chuột...)",train
+ct136311560,Máy tính để bàn,test
+ct136339195,"Tivi, Âm thanh",train
 ct136275500,"Máy ảnh, máy quay",train
-ct134020948,Máy tính bảng,dev
+ct134020948,Máy tính bảng,train
 ct136307667,Máy tính để bàn,train
 ct127251555,Laptop,dev
 ct135207645,Điện thoại,train
 ct136152732,"Máy ảnh, máy quay",train
 ct135712337,Linh kiện máy tính,train
-ct136151191,Laptop,dev
+ct136151191,Laptop,test
 ct136339227,Điện thoại,train
 ct135187132,Điện thoại,train
-ct136334546,"Tivi, âm thanh",dev
+ct136334546,"Tivi, Âm thanh",train
 ct136312035,Linh kiện máy tính,train
-ct136342877,"Tivi, âm thanh",test
-ct136315210,"Máy ảnh, máy quay",test
-ct136313775,"Máy ảnh, máy quay",dev
+ct136342877,"Tivi, Âm thanh",train
+ct136315210,"Máy ảnh, máy quay",train
+ct136313775,"Máy ảnh, máy quay",train
 ct136332366,Laptop,train
-ct136333329,Thiết bị đeo thông minh,train
-ct136075739,Máy tính để bàn,dev
-ct132387002,Máy tính để bàn,dev
-ct136284851,Máy tính bảng,train
-ct116545383,"Tivi, âm thanh",dev
+ct136333329,"Phụ kiện (Màn hình, Chuột...)",train
+ct136075739,Máy tính để bàn,train
+ct132387002,Máy tính để bàn,train
+ct136284851,Máy tính bảng,dev
+ct116545383,"Tivi, Âm thanh",train
 ct134922063,Điện thoại,train
-ct126275959,Thiết bị đeo thông minh,train
+ct126275959,"Phụ kiện (Màn hình, Chuột...)",train
 ct136196689,Máy tính để bàn,train
 ct136293040,Máy tính bảng,train
 ct136341583,Điện thoại,dev
-ct136327505,"Tivi, âm thanh",dev
-ct136313154,"Máy ảnh, máy quay",dev
-ct99959229,"Tivi, âm thanh",train
-ct135104520,Máy tính bảng,train
-ct120128264,Điện thoại,test
-ct136344037,"Tivi, âm thanh",train
+ct136327505,"Tivi, Âm thanh",train
+ct136313154,"Máy ảnh, máy quay",train
+ct99959229,"Tivi, Âm thanh",test
+ct135104520,Máy tính bảng,dev
+ct120128264,Điện thoại,dev
+ct136344037,"Tivi, Âm thanh",train
 ct135675951,Linh kiện máy tính,train
-ct136219555,Máy tính để bàn,dev
+ct136219555,Máy tính để bàn,train
 ct136322622,Laptop,train
-ct136240210,Laptop,dev
-ct136271665,"Máy ảnh, máy quay",dev
-ct136291952,Thiết bị đeo thông minh,dev
+ct136240210,Laptop,test
+ct136271665,"Máy ảnh, máy quay",train
+ct136291952,"Phụ kiện (Màn hình, Chuột...)",train
 ct136288603,"Máy ảnh, máy quay",train
 ct122049890,Laptop,train
 ct136334827,Laptop,train
@@ -654,43 +654,43 @@ ct135946593,Laptop,train
 ct136324402,"Máy ảnh, máy quay",train
 ct136331492,Linh kiện máy tính,train
 ct136294236,Máy tính để bàn,train
-ct136134034,Máy tính để bàn,train
+ct136134034,Máy tính để bàn,test
 ct136304462,Linh kiện máy tính,train
 ct136309951,"Máy ảnh, máy quay",train
-ct136306900,"Máy ảnh, máy quay",test
+ct136306900,"Máy ảnh, máy quay",train
 ct135732243,Laptop,train
-ct136270047,"Máy ảnh, máy quay",train
-ct136246633,Máy tính bảng,test
-ct136339182,Điện thoại,test
+ct136270047,"Máy ảnh, máy quay",test
+ct136246633,Máy tính bảng,dev
+ct136339182,Điện thoại,dev
 ct136324954,Laptop,train
 ct136180990,Máy tính để bàn,train
 ct136281966,"Máy ảnh, máy quay",train
 ct136316519,Linh kiện máy tính,train
-ct135048913,Máy tính bảng,train
-ct136306796,Thiết bị đeo thông minh,train
-ct136335680,"Tivi, âm thanh",train
-ct125636836,Máy tính bảng,dev
-ct120208079,Máy tính để bàn,dev
+ct135048913,Máy tính bảng,test
+ct136306796,"Phụ kiện (Màn hình, Chuột...)",train
+ct136335680,"Tivi, Âm thanh",train
+ct125636836,Máy tính bảng,test
+ct120208079,Máy tính để bàn,train
 ct132492048,Máy tính để bàn,train
-ct136268032,"Máy ảnh, máy quay",test
+ct136268032,"Máy ảnh, máy quay",train
 ct135480253,Máy tính để bàn,train
-ct136266586,"Máy ảnh, máy quay",train
-ct136341717,"Tivi, âm thanh",train
+ct136266586,"Máy ảnh, máy quay",test
+ct136341717,"Tivi, Âm thanh",train
 ct135813830,Máy tính bảng,train
-ct136339132,"Tivi, âm thanh",test
-ct136312028,"Máy ảnh, máy quay",test
-ct136331717,"Tivi, âm thanh",test
+ct136339132,"Tivi, Âm thanh",dev
+ct136312028,"Máy ảnh, máy quay",train
+ct136331717,"Tivi, Âm thanh",dev
 ct136340841,Laptop,train
 ct136340240,Linh kiện máy tính,train
 ct136335740,Laptop,test
-ct136333429,Laptop,test
-ct136285644,Thiết bị đeo thông minh,dev
-ct136311392,Máy tính để bàn,test
-ct136314449,Linh kiện máy tính,test
+ct136333429,Laptop,dev
+ct136285644,"Phụ kiện (Màn hình, Chuột...)",test
+ct136311392,Máy tính để bàn,train
+ct136314449,Linh kiện máy tính,dev
 ct136341516,Điện thoại,train
 ct136272583,Máy tính bảng,train
 ct136278971,"Máy ảnh, máy quay",train
-ct136256972,"Máy ảnh, máy quay",train
+ct136256972,"Máy ảnh, máy quay",test
 ct136306918,Linh kiện máy tính,train
 ct136299449,Điện thoại,train
 ct136315720,Linh kiện máy tính,train
@@ -698,98 +698,98 @@ ct136119366,Máy tính để bàn,train
 ct134304787,Điện thoại,train
 ct136040611,Điện thoại,train
 ct136322529,"Máy ảnh, máy quay",train
-ct136327159,Thiết bị đeo thông minh,train
-ct136343354,Laptop,dev
+ct136327159,"Phụ kiện (Màn hình, Chuột...)",train
+ct136343354,Laptop,test
 ct136291037,Điện thoại,train
 ct136261999,Máy tính bảng,train
 ct135537850,Laptop,train
 ct136146615,Máy tính để bàn,train
 ct136222591,Laptop,dev
-ct136327938,Thiết bị đeo thông minh,test
-ct135777432,"Máy ảnh, máy quay",dev
+ct136327938,"Phụ kiện (Màn hình, Chuột...)",train
+ct135777432,"Máy ảnh, máy quay",test
 ct136340350,Điện thoại,train
-ct136340627,"Tivi, âm thanh",train
-ct136335698,"Tivi, âm thanh",test
-ct136331157,"Tivi, âm thanh",train
+ct136340627,"Tivi, Âm thanh",train
+ct136335698,"Tivi, Âm thanh",test
+ct136331157,"Tivi, Âm thanh",test
 ct136287484,"Máy ảnh, máy quay",train
 ct135581149,Laptop,train
-ct136343387,"Tivi, âm thanh",train
+ct136343387,"Tivi, Âm thanh",train
 ct135301910,Laptop,train
-ct136286306,Máy tính bảng,train
-ct136326685,"Tivi, âm thanh",test
+ct136286306,Máy tính bảng,dev
+ct136326685,"Tivi, Âm thanh",train
 ct136337835,Linh kiện máy tính,train
 ct136319649,Linh kiện máy tính,train
-ct136307378,Thiết bị đeo thông minh,train
+ct136307378,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136033669,Laptop,dev
 ct118311182,Máy tính để bàn,train
 ct136332869,Linh kiện máy tính,train
-ct136291855,Thiết bị đeo thông minh,train
+ct136291855,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136091765,Điện thoại,train
-ct136293900,Thiết bị đeo thông minh,train
-ct136242808,"Máy ảnh, máy quay",train
+ct136293900,"Phụ kiện (Màn hình, Chuột...)",train
+ct136242808,"Máy ảnh, máy quay",dev
 ct136335583,Linh kiện máy tính,train
 ct135306366,Laptop,dev
-ct136228269,Điện thoại,dev
-ct136324376,Thiết bị đeo thông minh,dev
-ct136237983,"Máy ảnh, máy quay",train
-ct136322632,"Tivi, âm thanh",test
+ct136228269,Điện thoại,test
+ct136324376,"Phụ kiện (Màn hình, Chuột...)",train
+ct136237983,"Máy ảnh, máy quay",test
+ct136322632,"Tivi, Âm thanh",train
 ct126360181,Điện thoại,train
 ct136319375,"Máy ảnh, máy quay",train
 ct136241343,Máy tính bảng,train
 ct136211416,Máy tính bảng,train
-ct136331299,Thiết bị đeo thông minh,dev
+ct136331299,"Phụ kiện (Màn hình, Chuột...)",test
 ct136311404,Linh kiện máy tính,dev
-ct136254616,"Máy ảnh, máy quay",test
+ct136254616,"Máy ảnh, máy quay",train
 ct136103919,Máy tính để bàn,train
-ct112234296,Điện thoại,train
-ct136182100,Máy tính để bàn,dev
-ct136283347,Máy tính bảng,dev
-ct136308493,Thiết bị đeo thông minh,train
+ct112234296,Điện thoại,dev
+ct136182100,Máy tính để bàn,train
+ct136283347,Máy tính bảng,test
+ct136308493,"Phụ kiện (Màn hình, Chuột...)",train
 ct136341757,Điện thoại,train
-ct125654104,"Tivi, âm thanh",dev
+ct125654104,"Tivi, Âm thanh",train
 ct136339321,Điện thoại,train
 ct135804489,Linh kiện máy tính,train
-ct136303307,Thiết bị đeo thông minh,dev
+ct136303307,"Phụ kiện (Màn hình, Chuột...)",train
 ct136306302,"Máy ảnh, máy quay",train
 ct136326559,Linh kiện máy tính,train
-ct136310981,Điện thoại,dev
-ct135961377,Thiết bị đeo thông minh,train
-ct136332155,"Tivi, âm thanh",train
-ct136329042,Thiết bị đeo thông minh,dev
-ct136291645,Máy tính bảng,train
-ct136277967,Thiết bị đeo thông minh,train
+ct136310981,Điện thoại,train
+ct135961377,"Phụ kiện (Màn hình, Chuột...)",train
+ct136332155,"Tivi, Âm thanh",train
+ct136329042,"Phụ kiện (Màn hình, Chuột...)",train
+ct136291645,Máy tính bảng,test
+ct136277967,"Phụ kiện (Màn hình, Chuột...)",train
 ct136340360,Laptop,train
 ct135375464,Máy tính để bàn,train
 ct136254284,Máy tính bảng,train
-ct136334619,"Tivi, âm thanh",train
+ct136334619,"Tivi, Âm thanh",dev
 ct136305086,Linh kiện máy tính,train
 ct136323141,Laptop,train
-ct136332066,"Tivi, âm thanh",test
+ct136332066,"Tivi, Âm thanh",train
 ct136338864,Điện thoại,train
 ct135963542,Máy tính bảng,train
-ct136340580,Điện thoại,test
+ct136340580,Điện thoại,train
 ct136339051,Điện thoại,train
 ct136340568,Laptop,train
 ct136337999,Linh kiện máy tính,train
 ct136334070,Laptop,train
 ct136271219,"Máy ảnh, máy quay",train
-ct136341298,Điện thoại,test
-ct136333730,Thiết bị đeo thông minh,dev
+ct136341298,Điện thoại,dev
+ct136333730,"Phụ kiện (Màn hình, Chuột...)",train
 ct135477088,Laptop,train
-ct136285152,Máy tính để bàn,dev
-ct135742485,Máy tính bảng,train
-ct136341089,"Tivi, âm thanh",train
+ct136285152,Máy tính để bàn,train
+ct135742485,Máy tính bảng,test
+ct136341089,"Tivi, Âm thanh",train
 ct136157184,Máy tính để bàn,train
-ct136342086,Điện thoại,dev
-ct136016185,Máy tính bảng,train
+ct136342086,Điện thoại,test
+ct136016185,Máy tính bảng,test
 ct134234970,Máy tính bảng,test
 ct133527309,Điện thoại,dev
 ct136280804,Máy tính bảng,train
 ct136334409,Linh kiện máy tính,train
 ct136324538,Laptop,train
 ct124930983,Máy tính để bàn,test
-ct136152586,Máy tính để bàn,train
-ct135947111,Máy tính để bàn,train
+ct136152586,Máy tính để bàn,test
+ct135947111,Máy tính để bàn,dev
 ct118672665,Laptop,train
 ct135732536,Điện thoại,train
 ct136326093,Linh kiện máy tính,train
@@ -802,201 +802,201 @@ ct136204734,Máy tính để bàn,train
 ct136323223,Laptop,train
 ct136272415,Điện thoại,train
 ct136334621,Linh kiện máy tính,train
-ct136338460,"Tivi, âm thanh",train
+ct136338460,"Tivi, Âm thanh",dev
 ct136190564,Laptop,train
 ct136322852,Laptop,train
-ct136329086,"Tivi, âm thanh",train
+ct136329086,"Tivi, Âm thanh",train
 ct135747175,Điện thoại,test
 ct136248365,Máy tính bảng,train
 ct136139425,Máy tính để bàn,train
 ct134476428,Máy tính bảng,train
-ct136115674,Máy tính để bàn,test
+ct136115674,Máy tính để bàn,train
 ct135829123,Laptop,train
 ct136321411,"Máy ảnh, máy quay",train
-ct136305988,Thiết bị đeo thông minh,train
+ct136305988,"Phụ kiện (Màn hình, Chuột...)",train
 ct134758942,Laptop,train
-ct135762633,Máy tính bảng,test
-ct136318873,Linh kiện máy tính,dev
+ct135762633,Máy tính bảng,train
+ct136318873,Linh kiện máy tính,test
 ct136318965,"Máy ảnh, máy quay",train
-ct136283239,"Máy ảnh, máy quay",train
+ct136283239,"Máy ảnh, máy quay",dev
 ct136119230,Máy tính để bàn,train
 ct136301478,Linh kiện máy tính,test
-ct136275735,Máy tính để bàn,train
-ct134040679,"Tivi, âm thanh",train
+ct136275735,Máy tính để bàn,test
+ct134040679,"Tivi, Âm thanh",train
 ct136319907,Linh kiện máy tính,train
 ct136315724,Linh kiện máy tính,train
 ct136322866,Điện thoại,train
-ct135868461,Máy tính bảng,test
+ct135868461,Máy tính bảng,dev
 ct136186542,Máy tính để bàn,train
 ct136176162,Laptop,train
 ct133925899,Laptop,train
-ct135474406,"Máy ảnh, máy quay",dev
-ct136343264,Laptop,test
+ct135474406,"Máy ảnh, máy quay",train
+ct136343264,Laptop,dev
 ct136334961,Linh kiện máy tính,test
 ct136276135,Máy tính để bàn,train
-ct136298599,Thiết bị đeo thông minh,train
-ct136297083,Thiết bị đeo thông minh,test
-ct136277596,Thiết bị đeo thông minh,train
-ct136297375,Thiết bị đeo thông minh,train
-ct136255540,"Máy ảnh, máy quay",dev
+ct136298599,"Phụ kiện (Màn hình, Chuột...)",train
+ct136297083,"Phụ kiện (Màn hình, Chuột...)",train
+ct136277596,"Phụ kiện (Màn hình, Chuột...)",train
+ct136297375,"Phụ kiện (Màn hình, Chuột...)",train
+ct136255540,"Máy ảnh, máy quay",train
 ct136332026,Laptop,train
-ct136336332,"Tivi, âm thanh",dev
-ct136294188,Thiết bị đeo thông minh,train
-ct136331389,Thiết bị đeo thông minh,train
+ct136336332,"Tivi, Âm thanh",dev
+ct136294188,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136331389,"Phụ kiện (Màn hình, Chuột...)",train
 ct136326730,Linh kiện máy tính,train
-ct136113873,Máy tính để bàn,dev
-ct136307825,Thiết bị đeo thông minh,train
+ct136113873,Máy tính để bàn,train
+ct136307825,"Phụ kiện (Màn hình, Chuột...)",dev
 ct133079490,Máy tính để bàn,train
-ct125143840,Máy tính để bàn,test
+ct125143840,Máy tính để bàn,train
 ct136317963,Linh kiện máy tính,train
 ct136276802,Máy tính để bàn,train
-ct136305241,Thiết bị đeo thông minh,train
+ct136305241,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136280485,"Máy ảnh, máy quay",dev
 ct136248789,Laptop,train
-ct136279707,Máy tính bảng,train
+ct136279707,Máy tính bảng,test
 ct136323295,Laptop,train
 ct136259035,"Máy ảnh, máy quay",train
-ct136212865,Máy tính bảng,dev
-ct136306818,Thiết bị đeo thông minh,train
+ct136212865,Máy tính bảng,train
+ct136306818,"Phụ kiện (Màn hình, Chuột...)",train
 ct134686874,Điện thoại,train
 ct135838565,Laptop,train
-ct136332800,Thiết bị đeo thông minh,train
+ct136332800,"Phụ kiện (Màn hình, Chuột...)",train
 ct135768433,Laptop,train
-ct136338219,"Tivi, âm thanh",dev
-ct136172123,"Tivi, âm thanh",train
+ct136338219,"Tivi, Âm thanh",dev
+ct136172123,"Tivi, Âm thanh",train
 ct136309841,"Máy ảnh, máy quay",train
 ct134479741,Máy tính để bàn,train
 ct136336614,Linh kiện máy tính,dev
 ct136345038,Laptop,train
-ct136342850,Laptop,dev
+ct136342850,Laptop,test
 ct136275191,"Máy ảnh, máy quay",test
 ct136037838,Laptop,train
 ct136314460,Linh kiện máy tính,dev
-ct136258525,Máy tính bảng,dev
+ct136258525,Máy tính bảng,train
 ct136341588,Điện thoại,train
-ct136297685,Thiết bị đeo thông minh,train
+ct136297685,"Phụ kiện (Màn hình, Chuột...)",train
 ct136277550,"Máy ảnh, máy quay",train
 ct136319051,"Máy ảnh, máy quay",train
 ct136301815,Linh kiện máy tính,dev
 ct136283474,Máy tính bảng,train
 ct136154784,Máy tính để bàn,train
 ct136338705,Điện thoại,train
-ct136256462,"Máy ảnh, máy quay",dev
-ct136298141,Thiết bị đeo thông minh,train
-ct136200055,Laptop,dev
+ct136256462,"Máy ảnh, máy quay",train
+ct136298141,"Phụ kiện (Màn hình, Chuột...)",train
+ct136200055,Laptop,test
 ct133875774,Máy tính để bàn,train
 ct136324315,"Máy ảnh, máy quay",train
-ct136218142,Máy tính để bàn,test
+ct136218142,Máy tính để bàn,train
 ct136191507,Máy tính để bàn,train
 ct136341601,Điện thoại,train
 ct136243297,"Máy ảnh, máy quay",train
 ct136287214,Máy tính bảng,train
 ct136256550,"Máy ảnh, máy quay",train
-ct136260300,Máy tính bảng,train
+ct136260300,Máy tính bảng,dev
 ct136291625,Laptop,train
-ct136141029,Máy tính để bàn,dev
+ct136141029,Máy tính để bàn,train
 ct133822264,Máy tính để bàn,test
 ct136242785,"Máy ảnh, máy quay",train
-ct136021306,Máy tính bảng,train
-ct136331072,Thiết bị đeo thông minh,train
+ct136021306,Máy tính bảng,dev
+ct136331072,"Phụ kiện (Màn hình, Chuột...)",test
 ct136330209,Laptop,train
 ct136004011,"Máy ảnh, máy quay",train
-ct129170649,Thiết bị đeo thông minh,train
+ct129170649,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136344533,Laptop,train
-ct136332255,Thiết bị đeo thông minh,train
+ct136332255,"Phụ kiện (Màn hình, Chuột...)",train
 ct136337163,Laptop,dev
 ct136327092,Linh kiện máy tính,train
 ct135496034,Điện thoại,train
 ct135230669,Điện thoại,train
-ct136145675,Máy tính để bàn,test
-ct88253154,"Tivi, âm thanh",train
+ct136145675,Máy tính để bàn,dev
+ct88253154,"Tivi, Âm thanh",train
 ct136197913,Máy tính bảng,train
-ct136326757,Thiết bị đeo thông minh,train
+ct136326757,"Phụ kiện (Màn hình, Chuột...)",train
 ct136114882,Máy tính để bàn,train
 ct135801918,Máy tính để bàn,train
-ct136342189,"Tivi, âm thanh",test
-ct136336889,"Tivi, âm thanh",train
-ct136271248,"Máy ảnh, máy quay",test
+ct136342189,"Tivi, Âm thanh",test
+ct136336889,"Tivi, Âm thanh",train
+ct136271248,"Máy ảnh, máy quay",train
 ct136275645,"Máy ảnh, máy quay",train
 ct128309900,"Máy ảnh, máy quay",train
 ct136278025,Điện thoại,train
-ct136247556,"Máy ảnh, máy quay",train
-ct104693690,Laptop,test
+ct136247556,"Máy ảnh, máy quay",dev
+ct104693690,Laptop,dev
 ct136157299,Laptop,train
-ct136284842,Máy tính để bàn,test
+ct136284842,Máy tính để bàn,train
 ct136305488,Linh kiện máy tính,dev
-ct136335960,"Tivi, âm thanh",train
-ct136244871,Máy tính bảng,test
+ct136335960,"Tivi, Âm thanh",train
+ct136244871,Máy tính bảng,train
 ct136333717,Linh kiện máy tính,train
-ct135541681,Máy tính bảng,train
-ct136299195,Thiết bị đeo thông minh,dev
+ct135541681,Máy tính bảng,dev
+ct136299195,"Phụ kiện (Màn hình, Chuột...)",train
 ct136334002,Laptop,train
 ct136326107,Linh kiện máy tính,train
 ct136327289,Linh kiện máy tính,train
-ct136330933,Laptop,test
-ct136341406,Điện thoại,dev
-ct136225778,Máy tính để bàn,dev
-ct136276372,"Máy ảnh, máy quay",train
-ct136243380,"Máy ảnh, máy quay",test
-ct136341015,"Tivi, âm thanh",train
+ct136330933,Laptop,dev
+ct136341406,Điện thoại,test
+ct136225778,Máy tính để bàn,train
+ct136276372,"Máy ảnh, máy quay",test
+ct136243380,"Máy ảnh, máy quay",train
+ct136341015,"Tivi, Âm thanh",test
 ct136341189,Điện thoại,train
-ct136334578,"Tivi, âm thanh",train
+ct136334578,"Tivi, Âm thanh",train
 ct134544333,Điện thoại,train
-ct116793691,Máy tính để bàn,dev
-ct135020659,"Máy ảnh, máy quay",test
-ct136199055,Máy tính để bàn,test
+ct116793691,Máy tính để bàn,train
+ct135020659,"Máy ảnh, máy quay",train
+ct136199055,Máy tính để bàn,train
 ct136305874,Linh kiện máy tính,dev
 ct136332051,Laptop,train
 ct136133535,"Máy ảnh, máy quay",train
 ct123681576,Laptop,train
-ct136245925,Máy tính bảng,train
+ct136245925,Máy tính bảng,test
 ct136339636,Laptop,train
-ct120441366,Điện thoại,test
+ct120441366,Điện thoại,dev
 ct136283423,Máy tính bảng,test
 ct135679178,Điện thoại,dev
 ct136111096,Máy tính để bàn,dev
 ct136241914,Máy tính bảng,train
 ct136317146,Linh kiện máy tính,test
-ct135537190,"Tivi, âm thanh",train
-ct136170744,Máy tính để bàn,test
-ct136293865,Thiết bị đeo thông minh,train
-ct125136794,Máy tính để bàn,dev
-ct136340371,Điện thoại,train
+ct135537190,"Tivi, Âm thanh",train
+ct136170744,Máy tính để bàn,train
+ct136293865,"Phụ kiện (Màn hình, Chuột...)",dev
+ct125136794,Máy tính để bàn,train
+ct136340371,Điện thoại,test
 ct136209577,Máy tính để bàn,train
 ct136062770,Điện thoại,train
-ct136329145,"Tivi, âm thanh",train
-ct136341397,Điện thoại,test
+ct136329145,"Tivi, Âm thanh",train
+ct136341397,Điện thoại,dev
 ct134842607,Máy tính bảng,train
 ct136323323,Laptop,train
-ct136322640,"Máy ảnh, máy quay",train
-ct136326793,"Tivi, âm thanh",test
-ct135064316,"Máy ảnh, máy quay",test
-ct133363375,Máy tính để bàn,dev
-ct136326368,"Tivi, âm thanh",dev
+ct136322640,"Máy ảnh, máy quay",dev
+ct136326793,"Tivi, Âm thanh",train
+ct135064316,"Máy ảnh, máy quay",train
+ct133363375,Máy tính để bàn,train
+ct136326368,"Tivi, Âm thanh",dev
 ct136337383,Linh kiện máy tính,train
 ct133648506,Điện thoại,train
-ct136335025,"Tivi, âm thanh",train
+ct136335025,"Tivi, Âm thanh",train
 ct136308421,Máy tính để bàn,train
-ct134785881,Máy tính để bàn,train
-ct136287785,"Máy ảnh, máy quay",train
+ct134785881,Máy tính để bàn,test
+ct136287785,"Máy ảnh, máy quay",test
 ct135782963,Laptop,train
-ct136205419,"Tivi, âm thanh",train
+ct136205419,"Tivi, Âm thanh",train
 ct136299557,Linh kiện máy tính,dev
 ct136321605,Laptop,train
 ct136338972,Điện thoại,train
-ct136327227,Thiết bị đeo thông minh,train
-ct134886512,"Tivi, âm thanh",train
-ct136339642,"Tivi, âm thanh",test
-ct136322166,Thiết bị đeo thông minh,train
+ct136327227,"Phụ kiện (Màn hình, Chuột...)",dev
+ct134886512,"Tivi, Âm thanh",dev
+ct136339642,"Tivi, Âm thanh",train
+ct136322166,"Phụ kiện (Màn hình, Chuột...)",test
 ct136340535,Điện thoại,train
-ct135226873,"Tivi, âm thanh",train
-ct136260804,"Máy ảnh, máy quay",dev
-ct136296175,Thiết bị đeo thông minh,test
-ct136331591,"Tivi, âm thanh",train
-ct136332254,"Tivi, âm thanh",test
+ct135226873,"Tivi, Âm thanh",train
+ct136260804,"Máy ảnh, máy quay",test
+ct136296175,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136331591,"Tivi, Âm thanh",train
+ct136332254,"Tivi, Âm thanh",train
 ct136048633,Máy tính để bàn,train
 ct136276596,"Máy ảnh, máy quay",train
-ct136323987,Thiết bị đeo thông minh,train
+ct136323987,"Phụ kiện (Màn hình, Chuột...)",train
 ct136030288,Máy tính để bàn,train
 ct135245131,Laptop,train
 ct136339336,Linh kiện máy tính,train
@@ -1004,241 +1004,241 @@ ct136288817,"Máy ảnh, máy quay",train
 ct136338930,Điện thoại,train
 ct136339430,Điện thoại,train
 ct136122741,Máy tính để bàn,train
-ct135769296,Máy tính bảng,test
+ct135769296,Máy tính bảng,train
 ct135211702,Laptop,train
 ct132235872,Laptop,train
 ct136331723,Linh kiện máy tính,train
-ct136339760,Điện thoại,dev
+ct136339760,Điện thoại,test
 ct136133777,Máy tính để bàn,train
-ct136260190,Máy tính bảng,test
-ct136251236,Máy tính bảng,train
+ct136260190,Máy tính bảng,train
+ct136251236,Máy tính bảng,test
 ct135959544,Máy tính để bàn,train
-ct136334140,"Tivi, âm thanh",train
-ct134652378,Máy tính để bàn,dev
-ct136299987,Thiết bị đeo thông minh,train
+ct136334140,"Tivi, Âm thanh",test
+ct134652378,Máy tính để bàn,train
+ct136299987,"Phụ kiện (Màn hình, Chuột...)",train
 ct136300459,Máy tính để bàn,train
-ct136247440,Máy tính bảng,train
-ct135788603,Máy tính để bàn,train
-ct136330482,Thiết bị đeo thông minh,train
+ct136247440,Máy tính bảng,test
+ct135788603,Máy tính để bàn,test
+ct136330482,"Phụ kiện (Màn hình, Chuột...)",train
 ct136309593,Linh kiện máy tính,test
 ct136149560,Máy tính để bàn,train
-ct136308347,"Tivi, âm thanh",test
+ct136308347,"Tivi, Âm thanh",test
 ct136304596,Linh kiện máy tính,train
-ct136268279,Máy tính bảng,test
+ct136268279,Máy tính bảng,train
 ct136318170,"Máy ảnh, máy quay",train
-ct136280534,Thiết bị đeo thông minh,train
-ct136303889,Thiết bị đeo thông minh,train
-ct136279663,"Máy ảnh, máy quay",train
-ct136263211,"Máy ảnh, máy quay",test
+ct136280534,"Phụ kiện (Màn hình, Chuột...)",train
+ct136303889,"Phụ kiện (Màn hình, Chuột...)",test
+ct136279663,"Máy ảnh, máy quay",dev
+ct136263211,"Máy ảnh, máy quay",train
 ct135448603,Máy tính bảng,train
-ct136125587,Máy tính để bàn,test
-ct136331998,"Tivi, âm thanh",train
+ct136125587,Máy tính để bàn,train
+ct136331998,"Tivi, Âm thanh",train
 ct136281953,Máy tính bảng,train
 ct136302734,Linh kiện máy tính,test
 ct136308431,"Máy ảnh, máy quay",train
-ct136173536,Máy tính để bàn,train
+ct136173536,Máy tính để bàn,dev
 ct136319864,Linh kiện máy tính,train
 ct136344455,Laptop,train
-ct132747469,"Tivi, âm thanh",train
-ct136324248,"Máy ảnh, máy quay",train
+ct132747469,"Tivi, Âm thanh",train
+ct136324248,"Máy ảnh, máy quay",test
 ct136320879,Linh kiện máy tính,train
 ct136262948,Máy tính bảng,dev
-ct136318987,"Máy ảnh, máy quay",train
+ct136318987,"Máy ảnh, máy quay",test
 ct136312597,Linh kiện máy tính,train
 ct136278245,"Máy ảnh, máy quay",train
-ct136283455,"Máy ảnh, máy quay",test
-ct136325268,Thiết bị đeo thông minh,train
+ct136283455,"Máy ảnh, máy quay",train
+ct136325268,"Phụ kiện (Màn hình, Chuột...)",train
 ct136166122,Linh kiện máy tính,train
 ct136331727,Linh kiện máy tính,train
-ct136328332,Thiết bị đeo thông minh,train
+ct136328332,"Phụ kiện (Màn hình, Chuột...)",train
 ct136143070,Laptop,dev
-ct136289172,Thiết bị đeo thông minh,train
+ct136289172,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136341036,Laptop,train
-ct136269205,"Máy ảnh, máy quay",train
-ct135906548,Thiết bị đeo thông minh,test
-ct136277845,Thiết bị đeo thông minh,train
-ct136329091,Thiết bị đeo thông minh,train
+ct136269205,"Máy ảnh, máy quay",test
+ct135906548,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136277845,"Phụ kiện (Màn hình, Chuột...)",train
+ct136329091,"Phụ kiện (Màn hình, Chuột...)",train
 ct136313575,"Máy ảnh, máy quay",train
-ct136303286,Thiết bị đeo thông minh,train
+ct136303286,"Phụ kiện (Màn hình, Chuột...)",test
 ct136337210,Linh kiện máy tính,train
 ct136306359,"Máy ảnh, máy quay",train
 ct136280730,Máy tính bảng,train
 ct134583360,Máy tính bảng,train
 ct136316108,Linh kiện máy tính,train
 ct136270779,"Máy ảnh, máy quay",dev
-ct136333937,Thiết bị đeo thông minh,dev
-ct126148139,Thiết bị đeo thông minh,train
-ct136282377,Thiết bị đeo thông minh,test
-ct136224552,Máy tính để bàn,test
+ct136333937,"Phụ kiện (Màn hình, Chuột...)",train
+ct126148139,"Phụ kiện (Màn hình, Chuột...)",train
+ct136282377,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136224552,Máy tính để bàn,train
 ct136312490,"Máy ảnh, máy quay",train
 ct136310431,Linh kiện máy tính,train
 ct90319510,Máy tính bảng,train
-ct136240835,Máy tính bảng,dev
-ct136334809,"Tivi, âm thanh",train
+ct136240835,Máy tính bảng,train
+ct136334809,"Tivi, Âm thanh",train
 ct136251766,"Máy ảnh, máy quay",train
 ct136299766,Điện thoại,dev
-ct136333226,Thiết bị đeo thông minh,train
-ct136140453,Máy tính bảng,test
+ct136333226,"Phụ kiện (Màn hình, Chuột...)",train
+ct136140453,Máy tính bảng,train
 ct135779466,"Máy ảnh, máy quay",train
-ct131510797,Máy tính để bàn,train
-ct136290595,"Tivi, âm thanh",train
-ct136303377,Thiết bị đeo thông minh,train
-ct136330113,"Tivi, âm thanh",train
-ct135561099,"Tivi, âm thanh",test
-ct136302073,Máy tính để bàn,dev
+ct131510797,Máy tính để bàn,test
+ct136290595,"Tivi, Âm thanh",test
+ct136303377,"Phụ kiện (Màn hình, Chuột...)",train
+ct136330113,"Tivi, Âm thanh",train
+ct135561099,"Tivi, Âm thanh",train
+ct136302073,Máy tính để bàn,train
 ct136227484,Máy tính bảng,train
 ct131517938,Máy tính để bàn,train
-ct136334873,"Tivi, âm thanh",train
-ct136288663,"Máy ảnh, máy quay",test
+ct136334873,"Tivi, Âm thanh",train
+ct136288663,"Máy ảnh, máy quay",train
 ct136329203,Linh kiện máy tính,dev
-ct136344542,Laptop,dev
+ct136344542,Laptop,test
 ct136312518,Linh kiện máy tính,dev
 ct135897357,Linh kiện máy tính,train
 ct136175641,Laptop,train
-ct136291898,Thiết bị đeo thông minh,train
-ct136293311,Máy tính để bàn,train
-ct136293060,Thiết bị đeo thông minh,train
+ct136291898,"Phụ kiện (Màn hình, Chuột...)",train
+ct136293311,Máy tính để bàn,test
+ct136293060,"Phụ kiện (Màn hình, Chuột...)",train
 ct135943024,Laptop,train
 ct136234203,Máy tính bảng,train
 ct127580019,Laptop,train
 ct135207338,Laptop,train
-ct136281198,Thiết bị đeo thông minh,train
-ct135316433,"Tivi, âm thanh",train
-ct120007955,Máy tính để bàn,train
-ct135192495,"Tivi, âm thanh",train
-ct136119744,Máy tính để bàn,dev
-ct136321372,"Máy ảnh, máy quay",test
-ct136324731,Laptop,test
+ct136281198,"Phụ kiện (Màn hình, Chuột...)",train
+ct135316433,"Tivi, Âm thanh",train
+ct120007955,Máy tính để bàn,test
+ct135192495,"Tivi, Âm thanh",train
+ct136119744,Máy tính để bàn,train
+ct136321372,"Máy ảnh, máy quay",train
+ct136324731,Laptop,dev
 ct136315830,"Máy ảnh, máy quay",train
-ct135928193,Điện thoại,train
+ct135928193,Điện thoại,dev
 ct127250349,Laptop,train
-ct136245513,Máy tính bảng,dev
+ct136245513,Máy tính bảng,train
 ct135864451,Laptop,train
 ct134583888,Điện thoại,train
 ct136161583,Laptop,train
 ct136153395,Máy tính để bàn,train
 ct136312907,Linh kiện máy tính,dev
-ct136333796,"Tivi, âm thanh",dev
+ct136333796,"Tivi, Âm thanh",dev
 ct136326891,Linh kiện máy tính,train
-ct136289198,Thiết bị đeo thông minh,train
+ct136289198,"Phụ kiện (Màn hình, Chuột...)",test
 ct136304922,Linh kiện máy tính,dev
 ct136278548,Máy tính bảng,train
 ct136253084,"Máy ảnh, máy quay",train
 ct136320664,Linh kiện máy tính,train
 ct136315376,Linh kiện máy tính,test
-ct136339689,"Tivi, âm thanh",train
-ct136333993,Laptop,test
+ct136339689,"Tivi, Âm thanh",train
+ct136333993,Laptop,dev
 ct135648366,Máy tính để bàn,train
 ct136328318,Laptop,test
-ct136286480,Máy tính để bàn,dev
-ct136340433,Điện thoại,test
-ct136143560,Máy tính để bàn,train
-ct136338252,"Tivi, âm thanh",train
+ct136286480,Máy tính để bàn,test
+ct136340433,Điện thoại,dev
+ct136143560,Máy tính để bàn,dev
+ct136338252,"Tivi, Âm thanh",train
 ct136308099,Linh kiện máy tính,test
-ct136275712,Máy tính bảng,test
+ct136275712,Máy tính bảng,train
 ct136303521,Linh kiện máy tính,test
-ct136287332,Thiết bị đeo thông minh,train
-ct136289092,Thiết bị đeo thông minh,train
-ct136334846,"Tivi, âm thanh",test
-ct134873689,Máy tính để bàn,train
+ct136287332,"Phụ kiện (Màn hình, Chuột...)",train
+ct136289092,"Phụ kiện (Màn hình, Chuột...)",train
+ct136334846,"Tivi, Âm thanh",train
+ct134873689,Máy tính để bàn,dev
 ct136008405,Máy tính bảng,train
 ct136340721,Điện thoại,train
 ct136338717,Điện thoại,train
-ct136293141,Thiết bị đeo thông minh,test
-ct133943282,"Tivi, âm thanh",train
+ct136293141,"Phụ kiện (Màn hình, Chuột...)",test
+ct133943282,"Tivi, Âm thanh",test
 ct136139241,Máy tính để bàn,train
-ct136314497,"Máy ảnh, máy quay",dev
+ct136314497,"Máy ảnh, máy quay",train
 ct136330365,Linh kiện máy tính,test
-ct136329755,"Tivi, âm thanh",train
-ct136277642,Thiết bị đeo thông minh,train
-ct136329722,"Tivi, âm thanh",train
-ct135776979,Máy tính bảng,train
-ct136275174,Máy tính bảng,dev
+ct136329755,"Tivi, Âm thanh",train
+ct136277642,"Phụ kiện (Màn hình, Chuột...)",train
+ct136329722,"Tivi, Âm thanh",train
+ct135776979,Máy tính bảng,test
+ct136275174,Máy tính bảng,train
 ct130336778,Laptop,test
-ct134595578,Máy tính bảng,dev
+ct134595578,Máy tính bảng,train
 ct136340628,Điện thoại,test
 ct136311162,"Máy ảnh, máy quay",train
 ct136324591,Laptop,train
 ct136330157,Linh kiện máy tính,train
 ct136343555,Laptop,train
-ct136137937,Máy tính để bàn,dev
-ct136265225,"Tivi, âm thanh",test
-ct136200701,Máy tính để bàn,test
+ct136137937,Máy tính để bàn,train
+ct136265225,"Tivi, Âm thanh",train
+ct136200701,Máy tính để bàn,train
 ct136310402,Linh kiện máy tính,test
-ct136259158,Máy tính bảng,train
-ct136104612,Thiết bị đeo thông minh,test
+ct136259158,Máy tính bảng,dev
+ct136104612,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136331735,Laptop,train
-ct136342089,Laptop,dev
-ct136241428,"Máy ảnh, máy quay",train
-ct136341979,"Tivi, âm thanh",train
-ct136280302,"Tivi, âm thanh",train
+ct136342089,Laptop,test
+ct136241428,"Máy ảnh, máy quay",dev
+ct136341979,"Tivi, Âm thanh",train
+ct136280302,"Tivi, Âm thanh",train
 ct136339670,Điện thoại,train
-ct136306834,Thiết bị đeo thông minh,dev
-ct136283677,Máy tính để bàn,train
+ct136306834,"Phụ kiện (Màn hình, Chuột...)",train
+ct136283677,Máy tính để bàn,dev
 ct136322777,Laptop,train
-ct135082390,Máy tính để bàn,train
-ct136309200,Thiết bị đeo thông minh,train
+ct135082390,Máy tính để bàn,test
+ct136309200,"Phụ kiện (Màn hình, Chuột...)",train
 ct136337449,Linh kiện máy tính,train
 ct136340476,Laptop,train
 ct136283291,"Máy ảnh, máy quay",train
-ct136139308,Máy tính để bàn,train
+ct136139308,Máy tính để bàn,test
 ct135430740,Máy tính bảng,train
 ct136333991,Linh kiện máy tính,train
-ct136336558,Laptop,dev
+ct136336558,Laptop,test
 ct134592794,Điện thoại,train
 ct135763708,Laptop,train
-ct129469286,"Tivi, âm thanh",train
+ct129469286,"Tivi, Âm thanh",train
 ct130658770,Laptop,dev
-ct136298032,Thiết bị đeo thông minh,train
+ct136298032,"Phụ kiện (Màn hình, Chuột...)",train
 ct136323919,Laptop,train
-ct136287385,Thiết bị đeo thông minh,train
+ct136287385,"Phụ kiện (Màn hình, Chuột...)",test
 ct120941410,Laptop,train
 ct136172352,Máy tính để bàn,train
 ct136257876,"Máy ảnh, máy quay",train
-ct136129570,Máy tính để bàn,test
-ct136342343,Laptop,dev
-ct136174160,Máy tính để bàn,test
-ct136343045,"Tivi, âm thanh",train
-ct136208772,Máy tính để bàn,test
-ct136310802,"Máy ảnh, máy quay",dev
+ct136129570,Máy tính để bàn,train
+ct136342343,Laptop,test
+ct136174160,Máy tính để bàn,train
+ct136343045,"Tivi, Âm thanh",train
+ct136208772,Máy tính để bàn,train
+ct136310802,"Máy ảnh, máy quay",train
 ct132004406,Điện thoại,train
-ct136113749,Máy tính để bàn,train
+ct136113749,Máy tính để bàn,test
 ct136225271,Máy tính bảng,train
 ct136316005,Linh kiện máy tính,train
 ct135015745,Laptop,train
 ct136323989,Laptop,train
-ct136285342,Thiết bị đeo thông minh,train
-ct136324814,Thiết bị đeo thông minh,dev
+ct136285342,"Phụ kiện (Màn hình, Chuột...)",train
+ct136324814,"Phụ kiện (Màn hình, Chuột...)",train
 ct136167272,Máy tính để bàn,train
-ct136100568,"Máy ảnh, máy quay",train
+ct136100568,"Máy ảnh, máy quay",test
 ct136335956,Laptop,train
-ct136335409,"Tivi, âm thanh",test
-ct136326175,Thiết bị đeo thông minh,train
+ct136335409,"Tivi, Âm thanh",train
+ct136326175,"Phụ kiện (Màn hình, Chuột...)",train
 ct136201883,Máy tính để bàn,train
-ct136223341,Máy tính để bàn,test
+ct136223341,Máy tính để bàn,train
 ct135948093,Điện thoại,train
 ct136323244,Linh kiện máy tính,train
-ct136325481,Thiết bị đeo thông minh,train
-ct136316384,"Tivi, âm thanh",dev
-ct136306217,Thiết bị đeo thông minh,train
+ct136325481,"Phụ kiện (Màn hình, Chuột...)",train
+ct136316384,"Tivi, Âm thanh",train
+ct136306217,"Phụ kiện (Màn hình, Chuột...)",test
 ct136268589,"Máy ảnh, máy quay",train
 ct136332552,Linh kiện máy tính,train
 ct136340093,Laptop,train
-ct136332935,Thiết bị đeo thông minh,dev
+ct136332935,"Phụ kiện (Màn hình, Chuột...)",dev
 ct119477278,Máy tính để bàn,train
 ct136329340,Laptop,train
 ct136331298,Linh kiện máy tính,train
-ct136282086,Thiết bị đeo thông minh,train
+ct136282086,"Phụ kiện (Màn hình, Chuột...)",train
 ct136174577,Linh kiện máy tính,train
-ct136205857,Máy tính để bàn,train
-ct133318676,Máy tính bảng,train
+ct136205857,Máy tính để bàn,dev
+ct133318676,Máy tính bảng,test
 ct136294919,Máy tính để bàn,train
-ct136134027,"Tivi, âm thanh",test
+ct136134027,"Tivi, Âm thanh",train
 ct136322522,Linh kiện máy tính,train
 ct136312060,"Máy ảnh, máy quay",train
-ct136311608,Máy tính để bàn,train
-ct136328251,Thiết bị đeo thông minh,train
-ct136325557,Thiết bị đeo thông minh,dev
+ct136311608,Máy tính để bàn,dev
+ct136328251,"Phụ kiện (Màn hình, Chuột...)",train
+ct136325557,"Phụ kiện (Màn hình, Chuột...)",train
 ct136282586,"Máy ảnh, máy quay",train
 ct136344339,Laptop,train
 ct136199214,Máy tính để bàn,train
@@ -1247,135 +1247,135 @@ ct136249868,"Máy ảnh, máy quay",train
 ct135918241,Điện thoại,train
 ct136338566,Điện thoại,train
 ct136212536,Máy tính để bàn,train
-ct136324314,Thiết bị đeo thông minh,dev
-ct136330992,"Tivi, âm thanh",train
+ct136324314,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136330992,"Tivi, Âm thanh",train
 ct136327243,Linh kiện máy tính,dev
-ct136176975,Máy tính để bàn,train
-ct136155986,Máy tính để bàn,train
-ct136254557,"Máy ảnh, máy quay",test
-ct136236746,"Máy ảnh, máy quay",train
+ct136176975,Máy tính để bàn,test
+ct136155986,Máy tính để bàn,dev
+ct136254557,"Máy ảnh, máy quay",train
+ct136236746,"Máy ảnh, máy quay",test
 ct136227440,Máy tính bảng,train
 ct136327954,Linh kiện máy tính,train
 ct136314969,"Máy ảnh, máy quay",train
-ct136328050,"Tivi, âm thanh",dev
-ct136291402,Thiết bị đeo thông minh,dev
-ct136113182,Máy tính để bàn,train
-ct132676318,"Tivi, âm thanh",train
-ct136323102,"Máy ảnh, máy quay",dev
-ct136324733,Thiết bị đeo thông minh,dev
+ct136328050,"Tivi, Âm thanh",dev
+ct136291402,"Phụ kiện (Màn hình, Chuột...)",train
+ct136113182,Máy tính để bàn,test
+ct132676318,"Tivi, Âm thanh",dev
+ct136323102,"Máy ảnh, máy quay",train
+ct136324733,"Phụ kiện (Màn hình, Chuột...)",test
 ct136299949,Linh kiện máy tính,train
 ct136336272,Linh kiện máy tính,train
 ct136227752,"Máy ảnh, máy quay",train
-ct136299902,Thiết bị đeo thông minh,train
-ct136329916,"Tivi, âm thanh",test
+ct136299902,"Phụ kiện (Màn hình, Chuột...)",test
+ct136329916,"Tivi, Âm thanh",train
 ct136226828,Máy tính để bàn,train
 ct136315339,Linh kiện máy tính,train
 ct136314949,Linh kiện máy tính,train
 ct136113707,Máy tính để bàn,train
 ct135377783,Laptop,train
 ct136132328,"Máy ảnh, máy quay",train
-ct136085538,"Tivi, âm thanh",train
-ct136247816,"Máy ảnh, máy quay",test
+ct136085538,"Tivi, Âm thanh",train
+ct136247816,"Máy ảnh, máy quay",train
 ct136315630,Linh kiện máy tính,test
 ct136317728,Linh kiện máy tính,test
 ct136245212,"Máy ảnh, máy quay",train
-ct136307491,Thiết bị đeo thông minh,train
+ct136307491,"Phụ kiện (Màn hình, Chuột...)",test
 ct136227083,Máy tính để bàn,dev
 ct136330396,Linh kiện máy tính,train
 ct136185907,Máy tính để bàn,train
 ct135598948,Laptop,train
-ct131351221,"Tivi, âm thanh",dev
-ct136305791,"Máy ảnh, máy quay",train
+ct131351221,"Tivi, Âm thanh",test
+ct136305791,"Máy ảnh, máy quay",dev
 ct136237303,Máy tính bảng,train
-ct136328359,Linh kiện máy tính,test
-ct136282174,Thiết bị đeo thông minh,dev
-ct136249094,Máy tính để bàn,dev
+ct136328359,Linh kiện máy tính,dev
+ct136282174,"Phụ kiện (Màn hình, Chuột...)",train
+ct136249094,Máy tính để bàn,train
 ct136317159,"Máy ảnh, máy quay",train
-ct136303724,Thiết bị đeo thông minh,train
+ct136303724,"Phụ kiện (Màn hình, Chuột...)",train
 ct136312173,Linh kiện máy tính,train
 ct128403364,Laptop,train
 ct136157521,Linh kiện máy tính,train
-ct136342073,"Tivi, âm thanh",train
-ct136303737,Thiết bị đeo thông minh,test
-ct135839337,Máy tính bảng,train
+ct136342073,"Tivi, Âm thanh",train
+ct136303737,"Phụ kiện (Màn hình, Chuột...)",train
+ct135839337,Máy tính bảng,test
 ct135878538,Điện thoại,train
-ct136334096,"Tivi, âm thanh",train
+ct136334096,"Tivi, Âm thanh",train
 ct136259929,Máy tính bảng,train
 ct136340074,Điện thoại,train
 ct136312992,Linh kiện máy tính,test
-ct136340896,"Tivi, âm thanh",train
+ct136340896,"Tivi, Âm thanh",train
 ct136228353,Máy tính bảng,train
-ct136325966,Thiết bị đeo thông minh,test
-ct136161601,Máy tính bảng,dev
-ct136284637,Thiết bị đeo thông minh,train
+ct136325966,"Phụ kiện (Màn hình, Chuột...)",train
+ct136161601,Máy tính bảng,train
+ct136284637,"Phụ kiện (Màn hình, Chuột...)",train
 ct136327758,Laptop,train
 ct136339153,Linh kiện máy tính,train
 ct136303263,Linh kiện máy tính,train
 ct136341274,Laptop,train
 ct136238840,Máy tính để bàn,train
 ct129856377,Laptop,train
-ct100814895,"Tivi, âm thanh",train
-ct136281923,Thiết bị đeo thông minh,train
-ct136256231,Máy tính bảng,train
-ct135437385,"Tivi, âm thanh",train
+ct100814895,"Tivi, Âm thanh",train
+ct136281923,"Phụ kiện (Màn hình, Chuột...)",test
+ct136256231,Máy tính bảng,dev
+ct135437385,"Tivi, Âm thanh",dev
 ct104157041,Laptop,test
-ct136287828,"Máy ảnh, máy quay",train
+ct136287828,"Máy ảnh, máy quay",test
 ct136236432,Máy tính bảng,train
 ct136333242,Laptop,test
-ct136288183,Thiết bị đeo thông minh,train
+ct136288183,"Phụ kiện (Màn hình, Chuột...)",train
 ct136324362,Laptop,dev
 ct135781388,Máy tính để bàn,train
 ct136343405,Laptop,dev
-ct136327093,"Tivi, âm thanh",train
+ct136327093,"Tivi, Âm thanh",train
 ct136339849,Điện thoại,train
-ct136326268,Thiết bị đeo thông minh,train
-ct136322447,Laptop,test
+ct136326268,"Phụ kiện (Màn hình, Chuột...)",train
+ct136322447,Laptop,dev
 ct131850381,Laptop,train
 ct122948469,Máy tính để bàn,train
-ct136277306,Thiết bị đeo thông minh,test
+ct136277306,"Phụ kiện (Màn hình, Chuột...)",train
 ct136343445,Laptop,train
-ct135858853,"Máy ảnh, máy quay",dev
+ct135858853,"Máy ảnh, máy quay",train
 ct136207714,Laptop,train
 ct136101910,Điện thoại,train
-ct136331047,Thiết bị đeo thông minh,test
+ct136331047,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136059747,Laptop,train
-ct134879990,"Tivi, âm thanh",dev
+ct134879990,"Tivi, Âm thanh",train
 ct136344101,Laptop,train
 ct136323110,Laptop,train
-ct136272635,"Máy ảnh, máy quay",dev
+ct136272635,"Máy ảnh, máy quay",train
 ct136308674,Laptop,train
 ct136194711,Máy tính để bàn,train
-ct136255554,"Máy ảnh, máy quay",dev
-ct136114587,"Máy ảnh, máy quay",dev
-ct136300876,Thiết bị đeo thông minh,train
-ct136337660,"Tivi, âm thanh",train
+ct136255554,"Máy ảnh, máy quay",train
+ct136114587,"Máy ảnh, máy quay",test
+ct136300876,"Phụ kiện (Màn hình, Chuột...)",train
+ct136337660,"Tivi, Âm thanh",train
 ct135556374,Điện thoại,train
 ct136323626,Laptop,train
 ct136338913,Linh kiện máy tính,train
 ct136178254,Máy tính để bàn,train
-ct136341107,Điện thoại,dev
+ct136341107,Điện thoại,train
 ct127203655,Điện thoại,train
 ct136305500,Linh kiện máy tính,test
-ct133294993,Máy tính để bàn,train
+ct133294993,Máy tính để bàn,test
 ct136147780,Máy tính để bàn,train
-ct136342588,Laptop,test
+ct136342588,Laptop,dev
 ct136329836,Linh kiện máy tính,train
-ct133431217,Máy tính để bàn,train
-ct136267893,Máy tính bảng,train
-ct136284525,Thiết bị đeo thông minh,train
-ct136316016,"Máy ảnh, máy quay",train
+ct133431217,Máy tính để bàn,dev
+ct136267893,Máy tính bảng,test
+ct136284525,"Phụ kiện (Màn hình, Chuột...)",train
+ct136316016,"Máy ảnh, máy quay",dev
 ct136334359,Laptop,test
-ct135874947,Điện thoại,dev
+ct135874947,Điện thoại,test
 ct136323255,Laptop,train
-ct136342599,"Tivi, âm thanh",train
+ct136342599,"Tivi, Âm thanh",train
 ct136299701,Linh kiện máy tính,train
-ct136339607,"Tivi, âm thanh",dev
+ct136339607,"Tivi, Âm thanh",train
 ct136307708,Linh kiện máy tính,train
-ct135960966,"Tivi, âm thanh",train
-ct136238988,Máy tính bảng,dev
+ct135960966,"Tivi, Âm thanh",train
+ct136238988,Máy tính bảng,train
 ct134822122,"Máy ảnh, máy quay",train
 ct136247541,"Máy ảnh, máy quay",train
-ct136198250,Máy tính bảng,dev
+ct136198250,Máy tính bảng,test
 ct135985101,Điện thoại,train
 ct136305920,Linh kiện máy tính,dev
 ct136240320,Máy tính bảng,train
@@ -1384,238 +1384,238 @@ ct136314388,"Máy ảnh, máy quay",train
 ct136245318,"Máy ảnh, máy quay",train
 ct136152037,Máy tính để bàn,train
 ct136290216,"Máy ảnh, máy quay",train
-ct135932948,Máy tính để bàn,train
+ct135932948,Máy tính để bàn,dev
 ct136322831,Laptop,train
 ct136339374,Điện thoại,train
-ct136329658,"Tivi, âm thanh",dev
+ct136329658,"Tivi, Âm thanh",test
 ct136314260,Linh kiện máy tính,train
 ct136302433,Laptop,train
 ct136282563,Máy tính bảng,train
 ct136336630,Linh kiện máy tính,train
-ct136260721,Máy tính bảng,train
-ct136239162,Máy tính bảng,train
-ct136308043,Thiết bị đeo thông minh,train
+ct136260721,Máy tính bảng,dev
+ct136239162,Máy tính bảng,dev
+ct136308043,"Phụ kiện (Màn hình, Chuột...)",test
 ct135574582,"Máy ảnh, máy quay",train
-ct136122143,Máy tính để bàn,train
-ct136340618,"Tivi, âm thanh",train
-ct136257445,Máy tính bảng,train
-ct136252019,Laptop,dev
+ct136122143,Máy tính để bàn,dev
+ct136340618,"Tivi, Âm thanh",test
+ct136257445,Máy tính bảng,test
+ct136252019,Laptop,test
 ct136293052,Máy tính bảng,train
-ct136284994,Thiết bị đeo thông minh,dev
-ct136331148,Thiết bị đeo thông minh,train
-ct136336644,"Tivi, âm thanh",train
-ct136319603,"Máy ảnh, máy quay",train
+ct136284994,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136331148,"Phụ kiện (Màn hình, Chuột...)",train
+ct136336644,"Tivi, Âm thanh",train
+ct136319603,"Máy ảnh, máy quay",dev
 ct136309547,Điện thoại,train
 ct136247560,Linh kiện máy tính,train
 ct136313831,Linh kiện máy tính,train
 ct136320843,Laptop,train
 ct136226571,"Máy ảnh, máy quay",train
 ct136307439,Linh kiện máy tính,train
-ct136334231,"Tivi, âm thanh",train
-ct136300809,Thiết bị đeo thông minh,dev
-ct136331728,Laptop,dev
-ct136295539,Máy tính bảng,test
+ct136334231,"Tivi, Âm thanh",train
+ct136300809,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136331728,Laptop,test
+ct136295539,Máy tính bảng,train
 ct129574201,Máy tính để bàn,train
 ct136287236,"Máy ảnh, máy quay",train
-ct136293756,Máy tính bảng,train
-ct128138517,Máy tính bảng,train
+ct136293756,Máy tính bảng,dev
+ct128138517,Máy tính bảng,dev
 ct129888364,Máy tính bảng,train
-ct122064936,Máy tính để bàn,dev
+ct122064936,Máy tính để bàn,train
 ct136307660,"Máy ảnh, máy quay",train
-ct135991752,Máy tính để bàn,test
-ct136332005,Thiết bị đeo thông minh,train
+ct135991752,Máy tính để bàn,train
+ct136332005,"Phụ kiện (Màn hình, Chuột...)",train
 ct136269186,"Máy ảnh, máy quay",train
 ct136186846,Máy tính để bàn,train
-ct136154101,Máy tính để bàn,train
-ct130972188,Máy tính bảng,dev
+ct136154101,Máy tính để bàn,test
+ct130972188,Máy tính bảng,train
 ct136312675,Linh kiện máy tính,train
 ct136309721,"Máy ảnh, máy quay",train
-ct135969783,Điện thoại,dev
+ct135969783,Điện thoại,test
 ct136201449,Điện thoại,train
-ct136172318,Máy tính để bàn,dev
+ct136172318,Máy tính để bàn,test
 ct136237584,"Máy ảnh, máy quay",dev
 ct136121123,Máy tính để bàn,train
-ct136280476,Thiết bị đeo thông minh,train
-ct132737314,"Tivi, âm thanh",train
-ct136284697,Thiết bị đeo thông minh,train
-ct135223055,"Tivi, âm thanh",train
+ct136280476,"Phụ kiện (Màn hình, Chuột...)",train
+ct132737314,"Tivi, Âm thanh",dev
+ct136284697,"Phụ kiện (Màn hình, Chuột...)",dev
+ct135223055,"Tivi, Âm thanh",train
 ct130414659,Laptop,train
-ct136332166,"Tivi, âm thanh",train
-ct136170451,"Máy ảnh, máy quay",test
+ct136332166,"Tivi, Âm thanh",train
+ct136170451,"Máy ảnh, máy quay",train
 ct126899299,Laptop,train
 ct136337174,Linh kiện máy tính,train
 ct135964561,Máy tính bảng,test
 ct136329617,Linh kiện máy tính,train
 ct136271130,Laptop,train
-ct136332409,Thiết bị đeo thông minh,train
+ct136332409,"Phụ kiện (Màn hình, Chuột...)",test
 ct136306179,Laptop,train
-ct134248327,"Tivi, âm thanh",train
+ct134248327,"Tivi, Âm thanh",train
 ct136219353,Máy tính để bàn,train
-ct136325497,"Máy ảnh, máy quay",test
+ct136325497,"Máy ảnh, máy quay",train
 ct136320630,Linh kiện máy tính,train
-ct136297662,Thiết bị đeo thông minh,train
+ct136297662,"Phụ kiện (Màn hình, Chuột...)",train
 ct136277340,"Máy ảnh, máy quay",train
 ct136307389,Linh kiện máy tính,train
 ct136340174,Điện thoại,test
-ct134985116,Máy tính để bàn,train
-ct136316995,"Máy ảnh, máy quay",test
-ct136339898,Điện thoại,test
-ct136337311,"Tivi, âm thanh",dev
+ct134985116,Máy tính để bàn,dev
+ct136316995,"Máy ảnh, máy quay",dev
+ct136339898,Điện thoại,dev
+ct136337311,"Tivi, Âm thanh",train
 ct136283514,Máy tính để bàn,train
-ct136331995,"Tivi, âm thanh",train
+ct136331995,"Tivi, Âm thanh",train
 ct136339167,Điện thoại,dev
 ct136322813,Linh kiện máy tính,train
 ct136320809,Laptop,test
-ct136329500,Thiết bị đeo thông minh,train
+ct136329500,"Phụ kiện (Màn hình, Chuột...)",train
 ct135957308,Máy tính bảng,train
 ct136241415,Máy tính bảng,train
-ct136334340,Laptop,test
-ct136339306,"Tivi, âm thanh",train
-ct136133956,"Tivi, âm thanh",test
+ct136334340,Laptop,dev
+ct136339306,"Tivi, Âm thanh",train
+ct136133956,"Tivi, Âm thanh",train
 ct127879009,"Máy ảnh, máy quay",train
-ct136321357,Thiết bị đeo thông minh,train
-ct133342809,Laptop,dev
-ct134252512,"Tivi, âm thanh",train
-ct91503609,"Tivi, âm thanh",dev
-ct136306312,Linh kiện máy tính,test
-ct136303875,Thiết bị đeo thông minh,train
+ct136321357,"Phụ kiện (Màn hình, Chuột...)",train
+ct133342809,Laptop,test
+ct134252512,"Tivi, Âm thanh",dev
+ct91503609,"Tivi, Âm thanh",train
+ct136306312,Linh kiện máy tính,dev
+ct136303875,"Phụ kiện (Màn hình, Chuột...)",train
 ct136267215,"Máy ảnh, máy quay",train
 ct134255055,Máy tính để bàn,train
-ct136326278,"Tivi, âm thanh",train
-ct136300420,Máy tính để bàn,train
+ct136326278,"Tivi, Âm thanh",train
+ct136300420,Máy tính để bàn,dev
 ct136345716,Laptop,dev
-ct136319651,"Máy ảnh, máy quay",train
-ct136327735,Thiết bị đeo thông minh,train
+ct136319651,"Máy ảnh, máy quay",dev
+ct136327735,"Phụ kiện (Màn hình, Chuột...)",test
 ct136315512,Linh kiện máy tính,train
-ct136289180,Thiết bị đeo thông minh,train
-ct136281957,Máy tính để bàn,train
+ct136289180,"Phụ kiện (Màn hình, Chuột...)",train
+ct136281957,Máy tính để bàn,test
 ct136286000,"Máy ảnh, máy quay",dev
-ct136319396,"Máy ảnh, máy quay",train
-ct136324866,Thiết bị đeo thông minh,train
+ct136319396,"Máy ảnh, máy quay",test
+ct136324866,"Phụ kiện (Màn hình, Chuột...)",train
 ct99850548,Linh kiện máy tính,train
-ct132091689,Máy tính bảng,test
+ct132091689,Máy tính bảng,train
 ct136338614,Điện thoại,test
 ct131745317,Laptop,test
 ct136308810,Linh kiện máy tính,train
-ct136301093,Thiết bị đeo thông minh,train
-ct136172625,Máy tính để bàn,train
+ct136301093,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136172625,Máy tính để bàn,dev
 ct136247789,"Máy ảnh, máy quay",train
-ct136337613,"Tivi, âm thanh",test
-ct136328192,"Tivi, âm thanh",train
+ct136337613,"Tivi, Âm thanh",train
+ct136328192,"Tivi, Âm thanh",test
 ct136340562,Điện thoại,train
-ct136287546,Thiết bị đeo thông minh,train
+ct136287546,"Phụ kiện (Màn hình, Chuột...)",train
 ct136340770,Điện thoại,train
-ct135206891,Laptop,dev
-ct136142119,Máy tính để bàn,dev
-ct136336993,"Tivi, âm thanh",train
-ct136295515,Thiết bị đeo thông minh,dev
-ct136232469,Máy tính bảng,train
+ct135206891,Laptop,test
+ct136142119,Máy tính để bàn,train
+ct136336993,"Tivi, Âm thanh",train
+ct136295515,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136232469,Máy tính bảng,test
 ct136300011,Linh kiện máy tính,train
 ct136342481,Laptop,train
-ct136306395,"Máy ảnh, máy quay",train
-ct136296914,Máy tính để bàn,train
-ct136263081,Máy tính bảng,train
-ct136324279,Thiết bị đeo thông minh,train
-ct136270865,"Máy ảnh, máy quay",dev
+ct136306395,"Máy ảnh, máy quay",test
+ct136296914,Máy tính để bàn,dev
+ct136263081,Máy tính bảng,test
+ct136324279,"Phụ kiện (Màn hình, Chuột...)",test
+ct136270865,"Máy ảnh, máy quay",train
 ct136266956,"Máy ảnh, máy quay",train
 ct136325413,Linh kiện máy tính,train
-ct129699758,Máy tính bảng,train
-ct136326788,"Tivi, âm thanh",train
-ct136289848,Máy tính để bàn,train
-ct136294511,Máy tính bảng,test
+ct129699758,Máy tính bảng,dev
+ct136326788,"Tivi, Âm thanh",train
+ct136289848,Máy tính để bàn,test
+ct136294511,Máy tính bảng,train
 ct132776730,Laptop,train
-ct136304956,Máy tính để bàn,dev
-ct136341731,"Tivi, âm thanh",train
+ct136304956,Máy tính để bàn,train
+ct136341731,"Tivi, Âm thanh",train
 ct136322088,Laptop,train
-ct134815628,Máy tính bảng,train
-ct115878490,"Tivi, âm thanh",train
+ct134815628,Máy tính bảng,dev
+ct115878490,"Tivi, Âm thanh",dev
 ct136301748,Linh kiện máy tính,dev
-ct136145924,"Tivi, âm thanh",train
+ct136145924,"Tivi, Âm thanh",test
 ct136342105,Điện thoại,train
 ct136322858,Linh kiện máy tính,train
 ct136302937,Linh kiện máy tính,train
 ct136342320,Laptop,train
-ct136341385,Điện thoại,dev
+ct136341385,Điện thoại,test
 ct136265463,Máy tính bảng,train
-ct136344141,"Tivi, âm thanh",train
-ct136279792,Thiết bị đeo thông minh,train
+ct136344141,"Tivi, Âm thanh",train
+ct136279792,"Phụ kiện (Màn hình, Chuột...)",train
 ct136248711,Máy tính bảng,train
 ct136269134,"Máy ảnh, máy quay",dev
-ct136148849,Máy tính để bàn,test
-ct136310412,Linh kiện máy tính,dev
+ct136148849,Máy tính để bàn,train
+ct136310412,Linh kiện máy tính,test
 ct136319533,"Máy ảnh, máy quay",train
-ct136277336,Máy tính bảng,test
-ct136263565,"Tivi, âm thanh",train
+ct136277336,Máy tính bảng,train
+ct136263565,"Tivi, Âm thanh",train
 ct136326009,Linh kiện máy tính,dev
 ct136295466,Máy tính bảng,train
-ct136042675,"Tivi, âm thanh",train
+ct136042675,"Tivi, Âm thanh",train
 ct133375787,Máy tính bảng,train
 ct136293136,Máy tính để bàn,train
 ct135339387,Laptop,train
-ct136330376,"Tivi, âm thanh",train
+ct136330376,"Tivi, Âm thanh",train
 ct133238329,Máy tính bảng,train
-ct136333769,"Tivi, âm thanh",train
+ct136333769,"Tivi, Âm thanh",train
 ct134975922,Máy tính bảng,test
-ct133532686,"Tivi, âm thanh",train
+ct133532686,"Tivi, Âm thanh",train
 ct136340585,Điện thoại,test
-ct136258615,"Tivi, âm thanh",train
-ct133459619,Máy tính để bàn,test
-ct136251406,Máy tính bảng,train
+ct136258615,"Tivi, Âm thanh",train
+ct133459619,Máy tính để bàn,train
+ct136251406,Máy tính bảng,dev
 ct135210894,Máy tính để bàn,train
 ct136321705,"Máy ảnh, máy quay",train
 ct136324403,Linh kiện máy tính,train
 ct136312502,Linh kiện máy tính,train
 ct136336534,Laptop,train
-ct93299020,"Tivi, âm thanh",train
+ct93299020,"Tivi, Âm thanh",dev
 ct136341382,Điện thoại,dev
 ct135792052,Điện thoại,train
-ct134891183,"Tivi, âm thanh",train
-ct136265066,"Máy ảnh, máy quay",dev
-ct135989373,Máy tính bảng,train
+ct134891183,"Tivi, Âm thanh",train
+ct136265066,"Máy ảnh, máy quay",train
+ct135989373,Máy tính bảng,test
 ct127596314,Laptop,train
 ct136258664,Máy tính bảng,train
-ct122351296,"Tivi, âm thanh",dev
-ct116736762,"Tivi, âm thanh",dev
-ct136131693,Máy tính để bàn,train
+ct122351296,"Tivi, Âm thanh",dev
+ct116736762,"Tivi, Âm thanh",test
+ct136131693,Máy tính để bàn,dev
 ct135875202,Điện thoại,train
 ct136287238,"Máy ảnh, máy quay",train
-ct136318642,"Máy ảnh, máy quay",train
-ct136230005,"Máy ảnh, máy quay",train
-ct136300701,Thiết bị đeo thông minh,train
-ct136341929,"Tivi, âm thanh",test
-ct136338938,"Tivi, âm thanh",train
+ct136318642,"Máy ảnh, máy quay",dev
+ct136230005,"Máy ảnh, máy quay",test
+ct136300701,"Phụ kiện (Màn hình, Chuột...)",test
+ct136341929,"Tivi, Âm thanh",train
+ct136338938,"Tivi, Âm thanh",train
 ct136334830,Laptop,train
-ct136332236,Điện thoại,dev
-ct136333765,Thiết bị đeo thông minh,dev
-ct136306148,Thiết bị đeo thông minh,train
+ct136332236,Điện thoại,test
+ct136333765,"Phụ kiện (Màn hình, Chuột...)",train
+ct136306148,"Phụ kiện (Màn hình, Chuột...)",train
 ct136339653,Điện thoại,train
-ct136301077,Thiết bị đeo thông minh,train
+ct136301077,"Phụ kiện (Màn hình, Chuột...)",train
 ct136271155,"Máy ảnh, máy quay",train
 ct136131093,Máy tính để bàn,train
 ct136300660,Linh kiện máy tính,train
 ct136328751,Linh kiện máy tính,train
 ct136286681,Máy tính bảng,test
 ct136258715,Laptop,dev
-ct136326620,Thiết bị đeo thông minh,dev
+ct136326620,"Phụ kiện (Màn hình, Chuột...)",train
 ct136303726,Linh kiện máy tính,test
-ct136327965,Thiết bị đeo thông minh,train
+ct136327965,"Phụ kiện (Màn hình, Chuột...)",train
 ct135100399,Laptop,train
-ct136277959,Thiết bị đeo thông minh,train
-ct136248507,"Máy ảnh, máy quay",dev
-ct136306844,Thiết bị đeo thông minh,dev
-ct116790748,Máy tính để bàn,train
+ct136277959,"Phụ kiện (Màn hình, Chuột...)",test
+ct136248507,"Máy ảnh, máy quay",test
+ct136306844,"Phụ kiện (Màn hình, Chuột...)",train
+ct116790748,Máy tính để bàn,dev
 ct136283523,"Máy ảnh, máy quay",train
 ct136258956,Máy tính bảng,train
 ct136330816,Linh kiện máy tính,test
-ct136309079,Máy tính để bàn,test
+ct136309079,Máy tính để bàn,train
 ct134414070,Laptop,train
 ct136266213,"Máy ảnh, máy quay",dev
 ct134663263,Điện thoại,train
 ct136209728,"Máy ảnh, máy quay",train
-ct136327054,"Tivi, âm thanh",train
+ct136327054,"Tivi, Âm thanh",train
 ct136267998,Máy tính bảng,train
 ct134917233,Máy tính để bàn,dev
-ct136292030,Máy tính bảng,train
+ct136292030,Máy tính bảng,dev
 ct136243238,"Máy ảnh, máy quay",train
 ct136189510,Laptop,train
 ct135183443,Máy tính để bàn,train
@@ -1624,35 +1624,35 @@ ct136311259,"Máy ảnh, máy quay",train
 ct136324631,Linh kiện máy tính,train
 ct136278610,Máy tính bảng,train
 ct136308225,Linh kiện máy tính,train
-ct131518136,"Tivi, âm thanh",train
-ct136247786,"Máy ảnh, máy quay",test
-ct136342606,"Tivi, âm thanh",test
-ct130392909,"Tivi, âm thanh",dev
-ct136277421,Thiết bị đeo thông minh,test
+ct131518136,"Tivi, Âm thanh",dev
+ct136247786,"Máy ảnh, máy quay",train
+ct136342606,"Tivi, Âm thanh",train
+ct130392909,"Tivi, Âm thanh",train
+ct136277421,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136253359,"Máy ảnh, máy quay",train
-ct136344099,Laptop,test
-ct136307803,Thiết bị đeo thông minh,test
-ct136318563,"Máy ảnh, máy quay",test
-ct136279112,"Máy ảnh, máy quay",train
+ct136344099,Laptop,dev
+ct136307803,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136318563,"Máy ảnh, máy quay",dev
+ct136279112,"Máy ảnh, máy quay",test
 ct136315279,Linh kiện máy tính,dev
 ct136340592,Điện thoại,train
 ct136306293,Linh kiện máy tính,dev
-ct136340813,Điện thoại,test
+ct136340813,Điện thoại,dev
 ct135494916,Máy tính bảng,train
 ct136278501,"Máy ảnh, máy quay",train
 ct136334603,Linh kiện máy tính,dev
 ct136180644,Máy tính để bàn,train
 ct136316755,Linh kiện máy tính,dev
-ct136291580,Thiết bị đeo thông minh,test
+ct136291580,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136307562,Linh kiện máy tính,train
-ct132623224,"Tivi, âm thanh",test
+ct132623224,"Tivi, Âm thanh",train
 ct136253011,Máy tính bảng,train
-ct136279489,Máy tính bảng,train
-ct136247372,Máy tính bảng,dev
+ct136279489,Máy tính bảng,test
+ct136247372,Máy tính bảng,train
 ct136225678,Máy tính để bàn,train
 ct136341532,Laptop,train
-ct136331261,"Tivi, âm thanh",train
-ct136283282,"Máy ảnh, máy quay",train
+ct136331261,"Tivi, Âm thanh",test
+ct136283282,"Máy ảnh, máy quay",test
 ct136323709,Laptop,train
 ct136140006,Máy tính để bàn,train
 ct136325282,Linh kiện máy tính,train
@@ -1660,842 +1660,842 @@ ct136328111,Linh kiện máy tính,test
 ct136330350,Laptop,train
 ct136343480,Laptop,train
 ct136094105,Laptop,dev
-ct135586701,Máy tính để bàn,train
-ct136339493,"Tivi, âm thanh",train
-ct136328837,Laptop,dev
+ct135586701,Máy tính để bàn,test
+ct136339493,"Tivi, Âm thanh",dev
+ct136328837,Laptop,test
 ct136174320,Máy tính để bàn,train
-ct136237241,"Máy ảnh, máy quay",test
+ct136237241,"Máy ảnh, máy quay",train
 ct136291679,Máy tính để bàn,train
 ct136241871,Máy tính bảng,train
 ct136340031,Điện thoại,train
-ct136277613,Thiết bị đeo thông minh,test
+ct136277613,"Phụ kiện (Màn hình, Chuột...)",train
 ct136249888,"Máy ảnh, máy quay",train
 ct136118522,Máy tính để bàn,train
-ct122950790,"Tivi, âm thanh",test
+ct122950790,"Tivi, Âm thanh",train
 ct133943394,Điện thoại,train
 ct134971694,Điện thoại,dev
 ct136329907,Laptop,train
 ct130480961,Laptop,train
-ct136304352,Thiết bị đeo thông minh,train
+ct136304352,"Phụ kiện (Màn hình, Chuột...)",train
 ct136211320,Máy tính để bàn,train
-ct136322361,Thiết bị đeo thông minh,train
+ct136322361,"Phụ kiện (Màn hình, Chuột...)",train
 ct135651143,Máy tính bảng,train
 ct136256123,Máy tính bảng,train
 ct136325691,Linh kiện máy tính,dev
 ct133537999,Laptop,train
 ct136108421,Điện thoại,train
-ct135456450,Máy tính bảng,test
-ct136335963,"Tivi, âm thanh",dev
-ct136333118,Thiết bị đeo thông minh,train
-ct136340918,"Tivi, âm thanh",train
-ct136302324,Thiết bị đeo thông minh,train
-ct136333902,"Tivi, âm thanh",train
+ct135456450,Máy tính bảng,train
+ct136335963,"Tivi, Âm thanh",train
+ct136333118,"Phụ kiện (Màn hình, Chuột...)",train
+ct136340918,"Tivi, Âm thanh",test
+ct136302324,"Phụ kiện (Màn hình, Chuột...)",train
+ct136333902,"Tivi, Âm thanh",train
 ct136127698,Máy tính để bàn,train
-ct135945956,"Tivi, âm thanh",train
+ct135945956,"Tivi, Âm thanh",train
 ct136305264,Máy tính để bàn,train
 ct136275300,"Máy ảnh, máy quay",train
-ct136286223,Thiết bị đeo thông minh,test
+ct136286223,"Phụ kiện (Màn hình, Chuột...)",train
 ct136326409,Laptop,train
 ct136338465,Điện thoại,test
-ct136317938,"Tivi, âm thanh",train
+ct136317938,"Tivi, Âm thanh",train
 ct136275426,"Máy ảnh, máy quay",train
-ct136322672,Thiết bị đeo thông minh,train
+ct136322672,"Phụ kiện (Màn hình, Chuột...)",train
 ct129977428,Điện thoại,train
 ct136341845,Laptop,test
 ct136308758,"Máy ảnh, máy quay",train
-ct136330758,Linh kiện máy tính,dev
+ct136330758,Linh kiện máy tính,test
 ct136341387,Điện thoại,train
-ct136336515,"Tivi, âm thanh",train
-ct136306398,"Máy ảnh, máy quay",train
-ct136326470,"Tivi, âm thanh",train
+ct136336515,"Tivi, Âm thanh",test
+ct136306398,"Máy ảnh, máy quay",dev
+ct136326470,"Tivi, Âm thanh",dev
 ct135867285,Laptop,train
-ct136165041,Máy tính để bàn,train
-ct136304558,Thiết bị đeo thông minh,train
+ct136165041,Máy tính để bàn,dev
+ct136304558,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136281365,Máy tính để bàn,train
-ct136304808,Thiết bị đeo thông minh,dev
-ct136165638,Máy tính để bàn,train
-ct136303299,Thiết bị đeo thông minh,train
+ct136304808,"Phụ kiện (Màn hình, Chuột...)",test
+ct136165638,Máy tính để bàn,test
+ct136303299,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136329644,Linh kiện máy tính,train
 ct136201637,Máy tính để bàn,train
 ct134702118,Máy tính để bàn,train
-ct116813435,Máy tính để bàn,dev
-ct136288251,"Máy ảnh, máy quay",train
-ct135304956,Điện thoại,dev
+ct116813435,Máy tính để bàn,test
+ct136288251,"Máy ảnh, máy quay",test
+ct135304956,Điện thoại,train
 ct136327390,Linh kiện máy tính,train
 ct136335114,Linh kiện máy tính,train
-ct136322186,Laptop,test
+ct136322186,Laptop,dev
 ct136333102,Laptop,train
 ct136335628,Laptop,train
 ct136244055,"Máy ảnh, máy quay",train
-ct136229047,Máy tính bảng,train
-ct136327573,Thiết bị đeo thông minh,train
+ct136229047,Máy tính bảng,dev
+ct136327573,"Phụ kiện (Màn hình, Chuột...)",test
 ct136083350,Điện thoại,train
 ct136333505,Linh kiện máy tính,train
 ct136289361,Máy tính bảng,train
 ct135949145,Laptop,train
 ct136295169,Máy tính bảng,train
 ct136342401,Laptop,train
-ct136295953,Thiết bị đeo thông minh,train
+ct136295953,"Phụ kiện (Màn hình, Chuột...)",train
 ct136279875,"Máy ảnh, máy quay",train
-ct136277349,Thiết bị đeo thông minh,train
+ct136277349,"Phụ kiện (Màn hình, Chuột...)",train
 ct136338542,Điện thoại,train
-ct136334777,"Tivi, âm thanh",train
+ct136334777,"Tivi, Âm thanh",train
 ct126677085,Laptop,train
 ct136141000,Máy tính để bàn,train
 ct136280821,"Máy ảnh, máy quay",train
 ct136341835,Điện thoại,train
-ct136274857,"Tivi, âm thanh",train
+ct136274857,"Tivi, Âm thanh",dev
 ct133338657,Máy tính để bàn,train
 ct136323062,Laptop,train
 ct134604625,"Máy ảnh, máy quay",train
 ct136111841,Máy tính để bàn,train
-ct136339123,"Tivi, âm thanh",dev
-ct136292041,Thiết bị đeo thông minh,test
-ct136252921,Máy tính bảng,dev
-ct136176279,Máy tính để bàn,train
+ct136339123,"Tivi, Âm thanh",train
+ct136292041,"Phụ kiện (Màn hình, Chuột...)",train
+ct136252921,Máy tính bảng,train
+ct136176279,Máy tính để bàn,dev
 ct136233674,Máy tính bảng,train
-ct130678868,"Tivi, âm thanh",train
+ct130678868,"Tivi, Âm thanh",train
 ct133577591,Laptop,train
-ct136328512,Thiết bị đeo thông minh,train
-ct136218366,Máy tính để bàn,dev
-ct135882151,Laptop,test
+ct136328512,"Phụ kiện (Màn hình, Chuột...)",test
+ct136218366,Máy tính để bàn,train
+ct135882151,Laptop,dev
 ct136340661,Điện thoại,train
 ct136313586,Linh kiện máy tính,train
 ct136165708,Máy tính để bàn,train
-ct136249416,"Máy ảnh, máy quay",train
+ct136249416,"Máy ảnh, máy quay",test
 ct136323113,Linh kiện máy tính,train
 ct135048538,Máy tính bảng,train
 ct136078303,Điện thoại,test
-ct134954816,"Tivi, âm thanh",train
+ct134954816,"Tivi, Âm thanh",train
 ct136191625,Máy tính để bàn,test
-ct136324123,Thiết bị đeo thông minh,train
+ct136324123,"Phụ kiện (Màn hình, Chuột...)",train
 ct126398685,Điện thoại,train
 ct135539725,Máy tính bảng,train
 ct135312297,Máy tính bảng,train
 ct136236759,"Máy ảnh, máy quay",train
 ct136315822,Linh kiện máy tính,test
-ct136327129,Thiết bị đeo thông minh,train
-ct136256460,Máy tính bảng,train
-ct136326939,Thiết bị đeo thông minh,dev
-ct136327716,"Tivi, âm thanh",train
+ct136327129,"Phụ kiện (Màn hình, Chuột...)",train
+ct136256460,Máy tính bảng,dev
+ct136326939,"Phụ kiện (Màn hình, Chuột...)",train
+ct136327716,"Tivi, Âm thanh",train
 ct136324131,Linh kiện máy tính,train
-ct136298400,Thiết bị đeo thông minh,train
-ct136255953,"Máy ảnh, máy quay",train
+ct136298400,"Phụ kiện (Màn hình, Chuột...)",train
+ct136255953,"Máy ảnh, máy quay",dev
 ct136324896,Linh kiện máy tính,dev
-ct134446266,Điện thoại,dev
-ct136328520,Thiết bị đeo thông minh,test
-ct136183070,Máy tính để bàn,train
-ct136304183,Máy tính để bàn,test
+ct134446266,Điện thoại,train
+ct136328520,"Phụ kiện (Màn hình, Chuột...)",train
+ct136183070,Máy tính để bàn,dev
+ct136304183,Máy tính để bàn,train
 ct136229121,Máy tính bảng,train
-ct136330896,Laptop,test
+ct136330896,Laptop,dev
 ct135123540,Điện thoại,train
 ct136259644,Laptop,train
-ct136206119,Máy tính để bàn,test
-ct134641070,Máy tính để bàn,dev
+ct136206119,Máy tính để bàn,train
+ct134641070,Máy tính để bàn,train
 ct136340415,Điện thoại,train
-ct136284003,Thiết bị đeo thông minh,train
+ct136284003,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136174392,Máy tính để bàn,train
 ct136340738,Điện thoại,train
 ct135581100,Laptop,train
-ct136334992,"Tivi, âm thanh",train
+ct136334992,"Tivi, Âm thanh",dev
 ct136325004,Linh kiện máy tính,train
 ct136120372,Laptop,train
-ct136252557,Thiết bị đeo thông minh,train
-ct136334705,"Tivi, âm thanh",dev
-ct136303939,"Tivi, âm thanh",train
+ct136252557,"Phụ kiện (Màn hình, Chuột...)",train
+ct136334705,"Tivi, Âm thanh",train
+ct136303939,"Tivi, Âm thanh",train
 ct136326616,Linh kiện máy tính,train
 ct136334426,Linh kiện máy tính,train
 ct136283379,"Máy ảnh, máy quay",test
 ct136304739,Linh kiện máy tính,train
-ct135624574,Laptop,test
-ct136341644,Điện thoại,dev
-ct136277152,Máy tính bảng,train
-ct136343935,Laptop,test
+ct135624574,Laptop,dev
+ct136341644,Điện thoại,train
+ct136277152,Máy tính bảng,dev
+ct136343935,Laptop,dev
 ct104284514,Laptop,train
 ct136339434,Điện thoại,train
 ct136339494,Điện thoại,train
 ct136238776,Máy tính bảng,train
-ct131193544,"Tivi, âm thanh",dev
+ct131193544,"Tivi, Âm thanh",test
 ct136268948,"Máy ảnh, máy quay",train
 ct136323970,Linh kiện máy tính,train
-ct135934013,"Tivi, âm thanh",train
-ct136268001,Máy tính bảng,dev
-ct136332190,Thiết bị đeo thông minh,train
-ct136331701,Laptop,dev
+ct135934013,"Tivi, Âm thanh",train
+ct136268001,Máy tính bảng,train
+ct136332190,"Phụ kiện (Màn hình, Chuột...)",train
+ct136331701,Laptop,test
 ct136229327,Máy tính bảng,train
-ct136294441,Máy tính bảng,dev
-ct136330400,Laptop,test
+ct136294441,Máy tính bảng,train
+ct136330400,Laptop,dev
 ct136095190,Máy tính bảng,train
-ct133265713,"Máy ảnh, máy quay",test
-ct135971109,Máy tính để bàn,dev
-ct136198823,Máy tính bảng,dev
+ct133265713,"Máy ảnh, máy quay",dev
+ct135971109,Máy tính để bàn,train
+ct136198823,Máy tính bảng,train
 ct136325670,Laptop,train
 ct136278112,Máy tính để bàn,train
 ct136328853,Laptop,train
 ct136342210,Laptop,test
-ct136266398,"Máy ảnh, máy quay",test
+ct136266398,"Máy ảnh, máy quay",train
 ct135944238,Laptop,test
-ct136339501,Điện thoại,test
-ct136329638,"Tivi, âm thanh",train
+ct136339501,Điện thoại,dev
+ct136329638,"Tivi, Âm thanh",train
 ct136341561,Điện thoại,train
-ct136335236,"Tivi, âm thanh",dev
+ct136335236,"Tivi, Âm thanh",train
 ct136335679,Laptop,train
 ct136189705,Laptop,train
 ct136339091,Linh kiện máy tính,train
 ct136259931,Máy tính bảng,train
-ct136063986,Máy tính để bàn,train
-ct136326422,Laptop,test
-ct136195783,Máy tính để bàn,test
+ct136063986,Máy tính để bàn,dev
+ct136326422,Laptop,dev
+ct136195783,Máy tính để bàn,train
 ct136317866,Linh kiện máy tính,train
 ct136303082,Linh kiện máy tính,dev
 ct136322902,Laptop,train
-ct136290570,Thiết bị đeo thông minh,train
-ct136329259,"Tivi, âm thanh",train
+ct136290570,"Phụ kiện (Màn hình, Chuột...)",test
+ct136329259,"Tivi, Âm thanh",test
 ct136263361,Điện thoại,train
-ct136299559,Thiết bị đeo thông minh,train
+ct136299559,"Phụ kiện (Màn hình, Chuột...)",train
 ct136288518,Máy tính để bàn,train
 ct132841680,Laptop,test
 ct136314170,Linh kiện máy tính,train
 ct135772207,Máy tính để bàn,train
 ct136327904,Linh kiện máy tính,train
-ct136321375,Thiết bị đeo thông minh,train
-ct136253835,"Máy ảnh, máy quay",dev
+ct136321375,"Phụ kiện (Màn hình, Chuột...)",test
+ct136253835,"Máy ảnh, máy quay",train
 ct136344254,Laptop,dev
 ct136342929,Laptop,train
 ct136326153,Linh kiện máy tính,train
-ct136336985,"Tivi, âm thanh",train
+ct136336985,"Tivi, Âm thanh",train
 ct136236774,Máy tính bảng,train
 ct135754712,"Máy ảnh, máy quay",train
 ct136325935,Laptop,train
 ct136343085,Laptop,test
-ct135629862,Máy tính bảng,test
-ct136290083,Máy tính để bàn,test
+ct135629862,Máy tính bảng,train
+ct136290083,Máy tính để bàn,train
 ct136212023,Máy tính để bàn,train
-ct135043719,Máy tính để bàn,dev
+ct135043719,Máy tính để bàn,test
 ct134467111,"Máy ảnh, máy quay",train
 ct136240281,"Máy ảnh, máy quay",train
 ct136268617,Máy tính bảng,train
-ct136284303,Thiết bị đeo thông minh,train
+ct136284303,"Phụ kiện (Màn hình, Chuột...)",train
 ct136279933,"Máy ảnh, máy quay",train
 ct136122732,Máy tính để bàn,train
-ct134948895,Máy tính để bàn,dev
+ct134948895,Máy tính để bàn,train
 ct112600412,Điện thoại,train
 ct136241977,"Máy ảnh, máy quay",train
 ct136330762,Laptop,train
-ct115637167,"Tivi, âm thanh",test
+ct115637167,"Tivi, Âm thanh",train
 ct136299388,Linh kiện máy tính,train
-ct136201330,Thiết bị đeo thông minh,dev
-ct136326607,"Tivi, âm thanh",train
-ct135685366,Thiết bị đeo thông minh,train
+ct136201330,"Phụ kiện (Màn hình, Chuột...)",train
+ct136326607,"Tivi, Âm thanh",train
+ct135685366,"Phụ kiện (Màn hình, Chuột...)",train
 ct136311785,"Máy ảnh, máy quay",train
 ct136338533,Điện thoại,train
 ct136287681,Máy tính bảng,train
-ct136205370,Máy tính để bàn,train
+ct136205370,Máy tính để bàn,test
 ct136333483,Laptop,train
 ct136311758,Linh kiện máy tính,train
-ct136301330,Thiết bị đeo thông minh,train
+ct136301330,"Phụ kiện (Màn hình, Chuột...)",train
 ct136307102,Máy tính để bàn,train
 ct136163442,Máy tính để bàn,train
-ct136326660,"Tivi, âm thanh",train
-ct136262188,"Tivi, âm thanh",train
+ct136326660,"Tivi, Âm thanh",dev
+ct136262188,"Tivi, Âm thanh",dev
 ct136322479,Laptop,test
 ct109891206,Điện thoại,train
-ct136331139,Thiết bị đeo thông minh,train
+ct136331139,"Phụ kiện (Màn hình, Chuột...)",train
 ct117161225,Máy tính để bàn,train
 ct135784451,Laptop,train
 ct136279014,Máy tính để bàn,train
 ct136334442,Laptop,train
-ct136278166,"Máy ảnh, máy quay",test
-ct136211348,"Tivi, âm thanh",train
+ct136278166,"Máy ảnh, máy quay",dev
+ct136211348,"Tivi, Âm thanh",train
 ct136123212,Máy tính để bàn,train
-ct128308144,"Tivi, âm thanh",train
-ct136206721,Điện thoại,train
-ct136303983,"Tivi, âm thanh",dev
-ct136288564,Máy tính để bàn,train
+ct128308144,"Tivi, Âm thanh",train
+ct136206721,Điện thoại,dev
+ct136303983,"Tivi, Âm thanh",dev
+ct136288564,Máy tính để bàn,test
 ct136341281,Laptop,test
 ct136339544,Linh kiện máy tính,dev
 ct136323845,Linh kiện máy tính,train
-ct135965897,"Tivi, âm thanh",test
+ct135965897,"Tivi, Âm thanh",train
 ct136256521,Máy tính bảng,train
 ct135699460,Laptop,train
-ct136184934,Máy tính để bàn,dev
+ct136184934,Máy tính để bàn,train
 ct136317149,Linh kiện máy tính,train
 ct136241668,"Máy ảnh, máy quay",train
 ct136257780,"Máy ảnh, máy quay",train
-ct136239399,"Máy ảnh, máy quay",train
-ct136297796,Thiết bị đeo thông minh,train
-ct136298679,Máy tính để bàn,test
+ct136239399,"Máy ảnh, máy quay",dev
+ct136297796,"Phụ kiện (Màn hình, Chuột...)",train
+ct136298679,Máy tính để bàn,train
 ct136323840,Laptop,train
-ct136322729,Thiết bị đeo thông minh,train
+ct136322729,"Phụ kiện (Màn hình, Chuột...)",train
 ct136312109,Linh kiện máy tính,train
 ct136258930,"Máy ảnh, máy quay",train
-ct136323827,"Máy ảnh, máy quay",train
-ct136196002,Máy tính để bàn,test
+ct136323827,"Máy ảnh, máy quay",test
+ct136196002,Máy tính để bàn,train
 ct136321678,"Máy ảnh, máy quay",test
-ct136307785,Thiết bị đeo thông minh,train
-ct136295125,Thiết bị đeo thông minh,train
-ct136328087,Thiết bị đeo thông minh,train
-ct136268661,Máy tính bảng,test
+ct136307785,"Phụ kiện (Màn hình, Chuột...)",test
+ct136295125,"Phụ kiện (Màn hình, Chuột...)",train
+ct136328087,"Phụ kiện (Màn hình, Chuột...)",train
+ct136268661,Máy tính bảng,train
 ct129538578,Máy tính để bàn,train
 ct136341674,Điện thoại,train
 ct136315972,Linh kiện máy tính,test
-ct136181910,Máy tính để bàn,dev
+ct136181910,Máy tính để bàn,test
 ct136272073,Máy tính bảng,train
 ct136318869,Linh kiện máy tính,train
-ct136287817,Thiết bị đeo thông minh,dev
-ct136338241,"Tivi, âm thanh",train
-ct136203167,Máy tính để bàn,train
+ct136287817,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136338241,"Tivi, Âm thanh",train
+ct136203167,Máy tính để bàn,test
 ct136326141,Linh kiện máy tính,train
 ct136270283,Laptop,train
-ct136306301,Thiết bị đeo thông minh,train
-ct136259753,"Máy ảnh, máy quay",test
-ct136305758,Thiết bị đeo thông minh,train
+ct136306301,"Phụ kiện (Màn hình, Chuột...)",train
+ct136259753,"Máy ảnh, máy quay",train
+ct136305758,"Phụ kiện (Màn hình, Chuột...)",train
 ct118330977,Laptop,train
-ct136265703,Máy tính bảng,train
-ct136296918,Thiết bị đeo thông minh,train
-ct136327101,Thiết bị đeo thông minh,train
+ct136265703,Máy tính bảng,test
+ct136296918,"Phụ kiện (Màn hình, Chuột...)",train
+ct136327101,"Phụ kiện (Màn hình, Chuột...)",train
 ct136314082,"Máy ảnh, máy quay",train
-ct136247218,Máy tính bảng,train
-ct136298100,Máy tính để bàn,dev
+ct136247218,Máy tính bảng,dev
+ct136298100,Máy tính để bàn,train
 ct136268698,"Máy ảnh, máy quay",train
 ct136319582,Linh kiện máy tính,train
 ct136325543,Laptop,train
-ct136332527,Thiết bị đeo thông minh,train
+ct136332527,"Phụ kiện (Màn hình, Chuột...)",train
 ct136330233,Linh kiện máy tính,train
 ct128981769,Điện thoại,train
 ct135285656,Điện thoại,train
 ct136092307,Linh kiện máy tính,dev
 ct135704776,Máy tính để bàn,train
-ct135368451,"Máy ảnh, máy quay",train
-ct136148747,Máy tính để bàn,test
+ct135368451,"Máy ảnh, máy quay",test
+ct136148747,Máy tính để bàn,train
 ct136301918,Laptop,train
 ct136268678,"Máy ảnh, máy quay",train
-ct136153119,Máy tính bảng,dev
-ct136327340,"Tivi, âm thanh",train
-ct136322262,Thiết bị đeo thông minh,train
-ct136183850,Máy tính bảng,train
-ct136307570,Thiết bị đeo thông minh,train
+ct136153119,Máy tính bảng,train
+ct136327340,"Tivi, Âm thanh",train
+ct136322262,"Phụ kiện (Màn hình, Chuột...)",test
+ct136183850,Máy tính bảng,dev
+ct136307570,"Phụ kiện (Màn hình, Chuột...)",train
 ct136093030,Laptop,train
 ct136318336,Linh kiện máy tính,train
-ct136249684,"Máy ảnh, máy quay",dev
-ct136258693,Máy tính bảng,dev
+ct136249684,"Máy ảnh, máy quay",train
+ct136258693,Máy tính bảng,train
 ct136240047,Máy tính bảng,train
 ct136332414,Laptop,train
 ct136308038,Linh kiện máy tính,test
-ct136323809,Thiết bị đeo thông minh,train
+ct136323809,"Phụ kiện (Màn hình, Chuột...)",train
 ct136307872,Linh kiện máy tính,test
-ct136274321,"Máy ảnh, máy quay",train
+ct136274321,"Máy ảnh, máy quay",dev
 ct136337237,Laptop,dev
 ct111236557,Laptop,train
-ct136307013,Thiết bị đeo thông minh,train
+ct136307013,"Phụ kiện (Màn hình, Chuột...)",train
 ct136320884,Laptop,train
 ct135859427,Laptop,train
-ct123263864,Máy tính bảng,test
-ct136297765,Thiết bị đeo thông minh,train
-ct136325533,Thiết bị đeo thông minh,train
-ct136277502,"Máy ảnh, máy quay",dev
-ct136326878,"Tivi, âm thanh",train
+ct123263864,Máy tính bảng,dev
+ct136297765,"Phụ kiện (Màn hình, Chuột...)",train
+ct136325533,"Phụ kiện (Màn hình, Chuột...)",train
+ct136277502,"Máy ảnh, máy quay",train
+ct136326878,"Tivi, Âm thanh",train
 ct136140353,"Máy ảnh, máy quay",train
-ct136321897,Thiết bị đeo thông minh,dev
+ct136321897,"Phụ kiện (Màn hình, Chuột...)",test
 ct134815517,Linh kiện máy tính,train
 ct136116858,Linh kiện máy tính,train
 ct136283230,Máy tính bảng,train
-ct136301844,Thiết bị đeo thông minh,train
-ct136319852,"Máy ảnh, máy quay",test
-ct136291021,Thiết bị đeo thông minh,dev
-ct136322801,Thiết bị đeo thông minh,train
+ct136301844,"Phụ kiện (Màn hình, Chuột...)",train
+ct136319852,"Máy ảnh, máy quay",dev
+ct136291021,"Phụ kiện (Màn hình, Chuột...)",train
+ct136322801,"Phụ kiện (Màn hình, Chuột...)",train
 ct136338991,Linh kiện máy tính,train
 ct136329497,Laptop,train
 ct135360593,Điện thoại,dev
-ct136297916,Thiết bị đeo thông minh,train
-ct135676525,"Máy ảnh, máy quay",test
-ct136250096,"Máy ảnh, máy quay",test
+ct136297916,"Phụ kiện (Màn hình, Chuột...)",test
+ct135676525,"Máy ảnh, máy quay",train
+ct136250096,"Máy ảnh, máy quay",dev
 ct136339373,Điện thoại,train
-ct135371292,Thiết bị đeo thông minh,dev
-ct135432613,"Tivi, âm thanh",dev
-ct136252801,"Máy ảnh, máy quay",train
-ct136335040,"Tivi, âm thanh",dev
-ct135998489,Laptop,test
-ct135991187,"Tivi, âm thanh",train
+ct135371292,"Phụ kiện (Màn hình, Chuột...)",train
+ct135432613,"Tivi, Âm thanh",train
+ct136252801,"Máy ảnh, máy quay",dev
+ct136335040,"Tivi, Âm thanh",train
+ct135998489,Laptop,dev
+ct135991187,"Tivi, Âm thanh",dev
 ct136316655,Linh kiện máy tính,train
-ct136326326,"Tivi, âm thanh",test
-ct136263371,"Máy ảnh, máy quay",dev
-ct136325259,Thiết bị đeo thông minh,train
+ct136326326,"Tivi, Âm thanh",test
+ct136263371,"Máy ảnh, máy quay",train
+ct136325259,"Phụ kiện (Màn hình, Chuột...)",train
 ct136341320,Điện thoại,train
 ct136310249,Linh kiện máy tính,test
 ct136259548,Máy tính bảng,train
-ct136250095,"Máy ảnh, máy quay",dev
+ct136250095,"Máy ảnh, máy quay",train
 ct136158537,Máy tính để bàn,train
-ct136335062,"Tivi, âm thanh",train
-ct133705453,Máy tính để bàn,dev
-ct136231179,Máy tính bảng,dev
+ct136335062,"Tivi, Âm thanh",train
+ct133705453,Máy tính để bàn,test
+ct136231179,Máy tính bảng,train
 ct133350525,"Máy ảnh, máy quay",train
 ct135986547,Laptop,train
 ct136287573,"Máy ảnh, máy quay",train
 ct136286761,Máy tính bảng,train
-ct136340431,Điện thoại,dev
+ct136340431,Điện thoại,train
 ct136325141,Laptop,dev
 ct121062420,Máy tính bảng,train
 ct136311334,"Máy ảnh, máy quay",train
 ct136344403,Laptop,train
 ct136145877,Máy tính để bàn,dev
-ct136293916,Máy tính để bàn,train
+ct136293916,Máy tính để bàn,dev
 ct136326261,Linh kiện máy tính,test
-ct123973847,"Tivi, âm thanh",train
+ct123973847,"Tivi, Âm thanh",dev
 ct136313759,Linh kiện máy tính,dev
-ct136305005,Thiết bị đeo thông minh,train
-ct136053436,Thiết bị đeo thông minh,train
-ct136339276,Điện thoại,train
+ct136305005,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136053436,"Phụ kiện (Màn hình, Chuột...)",train
+ct136339276,Điện thoại,dev
 ct136305151,Linh kiện máy tính,train
 ct136339769,Điện thoại,train
-ct136341336,"Tivi, âm thanh",dev
-ct136206825,Máy tính để bàn,dev
-ct136286372,Thiết bị đeo thông minh,train
+ct136341336,"Tivi, Âm thanh",train
+ct136206825,Máy tính để bàn,train
+ct136286372,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136252863,"Máy ảnh, máy quay",train
-ct136294042,Thiết bị đeo thông minh,test
+ct136294042,"Phụ kiện (Màn hình, Chuột...)",train
 ct135356692,Máy tính bảng,train
 ct136220708,Máy tính để bàn,train
-ct136256914,"Máy ảnh, máy quay",test
-ct133770704,"Tivi, âm thanh",train
+ct136256914,"Máy ảnh, máy quay",train
+ct133770704,"Tivi, Âm thanh",dev
 ct136210088,Laptop,train
 ct136333972,Laptop,train
 ct135318228,Laptop,train
-ct136344520,Laptop,dev
+ct136344520,Laptop,test
 ct135826535,Laptop,train
 ct124652042,Laptop,train
-ct136078663,"Máy ảnh, máy quay",train
-ct136254358,"Máy ảnh, máy quay",train
-ct136286723,Thiết bị đeo thông minh,train
-ct136225463,Máy tính để bàn,test
+ct136078663,"Máy ảnh, máy quay",test
+ct136254358,"Máy ảnh, máy quay",dev
+ct136286723,"Phụ kiện (Màn hình, Chuột...)",train
+ct136225463,Máy tính để bàn,train
 ct136311836,"Máy ảnh, máy quay",train
-ct136303654,Thiết bị đeo thông minh,dev
-ct136262249,"Máy ảnh, máy quay",train
+ct136303654,"Phụ kiện (Màn hình, Chuột...)",train
+ct136262249,"Máy ảnh, máy quay",dev
 ct136327102,Linh kiện máy tính,train
-ct136308016,Laptop,test
+ct136308016,Laptop,dev
 ct135744546,Điện thoại,train
-ct136328319,Thiết bị đeo thông minh,test
-ct136300910,Thiết bị đeo thông minh,test
+ct136328319,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136300910,"Phụ kiện (Màn hình, Chuột...)",train
 ct134628456,Laptop,train
-ct136334120,"Tivi, âm thanh",test
-ct136129227,Điện thoại,train
-ct136328588,"Tivi, âm thanh",train
-ct136026784,Thiết bị đeo thông minh,train
-ct136114610,Thiết bị đeo thông minh,test
+ct136334120,"Tivi, Âm thanh",train
+ct136129227,Điện thoại,test
+ct136328588,"Tivi, Âm thanh",train
+ct136026784,"Phụ kiện (Màn hình, Chuột...)",train
+ct136114610,"Phụ kiện (Màn hình, Chuột...)",train
 ct136340113,Laptop,train
-ct136126669,Laptop,dev
+ct136126669,Laptop,test
 ct136333099,Laptop,train
-ct136336685,"Tivi, âm thanh",train
-ct136307841,Thiết bị đeo thông minh,dev
+ct136336685,"Tivi, Âm thanh",train
+ct136307841,"Phụ kiện (Màn hình, Chuột...)",train
 ct136334411,Linh kiện máy tính,train
 ct136317645,Linh kiện máy tính,train
-ct136333897,Thiết bị đeo thông minh,train
-ct135709908,Laptop,dev
-ct136334789,"Tivi, âm thanh",dev
-ct136322657,Thiết bị đeo thông minh,train
-ct136338587,Điện thoại,test
+ct136333897,"Phụ kiện (Màn hình, Chuột...)",train
+ct135709908,Laptop,test
+ct136334789,"Tivi, Âm thanh",train
+ct136322657,"Phụ kiện (Màn hình, Chuột...)",test
+ct136338587,Điện thoại,dev
 ct136024475,Laptop,test
 ct136322295,Laptop,train
-ct129888368,Máy tính bảng,train
-ct134954441,"Tivi, âm thanh",train
-ct136247126,Máy tính bảng,dev
-ct136281622,Thiết bị đeo thông minh,train
+ct129888368,Máy tính bảng,dev
+ct134954441,"Tivi, Âm thanh",train
+ct136247126,Máy tính bảng,train
+ct136281622,"Phụ kiện (Màn hình, Chuột...)",train
 ct136310403,Linh kiện máy tính,train
 ct136269216,"Máy ảnh, máy quay",train
 ct134768069,Điện thoại,train
-ct136339062,Điện thoại,dev
-ct136334816,"Tivi, âm thanh",train
-ct136299752,Máy tính để bàn,train
-ct136341215,Điện thoại,test
-ct136308030,Thiết bị đeo thông minh,train
+ct136339062,Điện thoại,test
+ct136334816,"Tivi, Âm thanh",train
+ct136299752,Máy tính để bàn,test
+ct136341215,Điện thoại,train
+ct136308030,"Phụ kiện (Màn hình, Chuột...)",test
 ct136330395,Linh kiện máy tính,train
-ct136336148,"Tivi, âm thanh",train
-ct136338918,Điện thoại,train
-ct136279369,"Máy ảnh, máy quay",test
-ct135004646,"Tivi, âm thanh",train
-ct136326287,"Tivi, âm thanh",train
-ct136336197,Laptop,dev
-ct136277189,Thiết bị đeo thông minh,dev
-ct136338212,"Tivi, âm thanh",train
+ct136336148,"Tivi, Âm thanh",test
+ct136338918,Điện thoại,dev
+ct136279369,"Máy ảnh, máy quay",train
+ct135004646,"Tivi, Âm thanh",test
+ct136326287,"Tivi, Âm thanh",test
+ct136336197,Laptop,test
+ct136277189,"Phụ kiện (Màn hình, Chuột...)",train
+ct136338212,"Tivi, Âm thanh",test
 ct136336847,Laptop,train
 ct136329169,Linh kiện máy tính,train
 ct136287840,"Máy ảnh, máy quay",train
-ct136286278,"Máy ảnh, máy quay",dev
+ct136286278,"Máy ảnh, máy quay",train
 ct136325602,Linh kiện máy tính,test
-ct136322958,"Máy ảnh, máy quay",dev
+ct136322958,"Máy ảnh, máy quay",train
 ct136151445,Máy tính để bàn,dev
-ct136299594,Thiết bị đeo thông minh,test
+ct136299594,"Phụ kiện (Màn hình, Chuột...)",train
 ct136245412,Máy tính bảng,train
-ct136273104,"Máy ảnh, máy quay",train
-ct136245173,"Máy ảnh, máy quay",dev
-ct136326430,Laptop,test
+ct136273104,"Máy ảnh, máy quay",test
+ct136245173,"Máy ảnh, máy quay",train
+ct136326430,Laptop,dev
 ct134822865,Laptop,train
 ct136341144,Điện thoại,train
-ct136324126,Thiết bị đeo thông minh,test
+ct136324126,"Phụ kiện (Màn hình, Chuột...)",train
 ct136126025,Máy tính để bàn,train
 ct136326085,Linh kiện máy tính,train
-ct136285469,Thiết bị đeo thông minh,train
+ct136285469,"Phụ kiện (Màn hình, Chuột...)",test
 ct136323803,Laptop,test
-ct136282280,Thiết bị đeo thông minh,train
-ct136291689,Thiết bị đeo thông minh,train
-ct136284665,Máy tính để bàn,train
+ct136282280,"Phụ kiện (Màn hình, Chuột...)",train
+ct136291689,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136284665,Máy tính để bàn,dev
 ct136231897,Laptop,train
-ct136277653,Thiết bị đeo thông minh,test
-ct136341424,Điện thoại,dev
-ct136224294,Máy tính để bàn,dev
+ct136277653,"Phụ kiện (Màn hình, Chuột...)",test
+ct136341424,Điện thoại,train
+ct136224294,Máy tính để bàn,train
 ct136338766,Điện thoại,train
-ct136255576,Máy tính bảng,train
-ct136295396,Thiết bị đeo thông minh,train
+ct136255576,Máy tính bảng,test
+ct136295396,"Phụ kiện (Màn hình, Chuột...)",train
 ct136303843,Linh kiện máy tính,train
-ct134748496,Máy tính bảng,dev
+ct134748496,Máy tính bảng,train
 ct136281513,Máy tính bảng,train
 ct136250504,"Máy ảnh, máy quay",test
-ct136288514,Thiết bị đeo thông minh,train
-ct136255625,"Máy ảnh, máy quay",dev
-ct136328516,"Tivi, âm thanh",test
+ct136288514,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136255625,"Máy ảnh, máy quay",train
+ct136328516,"Tivi, Âm thanh",train
 ct136343603,Laptop,train
 ct136296404,Linh kiện máy tính,train
 ct136341328,Điện thoại,train
 ct136315742,Linh kiện máy tính,train
 ct136260075,Máy tính bảng,train
-ct136341684,Điện thoại,test
+ct136341684,Điện thoại,train
 ct136323451,Laptop,train
 ct131964009,Linh kiện máy tính,train
-ct136340489,Điện thoại,train
-ct136306510,Thiết bị đeo thông minh,dev
+ct136340489,Điện thoại,test
+ct136306510,"Phụ kiện (Màn hình, Chuột...)",train
 ct136268664,"Máy ảnh, máy quay",train
 ct136340623,Điện thoại,train
-ct136331362,Thiết bị đeo thông minh,test
-ct136328514,Laptop,dev
+ct136331362,"Phụ kiện (Màn hình, Chuột...)",train
+ct136328514,Laptop,test
 ct136286594,Máy tính bảng,train
 ct136319962,"Máy ảnh, máy quay",train
-ct120092533,Điện thoại,test
+ct120092533,Điện thoại,train
 ct136284694,Máy tính để bàn,train
 ct136339741,Điện thoại,train
 ct136341948,Điện thoại,test
-ct136282008,Thiết bị đeo thông minh,train
-ct136227536,Máy tính bảng,dev
-ct136327055,"Tivi, âm thanh",train
+ct136282008,"Phụ kiện (Màn hình, Chuột...)",train
+ct136227536,Máy tính bảng,train
+ct136327055,"Tivi, Âm thanh",test
 ct136338512,Linh kiện máy tính,dev
 ct136264231,Máy tính bảng,train
-ct135658319,Điện thoại,train
-ct136293758,Thiết bị đeo thông minh,test
-ct136283014,Máy tính bảng,dev
+ct135658319,Điện thoại,test
+ct136293758,"Phụ kiện (Màn hình, Chuột...)",train
+ct136283014,Máy tính bảng,train
 ct136294010,Máy tính bảng,train
-ct136328161,Thiết bị đeo thông minh,test
-ct136306566,Thiết bị đeo thông minh,train
+ct136328161,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136306566,"Phụ kiện (Màn hình, Chuột...)",test
 ct136324359,Linh kiện máy tính,train
-ct136271491,Máy tính bảng,dev
+ct136271491,Máy tính bảng,test
 ct136339834,Điện thoại,train
 ct136326166,Laptop,train
 ct136319654,Laptop,train
 ct136326700,Linh kiện máy tính,train
 ct136319472,Linh kiện máy tính,train
-ct136324259,Thiết bị đeo thông minh,train
+ct136324259,"Phụ kiện (Màn hình, Chuột...)",train
 ct136324084,Linh kiện máy tính,train
 ct136336074,Laptop,train
 ct136341824,Điện thoại,train
-ct136305434,"Máy ảnh, máy quay",train
+ct136305434,"Máy ảnh, máy quay",test
 ct136313334,Linh kiện máy tính,dev
 ct136335671,Linh kiện máy tính,train
-ct136283902,Thiết bị đeo thông minh,train
+ct136283902,"Phụ kiện (Màn hình, Chuột...)",train
 ct136167976,Laptop,train
 ct136344481,Laptop,train
 ct136312019,Linh kiện máy tính,test
 ct135952248,Điện thoại,train
 ct136285653,Laptop,train
 ct136324435,Laptop,train
-ct136327502,Thiết bị đeo thông minh,train
-ct136342634,"Tivi, âm thanh",dev
+ct136327502,"Phụ kiện (Màn hình, Chuột...)",train
+ct136342634,"Tivi, Âm thanh",train
 ct125014684,Điện thoại,dev
 ct135589809,Máy tính bảng,train
-ct136051732,Điện thoại,test
+ct136051732,Điện thoại,train
 ct136257092,Máy tính bảng,train
 ct136324364,Laptop,dev
-ct136307478,Thiết bị đeo thông minh,train
+ct136307478,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136318229,Linh kiện máy tính,dev
 ct136111932,Máy tính để bàn,train
 ct126458817,Máy tính để bàn,train
 ct136331891,Laptop,test
 ct136300019,Linh kiện máy tính,dev
-ct136274488,"Máy ảnh, máy quay",test
+ct136274488,"Máy ảnh, máy quay",train
 ct133843006,Điện thoại,train
-ct135693984,"Tivi, âm thanh",test
-ct127585310,Laptop,test
+ct135693984,"Tivi, Âm thanh",train
+ct127585310,Laptop,dev
 ct136211124,Máy tính để bàn,train
 ct135567906,Máy tính bảng,train
-ct136327334,Laptop,test
+ct136327334,Laptop,dev
 ct136267638,Máy tính bảng,train
 ct136310194,Linh kiện máy tính,train
 ct136178697,Máy tính để bàn,train
 ct136323932,Laptop,train
 ct136242449,Máy tính bảng,train
-ct135969113,Máy tính để bàn,train
+ct135969113,Máy tính để bàn,test
 ct136300430,Điện thoại,train
-ct136305769,Thiết bị đeo thông minh,train
+ct136305769,"Phụ kiện (Màn hình, Chuột...)",train
 ct136324741,"Máy ảnh, máy quay",train
-ct136013598,Laptop,test
-ct136301264,Thiết bị đeo thông minh,train
-ct136291909,Máy tính để bàn,train
+ct136013598,Laptop,dev
+ct136301264,"Phụ kiện (Màn hình, Chuột...)",test
+ct136291909,Máy tính để bàn,dev
 ct136322231,Laptop,train
-ct136308771,Thiết bị đeo thông minh,train
-ct136297741,Thiết bị đeo thông minh,test
-ct130427558,Máy tính để bàn,train
-ct136297653,Máy tính để bàn,test
-ct136295046,Thiết bị đeo thông minh,train
-ct136253827,"Máy ảnh, máy quay",test
+ct136308771,"Phụ kiện (Màn hình, Chuột...)",train
+ct136297741,"Phụ kiện (Màn hình, Chuột...)",test
+ct130427558,Máy tính để bàn,test
+ct136297653,Máy tính để bàn,train
+ct136295046,"Phụ kiện (Màn hình, Chuột...)",train
+ct136253827,"Máy ảnh, máy quay",train
 ct136275016,Máy tính bảng,train
 ct136220413,Laptop,train
-ct136298108,Thiết bị đeo thông minh,test
-ct136297906,Thiết bị đeo thông minh,train
-ct136293564,Máy tính bảng,train
+ct136298108,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136297906,"Phụ kiện (Màn hình, Chuột...)",train
+ct136293564,Máy tính bảng,test
 ct135854747,Máy tính bảng,train
 ct136281394,Laptop,train
 ct136332899,Laptop,train
 ct136302782,Linh kiện máy tính,test
 ct136324282,Linh kiện máy tính,train
 ct136324457,Laptop,train
-ct136280477,Thiết bị đeo thông minh,train
-ct136313841,"Tivi, âm thanh",train
-ct136320652,Điện thoại,train
-ct136325536,Thiết bị đeo thông minh,train
-ct136255489,"Tivi, âm thanh",train
+ct136280477,"Phụ kiện (Màn hình, Chuột...)",train
+ct136313841,"Tivi, Âm thanh",train
+ct136320652,Điện thoại,dev
+ct136325536,"Phụ kiện (Màn hình, Chuột...)",train
+ct136255489,"Tivi, Âm thanh",train
 ct136341715,Điện thoại,train
 ct134851775,Máy tính bảng,train
-ct136289779,Thiết bị đeo thông minh,train
-ct136282142,Thiết bị đeo thông minh,train
+ct136289779,"Phụ kiện (Màn hình, Chuột...)",dev
+ct136282142,"Phụ kiện (Màn hình, Chuột...)",train
 ct136304152,Laptop,train
 ct136316540,Linh kiện máy tính,dev
 ct136174659,Máy tính để bàn,train
-ct136339339,Điện thoại,train
+ct136339339,Điện thoại,test
 ct136286860,Máy tính bảng,train
-ct136312378,Máy tính để bàn,train
-ct136269197,"Máy ảnh, máy quay",train
+ct136312378,Máy tính để bàn,dev
+ct136269197,"Máy ảnh, máy quay",test
 ct136338936,Điện thoại,train
 ct136083084,Laptop,train
-ct136341852,Điện thoại,train
-ct136326976,"Tivi, âm thanh",train
+ct136341852,Điện thoại,test
+ct136326976,"Tivi, Âm thanh",train
 ct136250098,"Máy ảnh, máy quay",train
 ct135666208,Laptop,train
 ct136251919,"Máy ảnh, máy quay",dev
-ct136133185,Máy tính để bàn,train
-ct136276034,Máy tính để bàn,train
+ct136133185,Máy tính để bàn,dev
+ct136276034,Máy tính để bàn,dev
 ct136344875,Laptop,train
 ct135882990,Máy tính để bàn,train
 ct136305076,"Máy ảnh, máy quay",train
 ct136305167,Linh kiện máy tính,train
-ct136285563,Máy tính bảng,train
-ct136308259,Thiết bị đeo thông minh,test
+ct136285563,Máy tính bảng,dev
+ct136308259,"Phụ kiện (Màn hình, Chuột...)",train
 ct136316200,"Máy ảnh, máy quay",train
-ct133315615,Máy tính để bàn,dev
-ct136337679,Điện thoại,train
-ct134662386,"Tivi, âm thanh",train
-ct135991088,Laptop,dev
+ct133315615,Máy tính để bàn,train
+ct136337679,Điện thoại,test
+ct134662386,"Tivi, Âm thanh",train
+ct135991088,Laptop,test
 ct124580740,"Máy ảnh, máy quay",train
 ct136130213,Máy tính để bàn,train
 ct136317341,"Máy ảnh, máy quay",train
-ct136283951,Thiết bị đeo thông minh,test
-ct136216427,Máy tính để bàn,train
-ct135960776,Điện thoại,train
+ct136283951,"Phụ kiện (Màn hình, Chuột...)",train
+ct136216427,Máy tính để bàn,test
+ct135960776,Điện thoại,test
 ct136258228,"Máy ảnh, máy quay",dev
-ct136313844,"Máy ảnh, máy quay",train
-ct136175711,Máy tính bảng,dev
-ct134162948,Laptop,test
-ct136321401,Laptop,dev
-ct136342532,"Tivi, âm thanh",train
-ct136296145,Máy tính để bàn,train
-ct135161693,"Tivi, âm thanh",train
-ct136325370,Thiết bị đeo thông minh,train
+ct136313844,"Máy ảnh, máy quay",test
+ct136175711,Máy tính bảng,train
+ct134162948,Laptop,dev
+ct136321401,Laptop,test
+ct136342532,"Tivi, Âm thanh",train
+ct136296145,Máy tính để bàn,test
+ct135161693,"Tivi, Âm thanh",test
+ct136325370,"Phụ kiện (Màn hình, Chuột...)",train
 ct136327090,Linh kiện máy tính,train
 ct136131056,"Máy ảnh, máy quay",train
 ct136277354,Laptop,train
-ct136134530,Máy tính để bàn,dev
-ct136310099,"Máy ảnh, máy quay",train
+ct136134530,Máy tính để bàn,train
+ct136310099,"Máy ảnh, máy quay",dev
 ct136287027,"Máy ảnh, máy quay",train
 ct136343107,Laptop,train
-ct136340932,"Tivi, âm thanh",train
-ct122255986,Máy tính để bàn,test
+ct136340932,"Tivi, Âm thanh",test
+ct122255986,Máy tính để bàn,train
 ct136175634,Laptop,train
-ct136323198,Laptop,dev
-ct136090742,"Tivi, âm thanh",test
+ct136323198,Laptop,test
+ct136090742,"Tivi, Âm thanh",train
 ct136324285,Laptop,train
-ct136303687,Thiết bị đeo thông minh,test
-ct136321975,Laptop,dev
-ct136212176,Máy tính để bàn,test
-ct131797516,Laptop,dev
-ct136326213,Thiết bị đeo thông minh,train
+ct136303687,"Phụ kiện (Màn hình, Chuột...)",test
+ct136321975,Laptop,test
+ct136212176,Máy tính để bàn,train
+ct131797516,Laptop,test
+ct136326213,"Phụ kiện (Màn hình, Chuột...)",train
 ct136295336,Máy tính bảng,train
-ct136328550,"Tivi, âm thanh",train
-ct136343368,"Tivi, âm thanh",dev
+ct136328550,"Tivi, Âm thanh",train
+ct136343368,"Tivi, Âm thanh",train
 ct136276176,"Máy ảnh, máy quay",train
-ct135166000,Laptop,dev
-ct135249026,"Tivi, âm thanh",train
-ct136301362,Thiết bị đeo thông minh,dev
+ct135166000,Laptop,test
+ct135249026,"Tivi, Âm thanh",train
+ct136301362,"Phụ kiện (Màn hình, Chuột...)",test
 ct136307991,"Máy ảnh, máy quay",train
 ct136304820,Máy tính để bàn,train
 ct131017070,Laptop,train
 ct136029520,Linh kiện máy tính,dev
-ct136330991,"Tivi, âm thanh",train
-ct136283958,"Máy ảnh, máy quay",dev
+ct136330991,"Tivi, Âm thanh",train
+ct136283958,"Máy ảnh, máy quay",train
 ct136329100,Linh kiện máy tính,train
-ct136339185,Điện thoại,train
+ct136339185,Điện thoại,test
 ct136345461,Laptop,train
-ct136182503,Máy tính để bàn,train
+ct136182503,Máy tính để bàn,test
 ct136300890,Linh kiện máy tính,test
-ct136328400,"Tivi, âm thanh",dev
+ct136328400,"Tivi, Âm thanh",test
 ct136222319,Linh kiện máy tính,dev
 ct136279589,Máy tính bảng,train
-ct136340133,Điện thoại,test
+ct136340133,Điện thoại,train
 ct118310237,Máy tính để bàn,train
-ct136338811,"Tivi, âm thanh",train
+ct136338811,"Tivi, Âm thanh",train
 ct136331851,Laptop,train
-ct136258988,Máy tính bảng,test
-ct136292933,Thiết bị đeo thông minh,train
+ct136258988,Máy tính bảng,dev
+ct136292933,"Phụ kiện (Màn hình, Chuột...)",dev
 ct136020997,Điện thoại,train
 ct136160493,Máy tính để bàn,train
-ct136262276,"Máy ảnh, máy quay",train
+ct136262276,"Máy ảnh, máy quay",dev
 ct136314813,Linh kiện máy tính,test
-ct136336861,"Tivi, âm thanh",train
+ct136336861,"Tivi, Âm thanh",test
 ct136266686,Máy tính bảng,train
 ct136234191,Máy tính bảng,test
 ct136341217,Điện thoại,train
 ct136165052,Máy tính để bàn,test
-ct135861628,Thiết bị đeo thông minh,train
-ct136327064,Laptop,dev
-ct136325689,Thiết bị đeo thông minh,train
+ct135861628,"Phụ kiện (Màn hình, Chuột...)",train
+ct136327064,Laptop,test
+ct136325689,"Phụ kiện (Màn hình, Chuột...)",train
 ct136284038,Điện thoại,train
 ct136153961,Máy tính để bàn,train
-ct136310361,"Máy ảnh, máy quay",test
+ct136310361,"Máy ảnh, máy quay",train
 ct136199139,Máy tính để bàn,train
-ct136300869,Thiết bị đeo thông minh,train
+ct136300869,"Phụ kiện (Màn hình, Chuột...)",train
 ct136342445,Laptop,train
 ct136151508,"Máy ảnh, máy quay",train
 ct135707437,Máy tính để bàn,train
 ct136288627,"Máy ảnh, máy quay",train
-ct136323916,Thiết bị đeo thông minh,train
+ct136323916,"Phụ kiện (Màn hình, Chuột...)",train
 ct136306786,"Máy ảnh, máy quay",train
 ct135464287,Laptop,train
-ct136306168,Thiết bị đeo thông minh,train
+ct136306168,"Phụ kiện (Màn hình, Chuột...)",train
 ct136241192,Máy tính bảng,train
-ct136246748,Laptop,test
+ct136246748,Laptop,dev
 ct136288220,"Máy ảnh, máy quay",train
-ct136188852,Máy tính để bàn,dev
+ct136188852,Máy tính để bàn,train
 ct136327817,Laptop,train
-ct116503651,Máy tính để bàn,dev
+ct116503651,Máy tính để bàn,train
 ct136295589,Máy tính bảng,train
 ct136088775,Máy tính bảng,train
-ct136340376,Điện thoại,dev
+ct136340376,Điện thoại,test
 ct136266755,Máy tính bảng,train
 ct133641856,Laptop,train
-ct136240167,"Máy ảnh, máy quay",dev
-ct136174369,Máy tính để bàn,train
+ct136240167,"Máy ảnh, máy quay",train
+ct136174369,Máy tính để bàn,test
 ct135455411,Máy tính bảng,train
-ct136322630,Thiết bị đeo thông minh,dev
+ct136322630,"Phụ kiện (Màn hình, Chuột...)",train
 ct136268126,Máy tính bảng,train
-ct136248746,Thiết bị đeo thông minh,train
+ct136248746,"Phụ kiện (Màn hình, Chuột...)",train
 ct135006243,Điện thoại,train
 ct136341132,Điện thoại,train
-ct136304829,Thiết bị đeo thông minh,train
+ct136304829,"Phụ kiện (Màn hình, Chuột...)",train
 ct136037460,Laptop,train
 ct136282823,"Máy ảnh, máy quay",train
 ct136286170,Máy tính để bàn,train
 ct136305296,Linh kiện máy tính,train
-ct136340485,Điện thoại,test
+ct136340485,Điện thoại,train
 ct136324223,Linh kiện máy tính,train
-ct136308289,Thiết bị đeo thông minh,train
+ct136308289,"Phụ kiện (Màn hình, Chuột...)",train
 ct135877074,Linh kiện máy tính,train
 ct135272006,Linh kiện máy tính,train
 ct136340875,Điện thoại,train
-ct136300317,Máy tính để bàn,train
+ct136300317,Máy tính để bàn,dev
 ct136239004,Máy tính bảng,train
-ct136231747,Máy tính để bàn,test
-ct136322939,"Máy ảnh, máy quay",test
+ct136231747,Máy tính để bàn,train
+ct136322939,"Máy ảnh, máy quay",train
 ct136285064,"Máy ảnh, máy quay",train
 ct136344212,Laptop,train
 ct136099563,Laptop,train
 ct136340594,Điện thoại,train
 ct136194199,Máy tính để bàn,train
 ct136211286,Laptop,train
-ct136260017,Máy tính bảng,test
+ct136260017,Máy tính bảng,train
 ct136308540,"Máy ảnh, máy quay",train
 ct136306431,"Máy ảnh, máy quay",train
 ct136321023,Linh kiện máy tính,train
 ct134005580,Laptop,train
 ct136239831,"Máy ảnh, máy quay",train
-ct136289391,Thiết bị đeo thông minh,dev
+ct136289391,"Phụ kiện (Màn hình, Chuột...)",train
 ct136335131,Laptop,train
-ct136304041,Thiết bị đeo thông minh,train
-ct136339972,Điện thoại,dev
-ct111657750,Máy tính để bàn,train
+ct136304041,"Phụ kiện (Màn hình, Chuột...)",train
+ct136339972,Điện thoại,test
+ct111657750,Máy tính để bàn,test
 ct136199048,Máy tính để bàn,train
-ct136325039,"Máy ảnh, máy quay",train
-ct136333587,Thiết bị đeo thông minh,train
-ct136332502,Thiết bị đeo thông minh,dev
+ct136325039,"Máy ảnh, máy quay",test
+ct136333587,"Phụ kiện (Màn hình, Chuột...)",train
+ct136332502,"Phụ kiện (Màn hình, Chuột...)",train
 ct136277709,"Máy ảnh, máy quay",train
 ct136315386,Linh kiện máy tính,train
 ct136323112,"Máy ảnh, máy quay",train
 ct136317795,Linh kiện máy tính,train
-ct134911469,Máy tính để bàn,dev
-ct136313865,Máy tính để bàn,train
+ct134911469,Máy tính để bàn,train
+ct136313865,Máy tính để bàn,dev
 ct136335790,Linh kiện máy tính,test
 ct135853332,"Máy ảnh, máy quay",train
 ct135489554,Laptop,train
-ct136335621,Laptop,test
-ct135573628,"Máy ảnh, máy quay",test
+ct136335621,Laptop,dev
+ct135573628,"Máy ảnh, máy quay",train
 ct136332545,Laptop,train
-ct122324528,"Tivi, âm thanh",train
+ct122324528,"Tivi, Âm thanh",test
 ct136341608,Điện thoại,train
 ct136331584,Laptop,train
-ct136274271,"Máy ảnh, máy quay",test
+ct136274271,"Máy ảnh, máy quay",train
 ct136306801,Linh kiện máy tính,train
 ct136333951,Linh kiện máy tính,test
 ct136310177,Linh kiện máy tính,train
 ct136325901,Laptop,test
 ct136189172,Máy tính để bàn,train
 ct136304388,Linh kiện máy tính,dev
-ct136266930,"Máy ảnh, máy quay",train
+ct136266930,"Máy ảnh, máy quay",dev
 ct135283300,Linh kiện máy tính,test
 ct136342344,Laptop,train
-ct136297332,Thiết bị đeo thông minh,test
+ct136297332,"Phụ kiện (Màn hình, Chuột...)",train
 ct136281485,Máy tính bảng,train
 ct136330557,Linh kiện máy tính,train
-ct136324927,Thiết bị đeo thông minh,train
+ct136324927,"Phụ kiện (Màn hình, Chuột...)",train
 ct136187799,Linh kiện máy tính,train
 ct136322384,Laptop,train
 ct135859573,"Máy ảnh, máy quay",train
 ct136323234,Laptop,train
-ct136289043,Thiết bị đeo thông minh,train
-ct94543432,"Tivi, âm thanh",train
+ct136289043,"Phụ kiện (Màn hình, Chuột...)",train
+ct94543432,"Tivi, Âm thanh",train
 ct136344656,Laptop,test
-ct136276678,"Máy ảnh, máy quay",train
+ct136276678,"Máy ảnh, máy quay",test
 ct136326682,Laptop,train
-ct136157718,Máy tính để bàn,train
-ct136339798,Điện thoại,dev
-ct136243775,Máy tính bảng,train
+ct136157718,Máy tính để bàn,dev
+ct136339798,Điện thoại,train
+ct136243775,Máy tính bảng,dev
 ct136247763,"Máy ảnh, máy quay",train
 ct136327839,Laptop,train
 ct136264220,Máy tính bảng,dev
-ct136337222,Laptop,test
-ct136316327,"Máy ảnh, máy quay",train
-ct136341164,Điện thoại,test
-ct136312447,"Máy ảnh, máy quay",train
+ct136337222,Laptop,dev
+ct136316327,"Máy ảnh, máy quay",test
+ct136341164,Điện thoại,dev
+ct136312447,"Máy ảnh, máy quay",dev
 ct136322730,Laptop,train
-ct126358328,Điện thoại,test
+ct126358328,Điện thoại,train
 ct136269993,Máy tính bảng,train
 ct136302911,Laptop,train
-ct136342115,Điện thoại,dev
-ct135967585,"Tivi, âm thanh",train
-ct136281531,Thiết bị đeo thông minh,train
-ct136295312,Thiết bị đeo thông minh,train
-ct136341165,Điện thoại,dev
-ct136265751,"Máy ảnh, máy quay",dev
+ct136342115,Điện thoại,train
+ct135967585,"Tivi, Âm thanh",train
+ct136281531,"Phụ kiện (Màn hình, Chuột...)",train
+ct136295312,"Phụ kiện (Màn hình, Chuột...)",train
+ct136341165,Điện thoại,test
+ct136265751,"Máy ảnh, máy quay",train
 ct136344891,Laptop,train
-ct136282082,Máy tính bảng,test
-ct136178358,Máy tính để bàn,train
-ct135423100,Máy tính bảng,train
+ct136282082,Máy tính bảng,train
+ct136178358,Máy tính để bàn,dev
+ct135423100,Máy tính bảng,dev
 ct135651228,Laptop,dev
 ct136325823,Laptop,train
-ct136251143,"Máy ảnh, máy quay",dev
-ct134893530,Máy tính bảng,test
+ct136251143,"Máy ảnh, máy quay",train
+ct134893530,Máy tính bảng,train
 ct136307507,Linh kiện máy tính,test
-ct135620828,Máy tính để bàn,train
+ct135620828,Máy tính để bàn,dev
 ct130637078,Laptop,dev
