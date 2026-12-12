@@ -1,0 +1,11 @@
+# TV3 add-on requirements. Merge these into the group requirements.txt after coordination.
+# Recommended interpreter: Python 3.10–3.12.
+numpy>=1.24,<2.0
+pandas>=2.0,<4.0
+scipy>=1.10,<2.0
+scikit-learn>=1.2,<2.0
+sentence-transformers>=2.7,<4.0
+transformers>=4.38,<5.0
+torch>=2.1
+pyvi>=0.1.1
+pytest>=7.4
