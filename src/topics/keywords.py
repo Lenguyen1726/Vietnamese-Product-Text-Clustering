@@ -75,6 +75,8 @@ def extract_keywords(
 
     # 8. Tinh trong so c-TF-IDF
     ctfidf = tf.multiply(idf)
+    # Chuyển COO sang CSR để có thể truy cập từng hàng
+    ctfidf = ctfidf.tocsr()
 
     # 9. Lay top_n tu khoa cua tung cum
     results = []
