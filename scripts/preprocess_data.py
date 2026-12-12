@@ -7,12 +7,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import config
 from src.data.split import split_data
-from src.data.validate import validate
+from src.data.validate import fix_category_group, validate
 from src.text.cleaning import build_text
 from src.text.tokenization import tokenize
 from src.utils.io import read_csv, save_csv, save_excel, to_output
 
 df = read_csv(config.RAW_CSV)
+df, n_fixed = fix_category_group(df)  # sửa category_group không khớp category
+print(f"Đã sửa category_group cho {n_fixed} dòng không khớp category")
 df["clean_text"] = [build_text(n, d) for n, d in zip(df["product_name"], df["description"])]
 clean, removed = validate(df)
 if len(clean) > config.CLEAN_TARGET:  # dư bài sạch: giữ CLEAN_TARGET dòng đầu

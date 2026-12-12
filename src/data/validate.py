@@ -20,6 +20,31 @@ def normalize(series):
     return series.fillna("").astype(str).str.lower().str.replace(r"\s+", " ", regex=True).str.strip()
 
 
+# Tên nhóm đúng ứng với từng category thật do Chợ Tốt trả về (category lấy từ API nên đáng tin hơn)
+CATEGORY_TO_GROUP = {
+    "điện thoại": "Điện thoại",
+    "máy tính bảng": "Máy tính bảng",
+    "laptop": "Laptop",
+    "máy tính để bàn": "Máy tính để bàn",
+    "máy ảnh, máy quay": "Máy ảnh, máy quay",
+    "tivi, âm thanh": "Tivi, âm thanh",
+    "phụ kiện (màn hình, chuột...)": "Thiết bị đeo thông minh",
+    "linh kiện (ram, card...)": "Linh kiện máy tính",
+}
+
+
+def fix_category_group(df):
+    """Chỉ sửa những dòng có category_group không khớp với category; dòng đúng giữ nguyên.
+    Trả về (dữ liệu đã sửa, số dòng đã sửa)."""
+    df = df.copy()
+    expected = normalize(df["category"]).map(CATEGORY_TO_GROUP)
+    wrong = expected.notna() & (expected != df["category_group"])
+    df.loc[wrong, "category_group"] = expected[wrong]
+    if "category_path" in df.columns:  # category_path sao chép từ cùng nguồn nên sai cùng dòng
+        df.loc[wrong, "category_path"] = expected[wrong]
+    return df, int(wrong.sum())
+
+
 def find_near_duplicates(texts):
     """Trả về vị trí các dòng gần giống một dòng đứng trước (ví dụ chỉ khác màu)"""
     if len(texts) < 2:
