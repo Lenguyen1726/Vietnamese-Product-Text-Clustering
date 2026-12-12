@@ -49,6 +49,9 @@ def select_representatives(
         # Tính vector trung tâm
         centroid = X_cluster.mean(axis=0)
 
+        # Chuyển centroid thành ma trận 2 chiều
+        centroid = np.asarray(centroid).reshape(1, -1)
+
         # Tính độ tương đồng cosine
         similarities = cosine_similarity(
             X_cluster,
