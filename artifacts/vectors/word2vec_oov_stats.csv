@@ -1,0 +1,5 @@
+﻿split,n_docs,n_tokens,n_oov_tokens,token_oov_rate,n_docs_with_oov,n_docs_no_vector,doc_no_vector_rate,mean_doc_oov_rate
+train,1750.0,97828.0,3720.0,0.038,1155.0,0.0,0.0,0.038
+dev,375.0,21331.0,1502.0,0.0704,317.0,0.0,0.0,0.0702
+test,375.0,21726.0,1770.0,0.0815,314.0,0.0,0.0,0.0818
+all,2500.0,140885.0,6992.0,0.0496,1786.0,0.0,0.0,0.0494

@@ -1,0 +1,2501 @@
+﻿row_index,listing_id,split,category_group,n_tokens,n_in_vocab,n_oov,oov_rate,has_vector
+0,ct136340983,train,Laptop,46,45,1,0.021739130434782608,True
+1,ct136172420,train,Máy tính để bàn,66,65,1,0.015151515151515152,True
+2,ct133705557,train,Máy tính để bàn,44,43,1,0.022727272727272728,True
+3,ct136314682,test,Linh kiện máy tính,23,22,1,0.043478260869565216,True
+4,ct136122914,train,Máy tính để bàn,28,28,0,0.0,True
+5,ct136252933,train,"Máy ảnh, máy quay",30,27,3,0.1,True
+6,ct136339372,train,Điện thoại,57,49,8,0.14035087719298245,True
+7,ct114207555,dev,"Tivi, Âm thanh",26,22,4,0.15384615384615385,True
+8,ct136286807,dev,"Máy ảnh, máy quay",26,22,4,0.15384615384615385,True
+9,ct136250572,test,Máy tính bảng,52,50,2,0.038461538461538464,True
+10,ct136337833,train,Linh kiện máy tính,44,44,0,0.0,True
+11,ct136332031,dev,"Phụ kiện (Màn hình, Chuột...)",68,63,5,0.07352941176470588,True
+12,ct136259176,train,Máy tính bảng,51,49,2,0.0392156862745098,True
+13,ct136182611,dev,Máy tính để bàn,34,33,1,0.029411764705882353,True
+14,ct133875211,train,Máy tính để bàn,78,78,0,0.0,True
+15,ct136342755,test,Laptop,100,90,10,0.1,True
+16,ct136268122,train,"Máy ảnh, máy quay",38,37,1,0.02631578947368421,True
+17,ct136281670,dev,"Máy ảnh, máy quay",51,45,6,0.11764705882352941,True
+18,ct136316046,train,Linh kiện máy tính,32,30,2,0.0625,True
+19,ct136313431,train,Linh kiện máy tính,36,34,2,0.05555555555555555,True
+20,ct136327742,train,"Phụ kiện (Màn hình, Chuột...)",23,23,0,0.0,True
+21,ct133146352,train,"Tivi, Âm thanh",43,39,4,0.09302325581395349,True
+22,ct136308137,train,"Phụ kiện (Màn hình, Chuột...)",36,36,0,0.0,True
+23,ct136311523,train,"Máy ảnh, máy quay",18,17,1,0.05555555555555555,True
+24,ct136313920,train,"Máy ảnh, máy quay",46,45,1,0.021739130434782608,True
+25,ct136306863,dev,Linh kiện máy tính,35,32,3,0.08571428571428572,True
+26,ct136253756,dev,Máy tính bảng,62,58,4,0.06451612903225806,True
+27,ct120399385,dev,Điện thoại,93,82,11,0.11827956989247312,True
+28,ct136282071,train,"Phụ kiện (Màn hình, Chuột...)",192,179,13,0.06770833333333333,True
+29,ct136308873,test,"Phụ kiện (Màn hình, Chuột...)",22,19,3,0.13636363636363635,True
+30,ct136280794,dev,"Máy ảnh, máy quay",90,90,0,0.0,True
+31,ct136265310,test,"Máy ảnh, máy quay",19,17,2,0.10526315789473684,True
+32,ct136227733,test,"Máy ảnh, máy quay",46,45,1,0.021739130434782608,True
+33,ct136247912,train,"Máy ảnh, máy quay",20,19,1,0.05,True
+34,ct136306138,train,Linh kiện máy tính,41,40,1,0.024390243902439025,True
+35,ct136196342,train,Máy tính để bàn,96,93,3,0.03125,True
+36,ct136341925,test,Điện thoại,29,26,3,0.10344827586206896,True
+37,ct136242960,dev,"Máy ảnh, máy quay",40,39,1,0.025,True
+38,ct136277606,train,"Phụ kiện (Màn hình, Chuột...)",54,53,1,0.018518518518518517,True
+39,ct136271910,test,Máy tính để bàn,68,53,15,0.22058823529411764,True
+40,ct136273365,dev,"Máy ảnh, máy quay",19,17,2,0.10526315789473684,True
+41,ct136022484,train,"Máy ảnh, máy quay",30,30,0,0.0,True
+42,ct136250722,test,"Máy ảnh, máy quay",18,15,3,0.16666666666666666,True
+43,ct136342369,train,Laptop,69,68,1,0.014492753623188406,True
+44,ct136218391,train,Điện thoại,56,54,2,0.03571428571428571,True
+45,ct136341223,train,Laptop,20,20,0,0.0,True
+46,ct136263070,train,"Máy ảnh, máy quay",26,24,2,0.07692307692307693,True
+47,ct136324103,train,"Phụ kiện (Màn hình, Chuột...)",46,45,1,0.021739130434782608,True
+48,ct136331075,test,"Phụ kiện (Màn hình, Chuột...)",48,45,3,0.0625,True
+49,ct136274578,train,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+50,ct136324002,train,"Phụ kiện (Màn hình, Chuột...)",33,33,0,0.0,True
+51,ct136263524,dev,"Máy ảnh, máy quay",24,19,5,0.20833333333333334,True
+52,ct136330009,test,"Phụ kiện (Màn hình, Chuột...)",35,31,4,0.11428571428571428,True
+53,ct136224455,train,Máy tính để bàn,20,20,0,0.0,True
+54,ct136343331,test,"Tivi, Âm thanh",22,18,4,0.18181818181818182,True
+55,ct135762435,train,Linh kiện máy tính,46,44,2,0.043478260869565216,True
+56,ct136283257,train,"Phụ kiện (Màn hình, Chuột...)",35,33,2,0.05714285714285714,True
+57,ct136138593,train,Máy tính để bàn,82,77,5,0.06097560975609756,True
+58,ct123817976,train,Máy tính để bàn,121,111,10,0.08264462809917356,True
+59,ct136339735,dev,Điện thoại,29,29,0,0.0,True
+60,ct136340213,dev,"Tivi, Âm thanh",24,23,1,0.041666666666666664,True
+61,ct108930435,train,Máy tính để bàn,131,130,1,0.007633587786259542,True
+62,ct136280905,dev,"Phụ kiện (Màn hình, Chuột...)",28,28,0,0.0,True
+63,ct136257771,train,"Máy ảnh, máy quay",31,31,0,0.0,True
+64,ct136327422,train,"Phụ kiện (Màn hình, Chuột...)",40,40,0,0.0,True
+65,ct136339017,dev,Điện thoại,19,17,2,0.10526315789473684,True
+66,ct136324024,train,Laptop,43,43,0,0.0,True
+67,ct136301479,train,Linh kiện máy tính,27,27,0,0.0,True
+68,ct134144594,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+69,ct136324396,train,"Phụ kiện (Màn hình, Chuột...)",13,13,0,0.0,True
+70,ct135987818,train,Linh kiện máy tính,44,43,1,0.022727272727272728,True
+71,ct136313568,test,Linh kiện máy tính,36,36,0,0.0,True
+72,ct136250363,train,Máy tính bảng,35,35,0,0.0,True
+73,ct136294147,train,"Phụ kiện (Màn hình, Chuột...)",87,82,5,0.05747126436781609,True
+74,ct136325131,train,Laptop,59,58,1,0.01694915254237288,True
+75,ct136324471,train,Laptop,101,100,1,0.009900990099009901,True
+76,ct136060807,dev,Máy tính bảng,178,169,9,0.05056179775280899,True
+77,ct136340281,train,Điện thoại,36,33,3,0.08333333333333333,True
+78,ct136282866,train,Máy tính bảng,54,51,3,0.05555555555555555,True
+79,ct136313405,train,Linh kiện máy tính,40,40,0,0.0,True
+80,ct136329274,train,Linh kiện máy tính,36,35,1,0.027777777777777776,True
+81,ct136294741,train,Máy tính bảng,27,27,0,0.0,True
+82,ct136238466,train,"Máy ảnh, máy quay",35,35,0,0.0,True
+83,ct136281661,test,"Máy ảnh, máy quay",98,97,1,0.01020408163265306,True
+84,ct136323713,train,Laptop,37,37,0,0.0,True
+85,ct136067893,test,Máy tính để bàn,167,155,12,0.0718562874251497,True
+86,ct136286337,train,"Phụ kiện (Màn hình, Chuột...)",40,40,0,0.0,True
+87,ct136226026,test,Máy tính để bàn,74,73,1,0.013513513513513514,True
+88,ct136300839,train,"Phụ kiện (Màn hình, Chuột...)",34,34,0,0.0,True
+89,ct136332923,dev,"Tivi, Âm thanh",27,26,1,0.037037037037037035,True
+90,ct117331762,test,Laptop,214,211,3,0.014018691588785047,True
+91,ct134521757,train,Máy tính để bàn,182,173,9,0.04945054945054945,True
+92,ct136279603,train,Máy tính bảng,26,25,1,0.038461538461538464,True
+93,ct136340648,dev,Điện thoại,23,22,1,0.043478260869565216,True
+94,ct136292227,train,"Phụ kiện (Màn hình, Chuột...)",20,19,1,0.05,True
+95,ct135782745,dev,Máy tính bảng,102,97,5,0.049019607843137254,True
+96,ct136339142,train,Điện thoại,56,56,0,0.0,True
+97,ct136249800,train,"Máy ảnh, máy quay",74,74,0,0.0,True
+98,ct136310327,train,Máy tính để bàn,31,29,2,0.06451612903225806,True
+99,ct136341236,train,Điện thoại,45,44,1,0.022222222222222223,True
+100,ct136341339,train,Điện thoại,46,46,0,0.0,True
+101,ct136248325,test,"Phụ kiện (Màn hình, Chuột...)",170,138,32,0.18823529411764706,True
+102,ct136332613,train,Laptop,47,47,0,0.0,True
+103,ct135831522,train,Laptop,43,42,1,0.023255813953488372,True
+104,ct136326760,train,"Phụ kiện (Màn hình, Chuột...)",47,47,0,0.0,True
+105,ct136337827,dev,"Tivi, Âm thanh",21,20,1,0.047619047619047616,True
+106,ct136341732,train,Laptop,39,38,1,0.02564102564102564,True
+107,ct136238999,dev,Máy tính bảng,53,51,2,0.03773584905660377,True
+108,ct136305512,train,"Phụ kiện (Màn hình, Chuột...)",204,192,12,0.058823529411764705,True
+109,ct136333891,train,Laptop,146,146,0,0.0,True
+110,ct136338525,test,Điện thoại,74,72,2,0.02702702702702703,True
+111,ct135422938,train,Máy tính để bàn,90,87,3,0.03333333333333333,True
+112,ct131290998,dev,Laptop,190,165,25,0.13157894736842105,True
+113,ct136342388,test,Laptop,87,78,9,0.10344827586206896,True
+114,ct136340635,train,Điện thoại,21,18,3,0.14285714285714285,True
+115,ct136312386,train,"Máy ảnh, máy quay",32,27,5,0.15625,True
+116,ct135241929,train,Điện thoại,114,110,4,0.03508771929824561,True
+117,ct136219784,dev,Máy tính để bàn,65,65,0,0.0,True
+118,ct136285119,train,"Máy ảnh, máy quay",25,23,2,0.08,True
+119,ct136322557,train,Laptop,37,37,0,0.0,True
+120,ct136343302,train,Laptop,46,45,1,0.021739130434782608,True
+121,ct136344049,train,"Tivi, Âm thanh",86,85,1,0.011627906976744186,True
+122,ct131290338,train,"Tivi, Âm thanh",47,45,2,0.0425531914893617,True
+123,ct136329231,train,"Phụ kiện (Màn hình, Chuột...)",230,188,42,0.1826086956521739,True
+124,ct136337315,train,Linh kiện máy tính,26,24,2,0.07692307692307693,True
+125,ct136309201,train,Linh kiện máy tính,30,29,1,0.03333333333333333,True
+126,ct136296435,train,Laptop,192,179,13,0.06770833333333333,True
+127,ct135946194,train,"Tivi, Âm thanh",158,145,13,0.08227848101265822,True
+128,ct136272645,test,Máy tính bảng,75,73,2,0.02666666666666667,True
+129,ct136145487,train,Máy tính để bàn,44,42,2,0.045454545454545456,True
+130,ct136298926,train,"Phụ kiện (Màn hình, Chuột...)",17,17,0,0.0,True
+131,ct136240613,train,Máy tính bảng,50,39,11,0.22,True
+132,ct136251991,train,Laptop,93,89,4,0.043010752688172046,True
+133,ct136278640,train,Máy tính để bàn,106,102,4,0.03773584905660377,True
+134,ct136341350,train,Điện thoại,24,24,0,0.0,True
+135,ct136343215,test,"Tivi, Âm thanh",22,12,10,0.45454545454545453,True
+136,ct136245546,train,"Máy ảnh, máy quay",31,29,2,0.06451612903225806,True
+137,ct136332221,train,"Phụ kiện (Màn hình, Chuột...)",31,31,0,0.0,True
+138,ct136307704,train,Linh kiện máy tính,48,48,0,0.0,True
+139,ct136117518,train,Máy tính để bàn,54,54,0,0.0,True
+140,ct135908816,test,"Tivi, Âm thanh",54,48,6,0.1111111111111111,True
+141,ct136181143,train,Máy tính để bàn,43,43,0,0.0,True
+142,ct136344897,train,Laptop,139,139,0,0.0,True
+143,ct136341664,dev,Laptop,54,54,0,0.0,True
+144,ct136257590,train,"Máy ảnh, máy quay",78,77,1,0.01282051282051282,True
+145,ct136289201,dev,"Phụ kiện (Màn hình, Chuột...)",36,35,1,0.027777777777777776,True
+146,ct136260346,train,"Máy ảnh, máy quay",38,38,0,0.0,True
+147,ct134363968,test,Linh kiện máy tính,229,219,10,0.043668122270742356,True
+148,ct133393669,dev,"Tivi, Âm thanh",41,33,8,0.1951219512195122,True
+149,ct136142437,test,Laptop,128,117,11,0.0859375,True
+150,ct136286449,train,"Phụ kiện (Màn hình, Chuột...)",33,33,0,0.0,True
+151,ct136259713,test,"Máy ảnh, máy quay",17,17,0,0.0,True
+152,ct136298256,dev,"Phụ kiện (Màn hình, Chuột...)",37,36,1,0.02702702702702703,True
+153,ct136244494,train,"Máy ảnh, máy quay",53,49,4,0.07547169811320754,True
+154,ct136332737,train,Laptop,105,103,2,0.01904761904761905,True
+155,ct136341375,train,"Tivi, Âm thanh",21,19,2,0.09523809523809523,True
+156,ct128380693,train,Laptop,163,162,1,0.006134969325153374,True
+157,ct136339656,test,Điện thoại,34,30,4,0.11764705882352941,True
+158,ct136343243,train,Laptop,58,56,2,0.034482758620689655,True
+159,ct136292872,dev,Máy tính để bàn,53,44,9,0.16981132075471697,True
+160,ct134998220,train,Điện thoại,184,182,2,0.010869565217391304,True
+161,ct136293739,train,"Phụ kiện (Màn hình, Chuột...)",60,52,8,0.13333333333333333,True
+162,ct136333037,train,Laptop,84,81,3,0.03571428571428571,True
+163,ct136335788,train,Laptop,124,122,2,0.016129032258064516,True
+164,ct120958492,train,"Tivi, Âm thanh",65,58,7,0.1076923076923077,True
+165,ct136128286,dev,Máy tính để bàn,54,52,2,0.037037037037037035,True
+166,ct136311249,test,"Máy ảnh, máy quay",36,35,1,0.027777777777777776,True
+167,ct136330146,train,"Tivi, Âm thanh",31,31,0,0.0,True
+168,ct136312150,train,Linh kiện máy tính,25,24,1,0.04,True
+169,ct136275673,train,"Máy ảnh, máy quay",17,16,1,0.058823529411764705,True
+170,ct136244875,test,Máy tính bảng,48,47,1,0.020833333333333332,True
+171,ct136318859,train,Linh kiện máy tính,25,25,0,0.0,True
+172,ct136342112,train,Điện thoại,21,20,1,0.047619047619047616,True
+173,ct136204108,train,Máy tính để bàn,32,32,0,0.0,True
+174,ct131794443,test,Laptop,99,94,5,0.050505050505050504,True
+175,ct135125028,train,"Tivi, Âm thanh",94,87,7,0.07446808510638298,True
+176,ct136236683,dev,Máy tính bảng,24,23,1,0.041666666666666664,True
+177,ct136327321,train,"Tivi, Âm thanh",53,52,1,0.018867924528301886,True
+178,ct91938163,train,"Tivi, Âm thanh",100,100,0,0.0,True
+179,ct136298708,train,Máy tính để bàn,45,45,0,0.0,True
+180,ct136340503,train,Laptop,59,57,2,0.03389830508474576,True
+181,ct136178954,dev,Máy tính để bàn,49,49,0,0.0,True
+182,ct136279782,train,Máy tính bảng,47,41,6,0.1276595744680851,True
+183,ct136300755,train,"Phụ kiện (Màn hình, Chuột...)",37,37,0,0.0,True
+184,ct116874533,train,Điện thoại,106,99,7,0.0660377358490566,True
+185,ct136283299,train,"Máy ảnh, máy quay",44,44,0,0.0,True
+186,ct136309647,train,Máy tính để bàn,27,27,0,0.0,True
+187,ct136272799,train,Máy tính bảng,102,102,0,0.0,True
+188,ct136323888,dev,"Phụ kiện (Màn hình, Chuột...)",48,43,5,0.10416666666666667,True
+189,ct136327357,train,"Phụ kiện (Màn hình, Chuột...)",87,86,1,0.011494252873563218,True
+190,ct136283334,train,Máy tính để bàn,17,17,0,0.0,True
+191,ct136327290,train,Linh kiện máy tính,31,29,2,0.06451612903225806,True
+192,ct135853591,test,Máy tính bảng,55,55,0,0.0,True
+193,ct136344913,train,Laptop,35,35,0,0.0,True
+194,ct136337314,train,Linh kiện máy tính,15,15,0,0.0,True
+195,ct136305058,test,"Phụ kiện (Màn hình, Chuột...)",156,123,33,0.21153846153846154,True
+196,ct136266492,train,Máy tính bảng,34,33,1,0.029411764705882353,True
+197,ct136273579,train,Máy tính bảng,54,53,1,0.018518518518518517,True
+198,ct136241117,train,Máy tính bảng,27,27,0,0.0,True
+199,ct136219208,test,Máy tính để bàn,107,93,14,0.1308411214953271,True
+200,ct136337501,train,"Tivi, Âm thanh",17,15,2,0.11764705882352941,True
+201,ct129506287,train,"Máy ảnh, máy quay",60,59,1,0.016666666666666666,True
+202,ct136318608,train,Linh kiện máy tính,45,44,1,0.022222222222222223,True
+203,ct136296822,train,"Phụ kiện (Màn hình, Chuột...)",18,16,2,0.1111111111111111,True
+204,ct136256100,train,"Máy ảnh, máy quay",105,99,6,0.05714285714285714,True
+205,ct136270182,test,"Máy ảnh, máy quay",137,105,32,0.23357664233576642,True
+206,ct136331385,dev,Linh kiện máy tính,35,34,1,0.02857142857142857,True
+207,ct136326820,test,Linh kiện máy tính,43,38,5,0.11627906976744186,True
+208,ct136287051,train,"Máy ảnh, máy quay",45,45,0,0.0,True
+209,ct136068499,train,Máy tính để bàn,179,166,13,0.07262569832402235,True
+210,ct136294163,test,Máy tính để bàn,78,67,11,0.14102564102564102,True
+211,ct136290389,train,Máy tính để bàn,106,105,1,0.009433962264150943,True
+212,ct135700303,train,Điện thoại,99,97,2,0.020202020202020204,True
+213,ct134556239,train,Điện thoại,41,41,0,0.0,True
+214,ct136332799,train,Laptop,156,146,10,0.0641025641025641,True
+215,ct136283340,test,"Máy ảnh, máy quay",45,35,10,0.2222222222222222,True
+216,ct136342043,train,Điện thoại,44,40,4,0.09090909090909091,True
+217,ct136341552,train,"Tivi, Âm thanh",50,45,5,0.1,True
+218,ct136309463,train,Linh kiện máy tính,37,37,0,0.0,True
+219,ct136278467,train,"Máy ảnh, máy quay",31,27,4,0.12903225806451613,True
+220,ct136276043,train,"Máy ảnh, máy quay",55,54,1,0.01818181818181818,True
+221,ct136310832,train,Linh kiện máy tính,21,17,4,0.19047619047619047,True
+222,ct136268611,train,"Máy ảnh, máy quay",42,41,1,0.023809523809523808,True
+223,ct136185487,dev,Máy tính để bàn,42,42,0,0.0,True
+224,ct136332933,train,Laptop,44,42,2,0.045454545454545456,True
+225,ct118652300,test,Điện thoại,91,83,8,0.08791208791208792,True
+226,ct136316293,test,"Máy ảnh, máy quay",51,51,0,0.0,True
+227,ct136317310,train,Linh kiện máy tính,21,21,0,0.0,True
+228,ct136335257,dev,Laptop,59,58,1,0.01694915254237288,True
+229,ct136310176,train,Linh kiện máy tính,24,22,2,0.08333333333333333,True
+230,ct136230409,train,Máy tính bảng,22,22,0,0.0,True
+231,ct136334006,train,Linh kiện máy tính,90,85,5,0.05555555555555555,True
+232,ct136298951,test,"Phụ kiện (Màn hình, Chuột...)",39,33,6,0.15384615384615385,True
+233,ct136197355,train,Máy tính để bàn,105,105,0,0.0,True
+234,ct135979589,train,Điện thoại,65,59,6,0.09230769230769231,True
+235,ct136286560,train,"Phụ kiện (Màn hình, Chuột...)",31,28,3,0.0967741935483871,True
+236,ct135897082,train,Điện thoại,40,39,1,0.025,True
+237,ct136327089,train,"Tivi, Âm thanh",21,21,0,0.0,True
+238,ct136307009,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+239,ct128152538,train,"Tivi, Âm thanh",37,37,0,0.0,True
+240,ct136263856,test,"Máy ảnh, máy quay",17,16,1,0.058823529411764705,True
+241,ct135629908,train,"Phụ kiện (Màn hình, Chuột...)",18,18,0,0.0,True
+242,ct136341748,test,"Tivi, Âm thanh",28,22,6,0.21428571428571427,True
+243,ct129773001,dev,Linh kiện máy tính,28,27,1,0.03571428571428571,True
+244,ct136254130,dev,"Máy ảnh, máy quay",34,34,0,0.0,True
+245,ct136324594,dev,"Phụ kiện (Màn hình, Chuột...)",46,46,0,0.0,True
+246,ct136288717,train,"Máy ảnh, máy quay",33,33,0,0.0,True
+247,ct136257366,train,Laptop,27,26,1,0.037037037037037035,True
+248,ct136324540,dev,Laptop,82,76,6,0.07317073170731707,True
+249,ct135124775,train,Laptop,65,65,0,0.0,True
+250,ct136204381,train,Máy tính để bàn,46,42,4,0.08695652173913043,True
+251,ct136330236,train,"Phụ kiện (Màn hình, Chuột...)",21,20,1,0.047619047619047616,True
+252,ct136332771,train,"Tivi, Âm thanh",20,18,2,0.1,True
+253,ct136276331,train,Máy tính để bàn,34,30,4,0.11764705882352941,True
+254,ct136303443,train,Linh kiện máy tính,45,45,0,0.0,True
+255,ct136325111,train,"Phụ kiện (Màn hình, Chuột...)",59,59,0,0.0,True
+256,ct136336867,train,"Tivi, Âm thanh",19,18,1,0.05263157894736842,True
+257,ct133790939,train,"Máy ảnh, máy quay",29,29,0,0.0,True
+258,ct136242531,train,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+259,ct136152071,dev,Máy tính để bàn,79,70,9,0.11392405063291139,True
+260,ct136180928,train,Máy tính để bàn,67,62,5,0.07462686567164178,True
+261,ct125811578,dev,"Tivi, Âm thanh",50,46,4,0.08,True
+262,ct136332327,train,Laptop,101,99,2,0.019801980198019802,True
+263,ct136281560,train,"Máy ảnh, máy quay",20,20,0,0.0,True
+264,ct136276653,train,Máy tính bảng,44,41,3,0.06818181818181818,True
+265,ct136273984,train,"Máy ảnh, máy quay",45,44,1,0.022222222222222223,True
+266,ct136333305,test,"Tivi, Âm thanh",15,15,0,0.0,True
+267,ct136337856,train,"Tivi, Âm thanh",24,19,5,0.20833333333333334,True
+268,ct136326544,train,Linh kiện máy tính,16,15,1,0.0625,True
+269,ct136323895,train,"Máy ảnh, máy quay",43,42,1,0.023255813953488372,True
+270,ct136109229,dev,Máy tính để bàn,38,38,0,0.0,True
+271,ct136340939,train,Điện thoại,66,65,1,0.015151515151515152,True
+272,ct136326455,train,Linh kiện máy tính,62,61,1,0.016129032258064516,True
+273,ct136304905,train,Laptop,57,54,3,0.05263157894736842,True
+274,ct136309290,dev,Linh kiện máy tính,58,56,2,0.034482758620689655,True
+275,ct136299914,dev,Linh kiện máy tính,40,38,2,0.05,True
+276,ct136216262,test,Máy tính để bàn,58,47,11,0.1896551724137931,True
+277,ct136292547,train,Máy tính để bàn,54,44,10,0.18518518518518517,True
+278,ct136203382,train,"Tivi, Âm thanh",46,45,1,0.021739130434782608,True
+279,ct136214322,train,Máy tính để bàn,46,44,2,0.043478260869565216,True
+280,ct136335447,train,Laptop,101,94,7,0.06930693069306931,True
+281,ct136345565,train,Laptop,71,64,7,0.09859154929577464,True
+282,ct136288178,train,"Phụ kiện (Màn hình, Chuột...)",24,22,2,0.08333333333333333,True
+283,ct136334178,train,"Tivi, Âm thanh",36,36,0,0.0,True
+284,ct136276809,train,"Máy ảnh, máy quay",41,38,3,0.07317073170731707,True
+285,ct136242607,train,"Máy ảnh, máy quay",44,43,1,0.022727272727272728,True
+286,ct136329348,train,"Tivi, Âm thanh",60,57,3,0.05,True
+287,ct136332123,dev,"Tivi, Âm thanh",22,21,1,0.045454545454545456,True
+288,ct136165744,train,Máy tính để bàn,52,52,0,0.0,True
+289,ct136286953,dev,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+290,ct136341250,dev,Laptop,71,67,4,0.056338028169014086,True
+291,ct136299084,train,"Phụ kiện (Màn hình, Chuột...)",64,62,2,0.03125,True
+292,ct136322421,test,"Phụ kiện (Màn hình, Chuột...)",135,115,20,0.14814814814814814,True
+293,ct134760812,train,"Tivi, Âm thanh",25,22,3,0.12,True
+294,ct136292515,train,Máy tính bảng,76,74,2,0.02631578947368421,True
+295,ct134620882,train,Laptop,70,62,8,0.11428571428571428,True
+296,ct136343634,train,Laptop,81,81,0,0.0,True
+297,ct136311369,train,Máy tính để bàn,121,119,2,0.01652892561983471,True
+298,ct136281106,train,"Phụ kiện (Màn hình, Chuột...)",45,41,4,0.08888888888888889,True
+299,ct136249090,train,"Máy ảnh, máy quay",20,19,1,0.05,True
+300,ct136331910,train,Điện thoại,36,33,3,0.08333333333333333,True
+301,ct136329489,dev,"Phụ kiện (Màn hình, Chuột...)",15,13,2,0.13333333333333333,True
+302,ct136299686,train,Linh kiện máy tính,33,33,0,0.0,True
+303,ct136133612,dev,"Tivi, Âm thanh",36,34,2,0.05555555555555555,True
+304,ct136341168,train,Điện thoại,59,56,3,0.05084745762711865,True
+305,ct136324564,dev,Laptop,50,46,4,0.08,True
+306,ct136197501,dev,Máy tính để bàn,29,28,1,0.034482758620689655,True
+307,ct136310790,train,Laptop,49,43,6,0.12244897959183673,True
+308,ct136228118,train,Máy tính bảng,23,22,1,0.043478260869565216,True
+309,ct135770304,train,Máy tính bảng,26,26,0,0.0,True
+310,ct136260067,test,"Máy ảnh, máy quay",13,13,0,0.0,True
+311,ct136340646,train,Điện thoại,42,42,0,0.0,True
+312,ct136142118,dev,Máy tính để bàn,34,32,2,0.058823529411764705,True
+313,ct136288801,dev,"Máy ảnh, máy quay",26,24,2,0.07692307692307693,True
+314,ct136302961,train,Máy tính để bàn,59,59,0,0.0,True
+315,ct136298618,test,"Phụ kiện (Màn hình, Chuột...)",41,33,8,0.1951219512195122,True
+316,ct136321340,train,Linh kiện máy tính,28,27,1,0.03571428571428571,True
+317,ct135770077,test,Điện thoại,104,100,4,0.038461538461538464,True
+318,ct136300003,train,Linh kiện máy tính,30,28,2,0.06666666666666667,True
+319,ct136340859,dev,Điện thoại,47,37,10,0.2127659574468085,True
+320,ct136311814,train,Máy tính để bàn,56,55,1,0.017857142857142856,True
+321,ct135434130,dev,"Tivi, Âm thanh",95,93,2,0.021052631578947368,True
+322,ct136343257,train,Laptop,42,42,0,0.0,True
+323,ct136332865,train,Linh kiện máy tính,102,95,7,0.06862745098039216,True
+324,ct136330457,train,Laptop,28,27,1,0.03571428571428571,True
+325,ct136340475,dev,Điện thoại,35,29,6,0.17142857142857143,True
+326,ct136275381,dev,"Máy ảnh, máy quay",35,30,5,0.14285714285714285,True
+327,ct136309075,test,"Phụ kiện (Màn hình, Chuột...)",16,16,0,0.0,True
+328,ct136162458,train,Máy tính để bàn,35,33,2,0.05714285714285714,True
+329,ct134249967,train,Máy tính bảng,20,20,0,0.0,True
+330,ct136291087,test,Laptop,38,36,2,0.05263157894736842,True
+331,ct136338300,train,"Tivi, Âm thanh",45,45,0,0.0,True
+332,ct136342370,test,Laptop,63,59,4,0.06349206349206349,True
+333,ct136291484,train,Máy tính bảng,64,62,2,0.03125,True
+334,ct134027421,train,Điện thoại,27,27,0,0.0,True
+335,ct136162022,train,Máy tính bảng,23,20,3,0.13043478260869565,True
+336,ct128972250,dev,Laptop,27,25,2,0.07407407407407407,True
+337,ct136313312,train,"Máy ảnh, máy quay",48,48,0,0.0,True
+338,ct136242448,train,"Máy ảnh, máy quay",44,44,0,0.0,True
+339,ct136339210,train,Điện thoại,65,65,0,0.0,True
+340,ct136259442,train,Máy tính bảng,35,35,0,0.0,True
+341,ct136309646,train,"Máy ảnh, máy quay",46,45,1,0.021739130434782608,True
+342,ct136285118,test,Máy tính bảng,47,46,1,0.02127659574468085,True
+343,ct136336235,train,"Tivi, Âm thanh",40,40,0,0.0,True
+344,ct136142037,train,Máy tính để bàn,37,34,3,0.08108108108108109,True
+345,ct126290941,train,Máy tính bảng,146,142,4,0.0273972602739726,True
+346,ct136285082,train,"Phụ kiện (Màn hình, Chuột...)",90,87,3,0.03333333333333333,True
+347,ct136283463,train,Điện thoại,26,26,0,0.0,True
+348,ct131641218,train,"Phụ kiện (Màn hình, Chuột...)",27,26,1,0.037037037037037035,True
+349,ct136311968,dev,Linh kiện máy tính,73,72,1,0.0136986301369863,True
+350,ct136282774,dev,"Máy ảnh, máy quay",60,52,8,0.13333333333333333,True
+351,ct136314714,train,Linh kiện máy tính,30,25,5,0.16666666666666666,True
+352,ct136336499,train,"Tivi, Âm thanh",110,106,4,0.03636363636363636,True
+353,ct136277584,train,"Phụ kiện (Màn hình, Chuột...)",54,50,4,0.07407407407407407,True
+354,ct136295400,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+355,ct136281724,train,"Máy ảnh, máy quay",71,69,2,0.028169014084507043,True
+356,ct136299886,dev,Laptop,110,100,10,0.09090909090909091,True
+357,ct136278223,train,Máy tính bảng,27,27,0,0.0,True
+358,ct136282785,train,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+359,ct136329290,test,"Phụ kiện (Màn hình, Chuột...)",27,24,3,0.1111111111111111,True
+360,ct136332819,dev,"Tivi, Âm thanh",108,103,5,0.046296296296296294,True
+361,ct136310001,train,"Máy ảnh, máy quay",17,16,1,0.058823529411764705,True
+362,ct136340092,train,Linh kiện máy tính,57,47,10,0.17543859649122806,True
+363,ct136283625,train,"Phụ kiện (Màn hình, Chuột...)",24,23,1,0.041666666666666664,True
+364,ct136286165,train,"Phụ kiện (Màn hình, Chuột...)",39,39,0,0.0,True
+365,ct136246595,train,Máy tính bảng,34,34,0,0.0,True
+366,ct136199180,train,Máy tính để bàn,45,44,1,0.022222222222222223,True
+367,ct136341902,dev,Điện thoại,18,17,1,0.05555555555555555,True
+368,ct136339138,train,Điện thoại,72,71,1,0.013888888888888888,True
+369,ct136259875,train,"Máy ảnh, máy quay",37,37,0,0.0,True
+370,ct136327657,train,Laptop,38,37,1,0.02631578947368421,True
+371,ct136299921,dev,Điện thoại,73,70,3,0.0410958904109589,True
+372,ct136341745,train,"Tivi, Âm thanh",26,25,1,0.038461538461538464,True
+373,ct136303824,train,Linh kiện máy tính,17,16,1,0.058823529411764705,True
+374,ct136340219,train,Điện thoại,28,28,0,0.0,True
+375,ct134819240,dev,Laptop,125,114,11,0.088,True
+376,ct136316802,train,Linh kiện máy tính,24,24,0,0.0,True
+377,ct136197603,train,Máy tính để bàn,52,52,0,0.0,True
+378,ct136307699,train,"Phụ kiện (Màn hình, Chuột...)",35,34,1,0.02857142857142857,True
+379,ct136272290,train,"Máy ảnh, máy quay",72,68,4,0.05555555555555555,True
+380,ct136320153,train,"Máy ảnh, máy quay",24,24,0,0.0,True
+381,ct136059261,test,Laptop,147,119,28,0.19047619047619047,True
+382,ct136323975,dev,Laptop,50,47,3,0.06,True
+383,ct136321890,train,Laptop,32,32,0,0.0,True
+384,ct136303660,train,"Phụ kiện (Màn hình, Chuột...)",28,23,5,0.17857142857142858,True
+385,ct136320281,train,Linh kiện máy tính,48,48,0,0.0,True
+386,ct136280401,train,"Phụ kiện (Màn hình, Chuột...)",41,41,0,0.0,True
+387,ct135787909,train,Máy tính bảng,62,60,2,0.03225806451612903,True
+388,ct135752814,test,Máy tính bảng,131,115,16,0.12213740458015267,True
+389,ct136308515,train,Máy tính để bàn,53,53,0,0.0,True
+390,ct136330367,train,"Tivi, Âm thanh",41,40,1,0.024390243902439025,True
+391,ct132151147,train,"Máy ảnh, máy quay",26,26,0,0.0,True
+392,ct136237554,dev,"Máy ảnh, máy quay",48,47,1,0.020833333333333332,True
+393,ct136334848,train,"Tivi, Âm thanh",119,109,10,0.08403361344537816,True
+394,ct136280056,dev,"Phụ kiện (Màn hình, Chuột...)",32,30,2,0.0625,True
+395,ct114954260,train,"Phụ kiện (Màn hình, Chuột...)",48,44,4,0.08333333333333333,True
+396,ct136341000,train,Điện thoại,77,73,4,0.05194805194805195,True
+397,ct136330161,train,"Tivi, Âm thanh",25,24,1,0.04,True
+398,ct136308619,train,Linh kiện máy tính,16,16,0,0.0,True
+399,ct135197982,train,"Tivi, Âm thanh",29,28,1,0.034482758620689655,True
+400,ct136267440,train,"Máy ảnh, máy quay",58,57,1,0.017241379310344827,True
+401,ct136234037,train,Máy tính bảng,36,35,1,0.027777777777777776,True
+402,ct127949089,train,Điện thoại,129,127,2,0.015503875968992248,True
+403,ct126720144,train,Máy tính để bàn,105,102,3,0.02857142857142857,True
+404,ct136253123,test,Máy tính bảng,25,24,1,0.04,True
+405,ct136274454,train,"Máy ảnh, máy quay",59,58,1,0.01694915254237288,True
+406,ct136339870,train,"Tivi, Âm thanh",31,29,2,0.06451612903225806,True
+407,ct136339137,train,Điện thoại,52,52,0,0.0,True
+408,ct132956049,train,Laptop,77,75,2,0.025974025974025976,True
+409,ct136283332,train,"Máy ảnh, máy quay",51,50,1,0.0196078431372549,True
+410,ct136324254,train,Linh kiện máy tính,32,28,4,0.125,True
+411,ct136339550,train,Laptop,21,21,0,0.0,True
+412,ct136132872,train,Máy tính để bàn,34,31,3,0.08823529411764706,True
+413,ct119790805,train,Điện thoại,174,174,0,0.0,True
+414,ct136322547,test,Laptop,81,79,2,0.024691358024691357,True
+415,ct136236792,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+416,ct134297578,test,Máy tính để bàn,157,141,16,0.10191082802547771,True
+417,ct136278722,train,"Máy ảnh, máy quay",35,34,1,0.02857142857142857,True
+418,ct136299564,train,"Phụ kiện (Màn hình, Chuột...)",57,55,2,0.03508771929824561,True
+419,ct136328387,test,Linh kiện máy tính,42,42,0,0.0,True
+420,ct135263629,train,Laptop,64,61,3,0.046875,True
+421,ct136345464,train,Laptop,42,42,0,0.0,True
+422,ct136300627,train,"Phụ kiện (Màn hình, Chuột...)",25,23,2,0.08,True
+423,ct136247709,train,"Máy ảnh, máy quay",45,38,7,0.15555555555555556,True
+424,ct136339927,test,Laptop,48,48,0,0.0,True
+425,ct136204906,train,Máy tính để bàn,69,63,6,0.08695652173913043,True
+426,ct129679691,dev,Laptop,87,87,0,0.0,True
+427,ct136343880,train,Laptop,23,23,0,0.0,True
+428,ct136223735,test,Máy tính để bàn,78,69,9,0.11538461538461539,True
+429,ct133732035,test,"Tivi, Âm thanh",17,13,4,0.23529411764705882,True
+430,ct136322068,dev,Laptop,67,61,6,0.08955223880597014,True
+431,ct136331058,train,"Tivi, Âm thanh",105,100,5,0.047619047619047616,True
+432,ct136269085,dev,Máy tính bảng,27,23,4,0.14814814814814814,True
+433,ct136295964,train,"Phụ kiện (Màn hình, Chuột...)",42,40,2,0.047619047619047616,True
+434,ct136339346,train,"Tivi, Âm thanh",35,34,1,0.02857142857142857,True
+435,ct134940968,dev,Điện thoại,22,22,0,0.0,True
+436,ct135954264,dev,"Phụ kiện (Màn hình, Chuột...)",28,24,4,0.14285714285714285,True
+437,ct136276942,train,Laptop,79,77,2,0.02531645569620253,True
+438,ct136238091,train,Laptop,37,34,3,0.08108108108108109,True
+439,ct136279374,train,"Phụ kiện (Màn hình, Chuột...)",32,32,0,0.0,True
+440,ct136029469,dev,Máy tính để bàn,177,169,8,0.04519774011299435,True
+441,ct128670474,train,Máy tính bảng,92,88,4,0.043478260869565216,True
+442,ct136339718,train,Điện thoại,33,32,1,0.030303030303030304,True
+443,ct135687167,dev,Máy tính để bàn,54,51,3,0.05555555555555555,True
+444,ct136340760,train,Điện thoại,43,43,0,0.0,True
+445,ct136063738,test,Máy tính bảng,92,86,6,0.06521739130434782,True
+446,ct135935750,train,Laptop,58,57,1,0.017241379310344827,True
+447,ct136343832,train,"Tivi, Âm thanh",51,48,3,0.058823529411764705,True
+448,ct136269510,train,"Máy ảnh, máy quay",24,21,3,0.125,True
+449,ct136184610,train,Máy tính để bàn,65,64,1,0.015384615384615385,True
+450,ct134697111,train,Máy tính để bàn,43,42,1,0.023255813953488372,True
+451,ct136329692,test,"Tivi, Âm thanh",34,33,1,0.029411764705882353,True
+452,ct136141245,train,Máy tính để bàn,50,49,1,0.02,True
+453,ct136323795,test,"Máy ảnh, máy quay",32,26,6,0.1875,True
+454,ct136121274,train,Máy tính để bàn,122,118,4,0.03278688524590164,True
+455,ct136312433,dev,Linh kiện máy tính,18,17,1,0.05555555555555555,True
+456,ct136172287,train,Laptop,133,133,0,0.0,True
+457,ct136145879,train,Máy tính để bàn,129,121,8,0.06201550387596899,True
+458,ct136273738,dev,"Máy ảnh, máy quay",49,47,2,0.04081632653061224,True
+459,ct136240819,train,"Máy ảnh, máy quay",35,31,4,0.11428571428571428,True
+460,ct132778337,dev,"Tivi, Âm thanh",104,100,4,0.038461538461538464,True
+461,ct116789626,train,Máy tính để bàn,170,164,6,0.03529411764705882,True
+462,ct135805269,train,Máy tính để bàn,18,18,0,0.0,True
+463,ct117794825,train,Máy tính để bàn,72,66,6,0.08333333333333333,True
+464,ct136331657,train,"Tivi, Âm thanh",18,18,0,0.0,True
+465,ct136256303,train,Máy tính bảng,22,22,0,0.0,True
+466,ct136327015,train,Linh kiện máy tính,38,37,1,0.02631578947368421,True
+467,ct136299925,test,"Tivi, Âm thanh",216,206,10,0.046296296296296294,True
+468,ct136238030,dev,Máy tính bảng,67,66,1,0.014925373134328358,True
+469,ct136333403,train,Laptop,43,38,5,0.11627906976744186,True
+470,ct136299581,dev,"Phụ kiện (Màn hình, Chuột...)",64,62,2,0.03125,True
+471,ct136338343,train,Linh kiện máy tính,38,37,1,0.02631578947368421,True
+472,ct136276369,train,Máy tính bảng,56,52,4,0.07142857142857142,True
+473,ct136283478,train,"Phụ kiện (Màn hình, Chuột...)",31,30,1,0.03225806451612903,True
+474,ct136235193,train,Máy tính bảng,33,31,2,0.06060606060606061,True
+475,ct136129485,train,Laptop,109,107,2,0.01834862385321101,True
+476,ct135945394,train,"Tivi, Âm thanh",128,123,5,0.0390625,True
+477,ct133618448,dev,"Tivi, Âm thanh",26,26,0,0.0,True
+478,ct136225319,train,Máy tính bảng,20,20,0,0.0,True
+479,ct136341862,train,"Tivi, Âm thanh",39,39,0,0.0,True
+480,ct136288082,train,Máy tính bảng,46,46,0,0.0,True
+481,ct136311858,dev,"Máy ảnh, máy quay",23,21,2,0.08695652173913043,True
+482,ct135855490,test,Điện thoại,19,18,1,0.05263157894736842,True
+483,ct136340387,train,Điện thoại,34,34,0,0.0,True
+484,ct134890518,dev,Laptop,49,36,13,0.2653061224489796,True
+485,ct136270644,train,"Máy ảnh, máy quay",41,40,1,0.024390243902439025,True
+486,ct136337500,train,Linh kiện máy tính,44,43,1,0.022727272727272728,True
+487,ct136330579,train,"Tivi, Âm thanh",29,28,1,0.034482758620689655,True
+488,ct136259169,test,Máy tính bảng,33,32,1,0.030303030303030304,True
+489,ct106037856,train,Laptop,209,207,2,0.009569377990430622,True
+490,ct136341022,train,Laptop,205,201,4,0.01951219512195122,True
+491,ct136112861,train,Máy tính để bàn,46,46,0,0.0,True
+492,ct136253162,train,"Máy ảnh, máy quay",41,41,0,0.0,True
+493,ct136306762,train,Linh kiện máy tính,50,50,0,0.0,True
+494,ct136336906,train,"Tivi, Âm thanh",29,27,2,0.06896551724137931,True
+495,ct136293699,train,"Phụ kiện (Màn hình, Chuột...)",16,15,1,0.0625,True
+496,ct136159797,train,Máy tính để bàn,74,73,1,0.013513513513513514,True
+497,ct136316729,test,"Máy ảnh, máy quay",37,33,4,0.10810810810810811,True
+498,ct136307705,test,Linh kiện máy tính,17,16,1,0.058823529411764705,True
+499,ct136205209,train,Máy tính để bàn,33,32,1,0.030303030303030304,True
+500,ct133818718,test,"Tivi, Âm thanh",56,54,2,0.03571428571428571,True
+501,ct136158399,train,Máy tính để bàn,39,39,0,0.0,True
+502,ct131038248,train,"Tivi, Âm thanh",74,68,6,0.08108108108108109,True
+503,ct136331556,train,Laptop,56,56,0,0.0,True
+504,ct136332919,train,"Tivi, Âm thanh",51,47,4,0.0784313725490196,True
+505,ct136218022,train,Laptop,107,104,3,0.028037383177570093,True
+506,ct135196739,test,Điện thoại,25,25,0,0.0,True
+507,ct136333888,dev,Linh kiện máy tính,23,23,0,0.0,True
+508,ct136292714,train,Máy tính bảng,40,40,0,0.0,True
+509,ct136294622,train,Máy tính để bàn,44,43,1,0.022727272727272728,True
+510,ct136319155,dev,"Máy ảnh, máy quay",30,25,5,0.16666666666666666,True
+511,ct136109111,dev,Máy tính để bàn,68,63,5,0.07352941176470588,True
+512,ct136256038,dev,Máy tính bảng,59,54,5,0.0847457627118644,True
+513,ct136103658,train,Điện thoại,26,25,1,0.038461538461538464,True
+514,ct136332952,train,"Tivi, Âm thanh",33,31,2,0.06060606060606061,True
+515,ct136340277,train,Điện thoại,19,18,1,0.05263157894736842,True
+516,ct136304708,train,Máy tính để bàn,80,73,7,0.0875,True
+517,ct136327519,train,Linh kiện máy tính,20,17,3,0.15,True
+518,ct136321620,dev,"Phụ kiện (Màn hình, Chuột...)",25,24,1,0.04,True
+519,ct136295511,train,Máy tính bảng,34,31,3,0.08823529411764706,True
+520,ct136333422,train,"Phụ kiện (Màn hình, Chuột...)",60,58,2,0.03333333333333333,True
+521,ct136272279,train,"Máy ảnh, máy quay",52,51,1,0.019230769230769232,True
+522,ct136321699,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+523,ct136309017,test,"Máy ảnh, máy quay",29,29,0,0.0,True
+524,ct136331103,test,"Tivi, Âm thanh",28,26,2,0.07142857142857142,True
+525,ct136310619,train,"Tivi, Âm thanh",42,38,4,0.09523809523809523,True
+526,ct135625567,train,"Máy ảnh, máy quay",67,64,3,0.04477611940298507,True
+527,ct136138139,train,Máy tính để bàn,31,29,2,0.06451612903225806,True
+528,ct136319213,dev,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+529,ct136329983,test,"Tivi, Âm thanh",18,17,1,0.05555555555555555,True
+530,ct136335605,train,"Tivi, Âm thanh",53,52,1,0.018867924528301886,True
+531,ct136212129,dev,Máy tính để bàn,101,96,5,0.04950495049504951,True
+532,ct136327617,train,Laptop,57,56,1,0.017543859649122806,True
+533,ct136279723,train,"Phụ kiện (Màn hình, Chuột...)",31,30,1,0.03225806451612903,True
+534,ct136279326,train,Máy tính để bàn,119,116,3,0.025210084033613446,True
+535,ct136238936,dev,"Máy ảnh, máy quay",24,22,2,0.08333333333333333,True
+536,ct136249722,train,"Máy ảnh, máy quay",22,22,0,0.0,True
+537,ct136339025,train,"Tivi, Âm thanh",71,70,1,0.014084507042253521,True
+538,ct136328538,train,Laptop,49,48,1,0.02040816326530612,True
+539,ct136288702,train,"Máy ảnh, máy quay",23,23,0,0.0,True
+540,ct136262842,train,Máy tính bảng,66,63,3,0.045454545454545456,True
+541,ct136303794,test,"Phụ kiện (Màn hình, Chuột...)",26,26,0,0.0,True
+542,ct136169259,dev,Máy tính để bàn,179,177,2,0.0111731843575419,True
+543,ct136340129,train,Điện thoại,38,38,0,0.0,True
+544,ct136338915,train,Điện thoại,17,17,0,0.0,True
+545,ct136342694,train,Laptop,42,42,0,0.0,True
+546,ct136321544,train,Linh kiện máy tính,20,20,0,0.0,True
+547,ct136241067,train,"Máy ảnh, máy quay",53,49,4,0.07547169811320754,True
+548,ct136329430,train,"Phụ kiện (Màn hình, Chuột...)",22,20,2,0.09090909090909091,True
+549,ct136340746,train,Điện thoại,23,21,2,0.08695652173913043,True
+550,ct135731256,train,Máy tính để bàn,41,40,1,0.024390243902439025,True
+551,ct136328518,train,Laptop,59,59,0,0.0,True
+552,ct136128942,test,Máy tính để bàn,37,36,1,0.02702702702702703,True
+553,ct136279588,train,Máy tính bảng,50,48,2,0.04,True
+554,ct136304545,train,"Phụ kiện (Màn hình, Chuột...)",31,31,0,0.0,True
+555,ct136137402,test,Máy tính để bàn,29,29,0,0.0,True
+556,ct116704092,dev,Điện thoại,181,170,11,0.06077348066298342,True
+557,ct136322174,train,"Phụ kiện (Màn hình, Chuột...)",21,20,1,0.047619047619047616,True
+558,ct129097167,test,Laptop,204,203,1,0.004901960784313725,True
+559,ct136249168,test,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+560,ct136227025,train,Máy tính để bàn,29,29,0,0.0,True
+561,ct136320869,train,Linh kiện máy tính,28,28,0,0.0,True
+562,ct136340230,train,Laptop,32,32,0,0.0,True
+563,ct136294848,train,Máy tính để bàn,98,92,6,0.061224489795918366,True
+564,ct136241198,train,"Máy ảnh, máy quay",54,52,2,0.037037037037037035,True
+565,ct136313760,train,"Máy ảnh, máy quay",29,29,0,0.0,True
+566,ct136318495,train,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+567,ct136325072,train,Laptop,43,43,0,0.0,True
+568,ct136341374,train,"Tivi, Âm thanh",12,12,0,0.0,True
+569,ct136274377,train,Điện thoại,33,31,2,0.06060606060606061,True
+570,ct136306661,test,Linh kiện máy tính,39,37,2,0.05128205128205128,True
+571,ct135196741,train,Điện thoại,24,24,0,0.0,True
+572,ct131346233,train,"Tivi, Âm thanh",212,206,6,0.02830188679245283,True
+573,ct136160238,train,Máy tính để bàn,59,57,2,0.03389830508474576,True
+574,ct136307431,train,Linh kiện máy tính,36,34,2,0.05555555555555555,True
+575,ct136327370,dev,"Phụ kiện (Màn hình, Chuột...)",30,30,0,0.0,True
+576,ct136294973,train,"Tivi, Âm thanh",161,157,4,0.024844720496894408,True
+577,ct136267597,train,Máy tính bảng,37,36,1,0.02702702702702703,True
+578,ct136343552,train,Laptop,103,103,0,0.0,True
+579,ct136133376,train,Máy tính để bàn,40,40,0,0.0,True
+580,ct136283887,train,Máy tính bảng,23,23,0,0.0,True
+581,ct136117681,train,Máy tính để bàn,122,116,6,0.04918032786885246,True
+582,ct136289319,train,"Phụ kiện (Màn hình, Chuột...)",31,31,0,0.0,True
+583,ct135024999,train,"Tivi, Âm thanh",61,50,11,0.18032786885245902,True
+584,ct136243034,dev,"Máy ảnh, máy quay",57,57,0,0.0,True
+585,ct136296092,train,Máy tính bảng,84,83,1,0.011904761904761904,True
+586,ct136278697,train,Máy tính bảng,27,27,0,0.0,True
+587,ct136323522,train,"Phụ kiện (Màn hình, Chuột...)",20,19,1,0.05,True
+588,ct136340159,train,Điện thoại,32,31,1,0.03125,True
+589,ct135912514,train,Máy tính bảng,54,53,1,0.018518518518518517,True
+590,ct136302214,train,"Phụ kiện (Màn hình, Chuột...)",22,22,0,0.0,True
+591,ct136334715,train,Laptop,184,179,5,0.02717391304347826,True
+592,ct136342167,train,Điện thoại,44,43,1,0.022727272727272728,True
+593,ct136326672,test,Linh kiện máy tính,18,17,1,0.05555555555555555,True
+594,ct136119172,train,Máy tính để bàn,89,85,4,0.0449438202247191,True
+595,ct136330968,train,Laptop,71,70,1,0.014084507042253521,True
+596,ct136327374,test,"Phụ kiện (Màn hình, Chuột...)",42,35,7,0.16666666666666666,True
+597,ct133462414,train,Máy tính để bàn,222,215,7,0.03153153153153153,True
+598,ct136267975,test,"Máy ảnh, máy quay",38,36,2,0.05263157894736842,True
+599,ct136334874,train,Linh kiện máy tính,45,45,0,0.0,True
+600,ct136303984,dev,"Tivi, Âm thanh",60,56,4,0.06666666666666667,True
+601,ct136117762,test,Máy tính để bàn,20,18,2,0.1,True
+602,ct135198994,train,Laptop,70,68,2,0.02857142857142857,True
+603,ct134921903,test,Điện thoại,84,83,1,0.011904761904761904,True
+604,ct136314938,test,"Máy ảnh, máy quay",65,64,1,0.015384615384615385,True
+605,ct135321626,train,Máy tính để bàn,105,99,6,0.05714285714285714,True
+606,ct136241992,train,Máy tính bảng,39,37,2,0.05128205128205128,True
+607,ct136284367,train,"Phụ kiện (Màn hình, Chuột...)",52,52,0,0.0,True
+608,ct136311560,test,Máy tính để bàn,187,182,5,0.026737967914438502,True
+609,ct136339195,train,"Tivi, Âm thanh",38,37,1,0.02631578947368421,True
+610,ct136275500,train,"Máy ảnh, máy quay",60,58,2,0.03333333333333333,True
+611,ct134020948,train,Máy tính bảng,117,116,1,0.008547008547008548,True
+612,ct136307667,train,Máy tính để bàn,43,43,0,0.0,True
+613,ct127251555,dev,Laptop,33,29,4,0.12121212121212122,True
+614,ct135207645,train,Điện thoại,73,61,12,0.1643835616438356,True
+615,ct136152732,train,"Máy ảnh, máy quay",30,28,2,0.06666666666666667,True
+616,ct135712337,train,Linh kiện máy tính,18,17,1,0.05555555555555555,True
+617,ct136151191,test,Laptop,58,53,5,0.08620689655172414,True
+618,ct136339227,train,Điện thoại,22,22,0,0.0,True
+619,ct135187132,train,Điện thoại,31,29,2,0.06451612903225806,True
+620,ct136334546,train,"Tivi, Âm thanh",99,97,2,0.020202020202020204,True
+621,ct136312035,train,Linh kiện máy tính,32,32,0,0.0,True
+622,ct136342877,train,"Tivi, Âm thanh",23,23,0,0.0,True
+623,ct136315210,train,"Máy ảnh, máy quay",46,45,1,0.021739130434782608,True
+624,ct136313775,train,"Máy ảnh, máy quay",46,46,0,0.0,True
+625,ct136332366,train,Laptop,34,30,4,0.11764705882352941,True
+626,ct136333329,train,"Phụ kiện (Màn hình, Chuột...)",51,50,1,0.0196078431372549,True
+627,ct136075739,train,Máy tính để bàn,54,52,2,0.037037037037037035,True
+628,ct132387002,train,Máy tính để bàn,123,114,9,0.07317073170731707,True
+629,ct136284851,dev,Máy tính bảng,23,22,1,0.043478260869565216,True
+630,ct116545383,train,"Tivi, Âm thanh",211,207,4,0.018957345971563982,True
+631,ct134922063,train,Điện thoại,22,20,2,0.09090909090909091,True
+632,ct126275959,train,"Phụ kiện (Màn hình, Chuột...)",107,101,6,0.056074766355140186,True
+633,ct136196689,train,Máy tính để bàn,39,37,2,0.05128205128205128,True
+634,ct136293040,train,Máy tính bảng,19,18,1,0.05263157894736842,True
+635,ct136341583,dev,Điện thoại,34,31,3,0.08823529411764706,True
+636,ct136327505,train,"Tivi, Âm thanh",28,27,1,0.03571428571428571,True
+637,ct136313154,train,"Máy ảnh, máy quay",78,72,6,0.07692307692307693,True
+638,ct99959229,test,"Tivi, Âm thanh",131,108,23,0.17557251908396945,True
+639,ct135104520,dev,Máy tính bảng,143,139,4,0.027972027972027972,True
+640,ct120128264,dev,Điện thoại,177,174,3,0.01694915254237288,True
+641,ct136344037,train,"Tivi, Âm thanh",36,32,4,0.1111111111111111,True
+642,ct135675951,train,Linh kiện máy tính,39,39,0,0.0,True
+643,ct136219555,train,Máy tính để bàn,37,36,1,0.02702702702702703,True
+644,ct136322622,train,Laptop,100,96,4,0.04,True
+645,ct136240210,test,Laptop,140,119,21,0.15,True
+646,ct136271665,train,"Máy ảnh, máy quay",34,33,1,0.029411764705882353,True
+647,ct136291952,train,"Phụ kiện (Màn hình, Chuột...)",122,119,3,0.02459016393442623,True
+648,ct136288603,train,"Máy ảnh, máy quay",19,18,1,0.05263157894736842,True
+649,ct122049890,train,Laptop,208,207,1,0.004807692307692308,True
+650,ct136334827,train,Laptop,27,27,0,0.0,True
+651,ct135946593,train,Laptop,26,24,2,0.07692307692307693,True
+652,ct136324402,train,"Máy ảnh, máy quay",38,38,0,0.0,True
+653,ct136331492,train,Linh kiện máy tính,42,42,0,0.0,True
+654,ct136294236,train,Máy tính để bàn,143,143,0,0.0,True
+655,ct136134034,test,Máy tính để bàn,33,30,3,0.09090909090909091,True
+656,ct136304462,train,Linh kiện máy tính,43,43,0,0.0,True
+657,ct136309951,train,"Máy ảnh, máy quay",56,56,0,0.0,True
+658,ct136306900,train,"Máy ảnh, máy quay",24,20,4,0.16666666666666666,True
+659,ct135732243,train,Laptop,100,99,1,0.01,True
+660,ct136270047,test,"Máy ảnh, máy quay",43,42,1,0.023255813953488372,True
+661,ct136246633,dev,Máy tính bảng,24,24,0,0.0,True
+662,ct136339182,dev,Điện thoại,39,31,8,0.20512820512820512,True
+663,ct136324954,train,Laptop,63,60,3,0.047619047619047616,True
+664,ct136180990,train,Máy tính để bàn,51,50,1,0.0196078431372549,True
+665,ct136281966,train,"Máy ảnh, máy quay",20,15,5,0.25,True
+666,ct136316519,train,Linh kiện máy tính,23,23,0,0.0,True
+667,ct135048913,test,Máy tính bảng,50,48,2,0.04,True
+668,ct136306796,train,"Phụ kiện (Màn hình, Chuột...)",23,23,0,0.0,True
+669,ct136335680,train,"Tivi, Âm thanh",35,23,12,0.34285714285714286,True
+670,ct125636836,test,Máy tính bảng,81,81,0,0.0,True
+671,ct120208079,train,Máy tính để bàn,164,161,3,0.018292682926829267,True
+672,ct132492048,train,Máy tính để bàn,171,170,1,0.005847953216374269,True
+673,ct136268032,train,"Máy ảnh, máy quay",20,18,2,0.1,True
+674,ct135480253,train,Máy tính để bàn,54,54,0,0.0,True
+675,ct136266586,test,"Máy ảnh, máy quay",61,54,7,0.11475409836065574,True
+676,ct136341717,train,"Tivi, Âm thanh",35,35,0,0.0,True
+677,ct135813830,train,Máy tính bảng,30,30,0,0.0,True
+678,ct136339132,dev,"Tivi, Âm thanh",120,102,18,0.15,True
+679,ct136312028,train,"Máy ảnh, máy quay",44,44,0,0.0,True
+680,ct136331717,dev,"Tivi, Âm thanh",42,36,6,0.14285714285714285,True
+681,ct136340841,train,Laptop,43,42,1,0.023255813953488372,True
+682,ct136340240,train,Linh kiện máy tính,27,24,3,0.1111111111111111,True
+683,ct136335740,test,Laptop,31,31,0,0.0,True
+684,ct136333429,dev,Laptop,38,38,0,0.0,True
+685,ct136285644,test,"Phụ kiện (Màn hình, Chuột...)",45,35,10,0.2222222222222222,True
+686,ct136311392,train,Máy tính để bàn,182,182,0,0.0,True
+687,ct136314449,dev,Linh kiện máy tính,46,40,6,0.13043478260869565,True
+688,ct136341516,train,Điện thoại,58,57,1,0.017241379310344827,True
+689,ct136272583,train,Máy tính bảng,18,18,0,0.0,True
+690,ct136278971,train,"Máy ảnh, máy quay",18,18,0,0.0,True
+691,ct136256972,test,"Máy ảnh, máy quay",40,37,3,0.075,True
+692,ct136306918,train,Linh kiện máy tính,45,45,0,0.0,True
+693,ct136299449,train,Điện thoại,75,72,3,0.04,True
+694,ct136315720,train,Linh kiện máy tính,19,19,0,0.0,True
+695,ct136119366,train,Máy tính để bàn,173,171,2,0.011560693641618497,True
+696,ct134304787,train,Điện thoại,193,193,0,0.0,True
+697,ct136040611,train,Điện thoại,155,154,1,0.0064516129032258064,True
+698,ct136322529,train,"Máy ảnh, máy quay",85,83,2,0.023529411764705882,True
+699,ct136327159,train,"Phụ kiện (Màn hình, Chuột...)",17,17,0,0.0,True
+700,ct136343354,test,Laptop,64,58,6,0.09375,True
+701,ct136291037,train,Điện thoại,18,17,1,0.05555555555555555,True
+702,ct136261999,train,Máy tính bảng,66,65,1,0.015151515151515152,True
+703,ct135537850,train,Laptop,201,193,8,0.03980099502487562,True
+704,ct136146615,train,Máy tính để bàn,22,22,0,0.0,True
+705,ct136222591,dev,Laptop,56,53,3,0.05357142857142857,True
+706,ct136327938,train,"Phụ kiện (Màn hình, Chuột...)",38,38,0,0.0,True
+707,ct135777432,test,"Máy ảnh, máy quay",28,28,0,0.0,True
+708,ct136340350,train,Điện thoại,36,36,0,0.0,True
+709,ct136340627,train,"Tivi, Âm thanh",27,25,2,0.07407407407407407,True
+710,ct136335698,test,"Tivi, Âm thanh",31,23,8,0.25806451612903225,True
+711,ct136331157,test,"Tivi, Âm thanh",43,34,9,0.20930232558139536,True
+712,ct136287484,train,"Máy ảnh, máy quay",70,69,1,0.014285714285714285,True
+713,ct135581149,train,Laptop,71,68,3,0.04225352112676056,True
+714,ct136343387,train,"Tivi, Âm thanh",31,29,2,0.06451612903225806,True
+715,ct135301910,train,Laptop,38,38,0,0.0,True
+716,ct136286306,dev,Máy tính bảng,34,29,5,0.14705882352941177,True
+717,ct136326685,train,"Tivi, Âm thanh",34,34,0,0.0,True
+718,ct136337835,train,Linh kiện máy tính,20,20,0,0.0,True
+719,ct136319649,train,Linh kiện máy tính,36,36,0,0.0,True
+720,ct136307378,dev,"Phụ kiện (Màn hình, Chuột...)",63,59,4,0.06349206349206349,True
+721,ct136033669,dev,Laptop,64,62,2,0.03125,True
+722,ct118311182,train,Máy tính để bàn,170,165,5,0.029411764705882353,True
+723,ct136332869,train,Linh kiện máy tính,55,55,0,0.0,True
+724,ct136291855,dev,"Phụ kiện (Màn hình, Chuột...)",45,43,2,0.044444444444444446,True
+725,ct136091765,train,Điện thoại,131,131,0,0.0,True
+726,ct136293900,train,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+727,ct136242808,dev,"Máy ảnh, máy quay",44,44,0,0.0,True
+728,ct136335583,train,Linh kiện máy tính,15,13,2,0.13333333333333333,True
+729,ct135306366,dev,Laptop,69,67,2,0.028985507246376812,True
+730,ct136228269,test,Điện thoại,122,110,12,0.09836065573770492,True
+731,ct136324376,train,"Phụ kiện (Màn hình, Chuột...)",23,23,0,0.0,True
+732,ct136237983,test,"Máy ảnh, máy quay",29,28,1,0.034482758620689655,True
+733,ct136322632,train,"Tivi, Âm thanh",34,33,1,0.029411764705882353,True
+734,ct126360181,train,Điện thoại,46,46,0,0.0,True
+735,ct136319375,train,"Máy ảnh, máy quay",43,43,0,0.0,True
+736,ct136241343,train,Máy tính bảng,72,67,5,0.06944444444444445,True
+737,ct136211416,train,Máy tính bảng,47,44,3,0.06382978723404255,True
+738,ct136331299,test,"Phụ kiện (Màn hình, Chuột...)",80,78,2,0.025,True
+739,ct136311404,dev,Linh kiện máy tính,45,36,9,0.2,True
+740,ct136254616,train,"Máy ảnh, máy quay",33,30,3,0.09090909090909091,True
+741,ct136103919,train,Máy tính để bàn,72,63,9,0.125,True
+742,ct112234296,dev,Điện thoại,91,88,3,0.03296703296703297,True
+743,ct136182100,train,Máy tính để bàn,31,31,0,0.0,True
+744,ct136283347,test,Máy tính bảng,63,57,6,0.09523809523809523,True
+745,ct136308493,train,"Phụ kiện (Màn hình, Chuột...)",21,20,1,0.047619047619047616,True
+746,ct136341757,train,Điện thoại,29,28,1,0.034482758620689655,True
+747,ct125654104,train,"Tivi, Âm thanh",43,41,2,0.046511627906976744,True
+748,ct136339321,train,Điện thoại,24,24,0,0.0,True
+749,ct135804489,train,Linh kiện máy tính,40,40,0,0.0,True
+750,ct136303307,train,"Phụ kiện (Màn hình, Chuột...)",26,26,0,0.0,True
+751,ct136306302,train,"Máy ảnh, máy quay",32,31,1,0.03125,True
+752,ct136326559,train,Linh kiện máy tính,41,41,0,0.0,True
+753,ct136310981,train,Điện thoại,17,17,0,0.0,True
+754,ct135961377,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+755,ct136332155,train,"Tivi, Âm thanh",52,52,0,0.0,True
+756,ct136329042,train,"Phụ kiện (Màn hình, Chuột...)",22,20,2,0.09090909090909091,True
+757,ct136291645,test,Máy tính bảng,41,35,6,0.14634146341463414,True
+758,ct136277967,train,"Phụ kiện (Màn hình, Chuột...)",38,37,1,0.02631578947368421,True
+759,ct136340360,train,Laptop,39,39,0,0.0,True
+760,ct135375464,train,Máy tính để bàn,61,61,0,0.0,True
+761,ct136254284,train,Máy tính bảng,44,44,0,0.0,True
+762,ct136334619,dev,"Tivi, Âm thanh",47,41,6,0.1276595744680851,True
+763,ct136305086,train,Linh kiện máy tính,20,17,3,0.15,True
+764,ct136323141,train,Laptop,21,19,2,0.09523809523809523,True
+765,ct136332066,train,"Tivi, Âm thanh",49,48,1,0.02040816326530612,True
+766,ct136338864,train,Điện thoại,50,47,3,0.06,True
+767,ct135963542,train,Máy tính bảng,26,26,0,0.0,True
+768,ct136340580,train,Điện thoại,31,25,6,0.1935483870967742,True
+769,ct136339051,train,Điện thoại,67,67,0,0.0,True
+770,ct136340568,train,Laptop,49,48,1,0.02040816326530612,True
+771,ct136337999,train,Linh kiện máy tính,18,18,0,0.0,True
+772,ct136334070,train,Laptop,32,32,0,0.0,True
+773,ct136271219,train,"Máy ảnh, máy quay",40,38,2,0.05,True
+774,ct136341298,dev,Điện thoại,16,16,0,0.0,True
+775,ct136333730,train,"Phụ kiện (Màn hình, Chuột...)",38,38,0,0.0,True
+776,ct135477088,train,Laptop,147,144,3,0.02040816326530612,True
+777,ct136285152,train,Máy tính để bàn,36,35,1,0.027777777777777776,True
+778,ct135742485,test,Máy tính bảng,159,152,7,0.0440251572327044,True
+779,ct136341089,train,"Tivi, Âm thanh",25,25,0,0.0,True
+780,ct136157184,train,Máy tính để bàn,48,45,3,0.0625,True
+781,ct136342086,test,Điện thoại,20,16,4,0.2,True
+782,ct136016185,test,Máy tính bảng,37,36,1,0.02702702702702703,True
+783,ct134234970,test,Máy tính bảng,76,76,0,0.0,True
+784,ct133527309,dev,Điện thoại,24,22,2,0.08333333333333333,True
+785,ct136280804,train,Máy tính bảng,85,79,6,0.07058823529411765,True
+786,ct136334409,train,Linh kiện máy tính,62,62,0,0.0,True
+787,ct136324538,train,Laptop,37,37,0,0.0,True
+788,ct124930983,test,Máy tính để bàn,47,45,2,0.0425531914893617,True
+789,ct136152586,test,Máy tính để bàn,33,27,6,0.18181818181818182,True
+790,ct135947111,dev,Máy tính để bàn,73,66,7,0.0958904109589041,True
+791,ct118672665,train,Laptop,215,212,3,0.013953488372093023,True
+792,ct135732536,train,Điện thoại,53,52,1,0.018867924528301886,True
+793,ct136326093,train,Linh kiện máy tính,30,30,0,0.0,True
+794,ct136337784,train,Điện thoại,18,18,0,0.0,True
+795,ct136338775,train,Điện thoại,75,75,0,0.0,True
+796,ct136322597,train,Linh kiện máy tính,24,24,0,0.0,True
+797,ct136266364,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+798,ct136340452,train,Điện thoại,37,37,0,0.0,True
+799,ct136204734,train,Máy tính để bàn,62,61,1,0.016129032258064516,True
+800,ct136323223,train,Laptop,53,53,0,0.0,True
+801,ct136272415,train,Điện thoại,71,66,5,0.07042253521126761,True
+802,ct136334621,train,Linh kiện máy tính,44,38,6,0.13636363636363635,True
+803,ct136338460,dev,"Tivi, Âm thanh",36,34,2,0.05555555555555555,True
+804,ct136190564,train,Laptop,62,60,2,0.03225806451612903,True
+805,ct136322852,train,Laptop,40,40,0,0.0,True
+806,ct136329086,train,"Tivi, Âm thanh",28,27,1,0.03571428571428571,True
+807,ct135747175,test,Điện thoại,53,50,3,0.05660377358490566,True
+808,ct136248365,train,Máy tính bảng,34,34,0,0.0,True
+809,ct136139425,train,Máy tính để bàn,59,56,3,0.05084745762711865,True
+810,ct134476428,train,Máy tính bảng,52,52,0,0.0,True
+811,ct136115674,train,Máy tính để bàn,44,38,6,0.13636363636363635,True
+812,ct135829123,train,Laptop,80,80,0,0.0,True
+813,ct136321411,train,"Máy ảnh, máy quay",176,166,10,0.056818181818181816,True
+814,ct136305988,train,"Phụ kiện (Màn hình, Chuột...)",39,37,2,0.05128205128205128,True
+815,ct134758942,train,Laptop,35,32,3,0.08571428571428572,True
+816,ct135762633,train,Máy tính bảng,186,185,1,0.005376344086021506,True
+817,ct136318873,test,Linh kiện máy tính,216,201,15,0.06944444444444445,True
+818,ct136318965,train,"Máy ảnh, máy quay",29,28,1,0.034482758620689655,True
+819,ct136283239,dev,"Máy ảnh, máy quay",50,47,3,0.06,True
+820,ct136119230,train,Máy tính để bàn,30,29,1,0.03333333333333333,True
+821,ct136301478,test,Linh kiện máy tính,20,15,5,0.25,True
+822,ct136275735,test,Máy tính để bàn,18,14,4,0.2222222222222222,True
+823,ct134040679,train,"Tivi, Âm thanh",41,41,0,0.0,True
+824,ct136319907,train,Linh kiện máy tính,44,44,0,0.0,True
+825,ct136315724,train,Linh kiện máy tính,26,26,0,0.0,True
+826,ct136322866,train,Điện thoại,38,37,1,0.02631578947368421,True
+827,ct135868461,dev,Máy tính bảng,15,14,1,0.06666666666666667,True
+828,ct136186542,train,Máy tính để bàn,72,72,0,0.0,True
+829,ct136176162,train,Laptop,230,221,9,0.0391304347826087,True
+830,ct133925899,train,Laptop,79,78,1,0.012658227848101266,True
+831,ct135474406,train,"Máy ảnh, máy quay",200,180,20,0.1,True
+832,ct136343264,dev,Laptop,77,75,2,0.025974025974025976,True
+833,ct136334961,test,Linh kiện máy tính,68,64,4,0.058823529411764705,True
+834,ct136276135,train,Máy tính để bàn,28,27,1,0.03571428571428571,True
+835,ct136298599,train,"Phụ kiện (Màn hình, Chuột...)",33,33,0,0.0,True
+836,ct136297083,train,"Phụ kiện (Màn hình, Chuột...)",16,14,2,0.125,True
+837,ct136277596,train,"Phụ kiện (Màn hình, Chuột...)",53,51,2,0.03773584905660377,True
+838,ct136297375,train,"Phụ kiện (Màn hình, Chuột...)",38,35,3,0.07894736842105263,True
+839,ct136255540,train,"Máy ảnh, máy quay",34,34,0,0.0,True
+840,ct136332026,train,Laptop,108,105,3,0.027777777777777776,True
+841,ct136336332,dev,"Tivi, Âm thanh",17,15,2,0.11764705882352941,True
+842,ct136294188,dev,"Phụ kiện (Màn hình, Chuột...)",32,28,4,0.125,True
+843,ct136331389,train,"Phụ kiện (Màn hình, Chuột...)",73,65,8,0.1095890410958904,True
+844,ct136326730,train,Linh kiện máy tính,27,27,0,0.0,True
+845,ct136113873,train,Máy tính để bàn,102,101,1,0.00980392156862745,True
+846,ct136307825,dev,"Phụ kiện (Màn hình, Chuột...)",17,17,0,0.0,True
+847,ct133079490,train,Máy tính để bàn,213,208,5,0.023474178403755867,True
+848,ct125143840,train,Máy tính để bàn,164,162,2,0.012195121951219513,True
+849,ct136317963,train,Linh kiện máy tính,23,23,0,0.0,True
+850,ct136276802,train,Máy tính để bàn,23,22,1,0.043478260869565216,True
+851,ct136305241,dev,"Phụ kiện (Màn hình, Chuột...)",39,29,10,0.2564102564102564,True
+852,ct136280485,dev,"Máy ảnh, máy quay",71,68,3,0.04225352112676056,True
+853,ct136248789,train,Laptop,134,126,8,0.05970149253731343,True
+854,ct136279707,test,Máy tính bảng,74,13,61,0.8243243243243243,True
+855,ct136323295,train,Laptop,31,27,4,0.12903225806451613,True
+856,ct136259035,train,"Máy ảnh, máy quay",65,62,3,0.046153846153846156,True
+857,ct136212865,train,Máy tính bảng,33,33,0,0.0,True
+858,ct136306818,train,"Phụ kiện (Màn hình, Chuột...)",42,40,2,0.047619047619047616,True
+859,ct134686874,train,Điện thoại,109,105,4,0.03669724770642202,True
+860,ct135838565,train,Laptop,60,60,0,0.0,True
+861,ct136332800,train,"Phụ kiện (Màn hình, Chuột...)",43,40,3,0.06976744186046512,True
+862,ct135768433,train,Laptop,49,47,2,0.04081632653061224,True
+863,ct136338219,dev,"Tivi, Âm thanh",71,63,8,0.11267605633802817,True
+864,ct136172123,train,"Tivi, Âm thanh",131,125,6,0.04580152671755725,True
+865,ct136309841,train,"Máy ảnh, máy quay",27,26,1,0.037037037037037035,True
+866,ct134479741,train,Máy tính để bàn,114,113,1,0.008771929824561403,True
+867,ct136336614,dev,Linh kiện máy tính,21,21,0,0.0,True
+868,ct136345038,train,Laptop,41,39,2,0.04878048780487805,True
+869,ct136342850,test,Laptop,40,34,6,0.15,True
+870,ct136275191,test,"Máy ảnh, máy quay",24,23,1,0.041666666666666664,True
+871,ct136037838,train,Laptop,85,84,1,0.011764705882352941,True
+872,ct136314460,dev,Linh kiện máy tính,23,20,3,0.13043478260869565,True
+873,ct136258525,train,Máy tính bảng,37,37,0,0.0,True
+874,ct136341588,train,Điện thoại,69,67,2,0.028985507246376812,True
+875,ct136297685,train,"Phụ kiện (Màn hình, Chuột...)",36,36,0,0.0,True
+876,ct136277550,train,"Máy ảnh, máy quay",31,31,0,0.0,True
+877,ct136319051,train,"Máy ảnh, máy quay",28,25,3,0.10714285714285714,True
+878,ct136301815,dev,Linh kiện máy tính,20,20,0,0.0,True
+879,ct136283474,train,Máy tính bảng,63,57,6,0.09523809523809523,True
+880,ct136154784,train,Máy tính để bàn,84,80,4,0.047619047619047616,True
+881,ct136338705,train,Điện thoại,38,37,1,0.02631578947368421,True
+882,ct136256462,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+883,ct136298141,train,"Phụ kiện (Màn hình, Chuột...)",21,19,2,0.09523809523809523,True
+884,ct136200055,test,Laptop,43,38,5,0.11627906976744186,True
+885,ct133875774,train,Máy tính để bàn,83,83,0,0.0,True
+886,ct136324315,train,"Máy ảnh, máy quay",39,37,2,0.05128205128205128,True
+887,ct136218142,train,Máy tính để bàn,45,45,0,0.0,True
+888,ct136191507,train,Máy tính để bàn,46,46,0,0.0,True
+889,ct136341601,train,Điện thoại,23,21,2,0.08695652173913043,True
+890,ct136243297,train,"Máy ảnh, máy quay",29,28,1,0.034482758620689655,True
+891,ct136287214,train,Máy tính bảng,40,36,4,0.1,True
+892,ct136256550,train,"Máy ảnh, máy quay",51,50,1,0.0196078431372549,True
+893,ct136260300,dev,Máy tính bảng,93,86,7,0.07526881720430108,True
+894,ct136291625,train,Laptop,49,47,2,0.04081632653061224,True
+895,ct136141029,train,Máy tính để bàn,27,25,2,0.07407407407407407,True
+896,ct133822264,test,Máy tính để bàn,32,28,4,0.125,True
+897,ct136242785,train,"Máy ảnh, máy quay",46,43,3,0.06521739130434782,True
+898,ct136021306,dev,Máy tính bảng,122,108,14,0.11475409836065574,True
+899,ct136331072,test,"Phụ kiện (Màn hình, Chuột...)",45,42,3,0.06666666666666667,True
+900,ct136330209,train,Laptop,65,62,3,0.046153846153846156,True
+901,ct136004011,train,"Máy ảnh, máy quay",49,47,2,0.04081632653061224,True
+902,ct129170649,dev,"Phụ kiện (Màn hình, Chuột...)",192,181,11,0.057291666666666664,True
+903,ct136344533,train,Laptop,37,37,0,0.0,True
+904,ct136332255,train,"Phụ kiện (Màn hình, Chuột...)",26,24,2,0.07692307692307693,True
+905,ct136337163,dev,Laptop,212,206,6,0.02830188679245283,True
+906,ct136327092,train,Linh kiện máy tính,47,46,1,0.02127659574468085,True
+907,ct135496034,train,Điện thoại,49,47,2,0.04081632653061224,True
+908,ct135230669,train,Điện thoại,195,194,1,0.005128205128205128,True
+909,ct136145675,dev,Máy tính để bàn,72,68,4,0.05555555555555555,True
+910,ct88253154,train,"Tivi, Âm thanh",99,94,5,0.050505050505050504,True
+911,ct136197913,train,Máy tính bảng,61,60,1,0.01639344262295082,True
+912,ct136326757,train,"Phụ kiện (Màn hình, Chuột...)",78,73,5,0.0641025641025641,True
+913,ct136114882,train,Máy tính để bàn,26,26,0,0.0,True
+914,ct135801918,train,Máy tính để bàn,122,121,1,0.00819672131147541,True
+915,ct136342189,test,"Tivi, Âm thanh",120,107,13,0.10833333333333334,True
+916,ct136336889,train,"Tivi, Âm thanh",18,16,2,0.1111111111111111,True
+917,ct136271248,train,"Máy ảnh, máy quay",57,57,0,0.0,True
+918,ct136275645,train,"Máy ảnh, máy quay",60,59,1,0.016666666666666666,True
+919,ct128309900,train,"Máy ảnh, máy quay",80,77,3,0.0375,True
+920,ct136278025,train,Điện thoại,48,44,4,0.08333333333333333,True
+921,ct136247556,dev,"Máy ảnh, máy quay",26,25,1,0.038461538461538464,True
+922,ct104693690,dev,Laptop,191,187,4,0.020942408376963352,True
+923,ct136157299,train,Laptop,38,37,1,0.02631578947368421,True
+924,ct136284842,train,Máy tính để bàn,78,77,1,0.01282051282051282,True
+925,ct136305488,dev,Linh kiện máy tính,41,36,5,0.12195121951219512,True
+926,ct136335960,train,"Tivi, Âm thanh",28,26,2,0.07142857142857142,True
+927,ct136244871,train,Máy tính bảng,25,25,0,0.0,True
+928,ct136333717,train,Linh kiện máy tính,40,36,4,0.1,True
+929,ct135541681,dev,Máy tính bảng,76,74,2,0.02631578947368421,True
+930,ct136299195,train,"Phụ kiện (Màn hình, Chuột...)",35,35,0,0.0,True
+931,ct136334002,train,Laptop,66,66,0,0.0,True
+932,ct136326107,train,Linh kiện máy tính,38,34,4,0.10526315789473684,True
+933,ct136327289,train,Linh kiện máy tính,39,38,1,0.02564102564102564,True
+934,ct136330933,dev,Laptop,90,84,6,0.06666666666666667,True
+935,ct136341406,test,Điện thoại,20,20,0,0.0,True
+936,ct136225778,train,Máy tính để bàn,94,88,6,0.06382978723404255,True
+937,ct136276372,test,"Máy ảnh, máy quay",78,75,3,0.038461538461538464,True
+938,ct136243380,train,"Máy ảnh, máy quay",36,36,0,0.0,True
+939,ct136341015,test,"Tivi, Âm thanh",36,34,2,0.05555555555555555,True
+940,ct136341189,train,Điện thoại,29,29,0,0.0,True
+941,ct136334578,train,"Tivi, Âm thanh",43,42,1,0.023255813953488372,True
+942,ct134544333,train,Điện thoại,82,81,1,0.012195121951219513,True
+943,ct116793691,train,Máy tính để bàn,167,164,3,0.017964071856287425,True
+944,ct135020659,train,"Máy ảnh, máy quay",34,34,0,0.0,True
+945,ct136199055,train,Máy tính để bàn,44,42,2,0.045454545454545456,True
+946,ct136305874,dev,Linh kiện máy tính,43,43,0,0.0,True
+947,ct136332051,train,Laptop,51,47,4,0.0784313725490196,True
+948,ct136133535,train,"Máy ảnh, máy quay",48,45,3,0.0625,True
+949,ct123681576,train,Laptop,181,180,1,0.0055248618784530384,True
+950,ct136245925,test,Máy tính bảng,45,44,1,0.022222222222222223,True
+951,ct136339636,train,Laptop,94,91,3,0.031914893617021274,True
+952,ct120441366,dev,Điện thoại,204,166,38,0.18627450980392157,True
+953,ct136283423,test,Máy tính bảng,62,54,8,0.12903225806451613,True
+954,ct135679178,dev,Điện thoại,209,199,10,0.04784688995215311,True
+955,ct136111096,dev,Máy tính để bàn,79,75,4,0.05063291139240506,True
+956,ct136241914,train,Máy tính bảng,42,42,0,0.0,True
+957,ct136317146,test,Linh kiện máy tính,23,21,2,0.08695652173913043,True
+958,ct135537190,train,"Tivi, Âm thanh",56,52,4,0.07142857142857142,True
+959,ct136170744,train,Máy tính để bàn,13,13,0,0.0,True
+960,ct136293865,dev,"Phụ kiện (Màn hình, Chuột...)",42,40,2,0.047619047619047616,True
+961,ct125136794,train,Máy tính để bàn,161,157,4,0.024844720496894408,True
+962,ct136340371,test,Điện thoại,38,37,1,0.02631578947368421,True
+963,ct136209577,train,Máy tính để bàn,42,40,2,0.047619047619047616,True
+964,ct136062770,train,Điện thoại,35,35,0,0.0,True
+965,ct136329145,train,"Tivi, Âm thanh",27,27,0,0.0,True
+966,ct136341397,dev,Điện thoại,22,21,1,0.045454545454545456,True
+967,ct134842607,train,Máy tính bảng,35,35,0,0.0,True
+968,ct136323323,train,Laptop,29,29,0,0.0,True
+969,ct136322640,dev,"Máy ảnh, máy quay",34,31,3,0.08823529411764706,True
+970,ct136326793,train,"Tivi, Âm thanh",22,21,1,0.045454545454545456,True
+971,ct135064316,train,"Máy ảnh, máy quay",43,40,3,0.06976744186046512,True
+972,ct133363375,train,Máy tính để bàn,223,222,1,0.004484304932735426,True
+973,ct136326368,dev,"Tivi, Âm thanh",27,20,7,0.25925925925925924,True
+974,ct136337383,train,Linh kiện máy tính,39,39,0,0.0,True
+975,ct133648506,train,Điện thoại,29,29,0,0.0,True
+976,ct136335025,train,"Tivi, Âm thanh",36,34,2,0.05555555555555555,True
+977,ct136308421,train,Máy tính để bàn,25,25,0,0.0,True
+978,ct134785881,test,Máy tính để bàn,49,47,2,0.04081632653061224,True
+979,ct136287785,test,"Máy ảnh, máy quay",23,21,2,0.08695652173913043,True
+980,ct135782963,train,Laptop,138,133,5,0.036231884057971016,True
+981,ct136205419,train,"Tivi, Âm thanh",80,79,1,0.0125,True
+982,ct136299557,dev,Linh kiện máy tính,31,26,5,0.16129032258064516,True
+983,ct136321605,train,Laptop,64,62,2,0.03125,True
+984,ct136338972,train,Điện thoại,81,81,0,0.0,True
+985,ct136327227,dev,"Phụ kiện (Màn hình, Chuột...)",24,17,7,0.2916666666666667,True
+986,ct134886512,dev,"Tivi, Âm thanh",52,46,6,0.11538461538461539,True
+987,ct136339642,train,"Tivi, Âm thanh",45,44,1,0.022222222222222223,True
+988,ct136322166,test,"Phụ kiện (Màn hình, Chuột...)",82,75,7,0.08536585365853659,True
+989,ct136340535,train,Điện thoại,65,64,1,0.015384615384615385,True
+990,ct135226873,train,"Tivi, Âm thanh",42,42,0,0.0,True
+991,ct136260804,test,"Máy ảnh, máy quay",33,31,2,0.06060606060606061,True
+992,ct136296175,dev,"Phụ kiện (Màn hình, Chuột...)",16,14,2,0.125,True
+993,ct136331591,train,"Tivi, Âm thanh",35,35,0,0.0,True
+994,ct136332254,train,"Tivi, Âm thanh",24,18,6,0.25,True
+995,ct136048633,train,Máy tính để bàn,48,48,0,0.0,True
+996,ct136276596,train,"Máy ảnh, máy quay",37,36,1,0.02702702702702703,True
+997,ct136323987,train,"Phụ kiện (Màn hình, Chuột...)",51,51,0,0.0,True
+998,ct136030288,train,Máy tính để bàn,58,58,0,0.0,True
+999,ct135245131,train,Laptop,177,174,3,0.01694915254237288,True
+1000,ct136339336,train,Linh kiện máy tính,24,23,1,0.041666666666666664,True
+1001,ct136288817,train,"Máy ảnh, máy quay",25,24,1,0.04,True
+1002,ct136338930,train,Điện thoại,31,31,0,0.0,True
+1003,ct136339430,train,Điện thoại,56,55,1,0.017857142857142856,True
+1004,ct136122741,train,Máy tính để bàn,31,29,2,0.06451612903225806,True
+1005,ct135769296,train,Máy tính bảng,65,63,2,0.03076923076923077,True
+1006,ct135211702,train,Laptop,53,52,1,0.018867924528301886,True
+1007,ct132235872,train,Laptop,76,73,3,0.039473684210526314,True
+1008,ct136331723,train,Linh kiện máy tính,18,18,0,0.0,True
+1009,ct136339760,test,Điện thoại,22,22,0,0.0,True
+1010,ct136133777,train,Máy tính để bàn,21,20,1,0.047619047619047616,True
+1011,ct136260190,train,Máy tính bảng,73,71,2,0.0273972602739726,True
+1012,ct136251236,test,Máy tính bảng,69,68,1,0.014492753623188406,True
+1013,ct135959544,train,Máy tính để bàn,45,45,0,0.0,True
+1014,ct136334140,test,"Tivi, Âm thanh",20,13,7,0.35,True
+1015,ct134652378,train,Máy tính để bàn,205,198,7,0.03414634146341464,True
+1016,ct136299987,train,"Phụ kiện (Màn hình, Chuột...)",63,62,1,0.015873015873015872,True
+1017,ct136300459,train,Máy tính để bàn,57,54,3,0.05263157894736842,True
+1018,ct136247440,test,Máy tính bảng,33,33,0,0.0,True
+1019,ct135788603,test,Máy tính để bàn,59,48,11,0.1864406779661017,True
+1020,ct136330482,train,"Phụ kiện (Màn hình, Chuột...)",33,31,2,0.06060606060606061,True
+1021,ct136309593,test,Linh kiện máy tính,34,34,0,0.0,True
+1022,ct136149560,train,Máy tính để bàn,46,44,2,0.043478260869565216,True
+1023,ct136308347,test,"Tivi, Âm thanh",31,27,4,0.12903225806451613,True
+1024,ct136304596,train,Linh kiện máy tính,39,39,0,0.0,True
+1025,ct136268279,train,Máy tính bảng,84,84,0,0.0,True
+1026,ct136318170,train,"Máy ảnh, máy quay",52,52,0,0.0,True
+1027,ct136280534,train,"Phụ kiện (Màn hình, Chuột...)",35,34,1,0.02857142857142857,True
+1028,ct136303889,test,"Phụ kiện (Màn hình, Chuột...)",18,14,4,0.2222222222222222,True
+1029,ct136279663,dev,"Máy ảnh, máy quay",30,27,3,0.1,True
+1030,ct136263211,train,"Máy ảnh, máy quay",36,34,2,0.05555555555555555,True
+1031,ct135448603,train,Máy tính bảng,97,90,7,0.07216494845360824,True
+1032,ct136125587,train,Máy tính để bàn,50,46,4,0.08,True
+1033,ct136331998,train,"Tivi, Âm thanh",40,38,2,0.05,True
+1034,ct136281953,train,Máy tính bảng,43,43,0,0.0,True
+1035,ct136302734,test,Linh kiện máy tính,59,53,6,0.1016949152542373,True
+1036,ct136308431,train,"Máy ảnh, máy quay",131,126,5,0.03816793893129771,True
+1037,ct136173536,dev,Máy tính để bàn,33,33,0,0.0,True
+1038,ct136319864,train,Linh kiện máy tính,39,38,1,0.02564102564102564,True
+1039,ct136344455,train,Laptop,46,46,0,0.0,True
+1040,ct132747469,train,"Tivi, Âm thanh",42,42,0,0.0,True
+1041,ct136324248,test,"Máy ảnh, máy quay",28,26,2,0.07142857142857142,True
+1042,ct136320879,train,Linh kiện máy tính,31,30,1,0.03225806451612903,True
+1043,ct136262948,dev,Máy tính bảng,45,43,2,0.044444444444444446,True
+1044,ct136318987,test,"Máy ảnh, máy quay",28,27,1,0.03571428571428571,True
+1045,ct136312597,train,Linh kiện máy tính,73,68,5,0.0684931506849315,True
+1046,ct136278245,train,"Máy ảnh, máy quay",23,22,1,0.043478260869565216,True
+1047,ct136283455,train,"Máy ảnh, máy quay",40,39,1,0.025,True
+1048,ct136325268,train,"Phụ kiện (Màn hình, Chuột...)",28,27,1,0.03571428571428571,True
+1049,ct136166122,train,Linh kiện máy tính,202,191,11,0.054455445544554455,True
+1050,ct136331727,train,Linh kiện máy tính,37,33,4,0.10810810810810811,True
+1051,ct136328332,train,"Phụ kiện (Màn hình, Chuột...)",68,63,5,0.07352941176470588,True
+1052,ct136143070,dev,Laptop,59,54,5,0.0847457627118644,True
+1053,ct136289172,dev,"Phụ kiện (Màn hình, Chuột...)",39,36,3,0.07692307692307693,True
+1054,ct136341036,train,Laptop,22,20,2,0.09090909090909091,True
+1055,ct136269205,test,"Máy ảnh, máy quay",94,89,5,0.05319148936170213,True
+1056,ct135906548,dev,"Phụ kiện (Màn hình, Chuột...)",41,38,3,0.07317073170731707,True
+1057,ct136277845,train,"Phụ kiện (Màn hình, Chuột...)",44,44,0,0.0,True
+1058,ct136329091,train,"Phụ kiện (Màn hình, Chuột...)",27,27,0,0.0,True
+1059,ct136313575,train,"Máy ảnh, máy quay",48,46,2,0.041666666666666664,True
+1060,ct136303286,test,"Phụ kiện (Màn hình, Chuột...)",43,43,0,0.0,True
+1061,ct136337210,train,Linh kiện máy tính,29,28,1,0.034482758620689655,True
+1062,ct136306359,train,"Máy ảnh, máy quay",40,39,1,0.025,True
+1063,ct136280730,train,Máy tính bảng,42,42,0,0.0,True
+1064,ct134583360,train,Máy tính bảng,25,22,3,0.12,True
+1065,ct136316108,train,Linh kiện máy tính,126,117,9,0.07142857142857142,True
+1066,ct136270779,dev,"Máy ảnh, máy quay",23,23,0,0.0,True
+1067,ct136333937,train,"Phụ kiện (Màn hình, Chuột...)",43,42,1,0.023255813953488372,True
+1068,ct126148139,train,"Phụ kiện (Màn hình, Chuột...)",156,148,8,0.05128205128205128,True
+1069,ct136282377,dev,"Phụ kiện (Màn hình, Chuột...)",109,100,9,0.08256880733944955,True
+1070,ct136224552,train,Máy tính để bàn,52,50,2,0.038461538461538464,True
+1071,ct136312490,train,"Máy ảnh, máy quay",18,16,2,0.1111111111111111,True
+1072,ct136310431,train,Linh kiện máy tính,16,15,1,0.0625,True
+1073,ct90319510,train,Máy tính bảng,119,119,0,0.0,True
+1074,ct136240835,train,Máy tính bảng,58,57,1,0.017241379310344827,True
+1075,ct136334809,train,"Tivi, Âm thanh",152,143,9,0.05921052631578947,True
+1076,ct136251766,train,"Máy ảnh, máy quay",12,12,0,0.0,True
+1077,ct136299766,dev,Điện thoại,76,73,3,0.039473684210526314,True
+1078,ct136333226,train,"Phụ kiện (Màn hình, Chuột...)",38,38,0,0.0,True
+1079,ct136140453,train,Máy tính bảng,54,50,4,0.07407407407407407,True
+1080,ct135779466,train,"Máy ảnh, máy quay",94,94,0,0.0,True
+1081,ct131510797,test,Máy tính để bàn,65,63,2,0.03076923076923077,True
+1082,ct136290595,test,"Tivi, Âm thanh",30,24,6,0.2,True
+1083,ct136303377,train,"Phụ kiện (Màn hình, Chuột...)",54,50,4,0.07407407407407407,True
+1084,ct136330113,train,"Tivi, Âm thanh",26,24,2,0.07692307692307693,True
+1085,ct135561099,train,"Tivi, Âm thanh",44,44,0,0.0,True
+1086,ct136302073,train,Máy tính để bàn,38,37,1,0.02631578947368421,True
+1087,ct136227484,train,Máy tính bảng,31,28,3,0.0967741935483871,True
+1088,ct131517938,train,Máy tính để bàn,57,57,0,0.0,True
+1089,ct136334873,train,"Tivi, Âm thanh",70,68,2,0.02857142857142857,True
+1090,ct136288663,train,"Máy ảnh, máy quay",21,20,1,0.047619047619047616,True
+1091,ct136329203,dev,Linh kiện máy tính,39,39,0,0.0,True
+1092,ct136344542,test,Laptop,85,77,8,0.09411764705882353,True
+1093,ct136312518,dev,Linh kiện máy tính,29,29,0,0.0,True
+1094,ct135897357,train,Linh kiện máy tính,33,31,2,0.06060606060606061,True
+1095,ct136175641,train,Laptop,165,164,1,0.006060606060606061,True
+1096,ct136291898,train,"Phụ kiện (Màn hình, Chuột...)",22,21,1,0.045454545454545456,True
+1097,ct136293311,test,Máy tính để bàn,22,22,0,0.0,True
+1098,ct136293060,train,"Phụ kiện (Màn hình, Chuột...)",39,36,3,0.07692307692307693,True
+1099,ct135943024,train,Laptop,203,197,6,0.029556650246305417,True
+1100,ct136234203,train,Máy tính bảng,20,18,2,0.1,True
+1101,ct127580019,train,Laptop,212,203,9,0.04245283018867924,True
+1102,ct135207338,train,Laptop,22,22,0,0.0,True
+1103,ct136281198,train,"Phụ kiện (Màn hình, Chuột...)",43,42,1,0.023255813953488372,True
+1104,ct135316433,train,"Tivi, Âm thanh",82,77,5,0.06097560975609756,True
+1105,ct120007955,test,Máy tính để bàn,92,79,13,0.14130434782608695,True
+1106,ct135192495,train,"Tivi, Âm thanh",221,216,5,0.02262443438914027,True
+1107,ct136119744,train,Máy tính để bàn,100,95,5,0.05,True
+1108,ct136321372,train,"Máy ảnh, máy quay",29,28,1,0.034482758620689655,True
+1109,ct136324731,dev,Laptop,58,54,4,0.06896551724137931,True
+1110,ct136315830,train,"Máy ảnh, máy quay",22,19,3,0.13636363636363635,True
+1111,ct135928193,dev,Điện thoại,146,133,13,0.08904109589041095,True
+1112,ct127250349,train,Laptop,196,195,1,0.00510204081632653,True
+1113,ct136245513,train,Máy tính bảng,21,19,2,0.09523809523809523,True
+1114,ct135864451,train,Laptop,49,49,0,0.0,True
+1115,ct134583888,train,Điện thoại,64,64,0,0.0,True
+1116,ct136161583,train,Laptop,33,32,1,0.030303030303030304,True
+1117,ct136153395,train,Máy tính để bàn,41,41,0,0.0,True
+1118,ct136312907,dev,Linh kiện máy tính,20,19,1,0.05,True
+1119,ct136333796,dev,"Tivi, Âm thanh",40,36,4,0.1,True
+1120,ct136326891,train,Linh kiện máy tính,53,49,4,0.07547169811320754,True
+1121,ct136289198,test,"Phụ kiện (Màn hình, Chuột...)",26,23,3,0.11538461538461539,True
+1122,ct136304922,dev,Linh kiện máy tính,14,14,0,0.0,True
+1123,ct136278548,train,Máy tính bảng,34,32,2,0.058823529411764705,True
+1124,ct136253084,train,"Máy ảnh, máy quay",64,56,8,0.125,True
+1125,ct136320664,train,Linh kiện máy tính,20,20,0,0.0,True
+1126,ct136315376,test,Linh kiện máy tính,23,21,2,0.08695652173913043,True
+1127,ct136339689,train,"Tivi, Âm thanh",43,37,6,0.13953488372093023,True
+1128,ct136333993,dev,Laptop,74,72,2,0.02702702702702703,True
+1129,ct135648366,train,Máy tính để bàn,122,117,5,0.040983606557377046,True
+1130,ct136328318,test,Laptop,27,23,4,0.14814814814814814,True
+1131,ct136286480,test,Máy tính để bàn,37,37,0,0.0,True
+1132,ct136340433,dev,Điện thoại,35,30,5,0.14285714285714285,True
+1133,ct136143560,dev,Máy tính để bàn,49,48,1,0.02040816326530612,True
+1134,ct136338252,train,"Tivi, Âm thanh",37,37,0,0.0,True
+1135,ct136308099,test,Linh kiện máy tính,26,24,2,0.07692307692307693,True
+1136,ct136275712,train,Máy tính bảng,46,38,8,0.17391304347826086,True
+1137,ct136303521,test,Linh kiện máy tính,23,21,2,0.08695652173913043,True
+1138,ct136287332,train,"Phụ kiện (Màn hình, Chuột...)",45,43,2,0.044444444444444446,True
+1139,ct136289092,train,"Phụ kiện (Màn hình, Chuột...)",47,46,1,0.02127659574468085,True
+1140,ct136334846,train,"Tivi, Âm thanh",45,42,3,0.06666666666666667,True
+1141,ct134873689,dev,Máy tính để bàn,40,39,1,0.025,True
+1142,ct136008405,train,Máy tính bảng,27,23,4,0.14814814814814814,True
+1143,ct136340721,train,Điện thoại,49,48,1,0.02040816326530612,True
+1144,ct136338717,train,Điện thoại,46,46,0,0.0,True
+1145,ct136293141,test,"Phụ kiện (Màn hình, Chuột...)",15,15,0,0.0,True
+1146,ct133943282,test,"Tivi, Âm thanh",83,82,1,0.012048192771084338,True
+1147,ct136139241,train,Máy tính để bàn,54,45,9,0.16666666666666666,True
+1148,ct136314497,train,"Máy ảnh, máy quay",30,30,0,0.0,True
+1149,ct136330365,test,Linh kiện máy tính,44,44,0,0.0,True
+1150,ct136329755,train,"Tivi, Âm thanh",43,43,0,0.0,True
+1151,ct136277642,train,"Phụ kiện (Màn hình, Chuột...)",20,17,3,0.15,True
+1152,ct136329722,train,"Tivi, Âm thanh",58,56,2,0.034482758620689655,True
+1153,ct135776979,test,Máy tính bảng,65,61,4,0.06153846153846154,True
+1154,ct136275174,train,Máy tính bảng,28,26,2,0.07142857142857142,True
+1155,ct130336778,test,Laptop,26,26,0,0.0,True
+1156,ct134595578,train,Máy tính bảng,120,120,0,0.0,True
+1157,ct136340628,test,Điện thoại,21,19,2,0.09523809523809523,True
+1158,ct136311162,train,"Máy ảnh, máy quay",139,138,1,0.007194244604316547,True
+1159,ct136324591,train,Laptop,37,36,1,0.02702702702702703,True
+1160,ct136330157,train,Linh kiện máy tính,33,32,1,0.030303030303030304,True
+1161,ct136343555,train,Laptop,33,32,1,0.030303030303030304,True
+1162,ct136137937,train,Máy tính để bàn,79,72,7,0.08860759493670886,True
+1163,ct136265225,train,"Tivi, Âm thanh",45,29,16,0.35555555555555557,True
+1164,ct136200701,train,Máy tính để bàn,50,50,0,0.0,True
+1165,ct136310402,test,Linh kiện máy tính,34,34,0,0.0,True
+1166,ct136259158,dev,Máy tính bảng,20,18,2,0.1,True
+1167,ct136104612,dev,"Phụ kiện (Màn hình, Chuột...)",45,39,6,0.13333333333333333,True
+1168,ct136331735,train,Laptop,75,63,12,0.16,True
+1169,ct136342089,test,Laptop,125,121,4,0.032,True
+1170,ct136241428,dev,"Máy ảnh, máy quay",24,22,2,0.08333333333333333,True
+1171,ct136341979,train,"Tivi, Âm thanh",29,26,3,0.10344827586206896,True
+1172,ct136280302,train,"Tivi, Âm thanh",25,23,2,0.08,True
+1173,ct136339670,train,Điện thoại,21,20,1,0.047619047619047616,True
+1174,ct136306834,train,"Phụ kiện (Màn hình, Chuột...)",57,57,0,0.0,True
+1175,ct136283677,dev,Máy tính để bàn,18,18,0,0.0,True
+1176,ct136322777,train,Laptop,40,38,2,0.05,True
+1177,ct135082390,test,Máy tính để bàn,54,50,4,0.07407407407407407,True
+1178,ct136309200,train,"Phụ kiện (Màn hình, Chuột...)",42,41,1,0.023809523809523808,True
+1179,ct136337449,train,Linh kiện máy tính,22,22,0,0.0,True
+1180,ct136340476,train,Laptop,78,72,6,0.07692307692307693,True
+1181,ct136283291,train,"Máy ảnh, máy quay",51,50,1,0.0196078431372549,True
+1182,ct136139308,test,Máy tính để bàn,16,16,0,0.0,True
+1183,ct135430740,train,Máy tính bảng,46,44,2,0.043478260869565216,True
+1184,ct136333991,train,Linh kiện máy tính,32,32,0,0.0,True
+1185,ct136336558,test,Laptop,53,47,6,0.11320754716981132,True
+1186,ct134592794,train,Điện thoại,72,49,23,0.3194444444444444,True
+1187,ct135763708,train,Laptop,86,86,0,0.0,True
+1188,ct129469286,train,"Tivi, Âm thanh",81,81,0,0.0,True
+1189,ct130658770,dev,Laptop,74,70,4,0.05405405405405406,True
+1190,ct136298032,train,"Phụ kiện (Màn hình, Chuột...)",14,13,1,0.07142857142857142,True
+1191,ct136323919,train,Laptop,88,86,2,0.022727272727272728,True
+1192,ct136287385,test,"Phụ kiện (Màn hình, Chuột...)",16,16,0,0.0,True
+1193,ct120941410,train,Laptop,193,189,4,0.02072538860103627,True
+1194,ct136172352,train,Máy tính để bàn,90,83,7,0.07777777777777778,True
+1195,ct136257876,train,"Máy ảnh, máy quay",36,36,0,0.0,True
+1196,ct136129570,train,Máy tính để bàn,24,23,1,0.041666666666666664,True
+1197,ct136342343,test,Laptop,52,50,2,0.038461538461538464,True
+1198,ct136174160,train,Máy tính để bàn,71,66,5,0.07042253521126761,True
+1199,ct136343045,train,"Tivi, Âm thanh",25,25,0,0.0,True
+1200,ct136208772,train,Máy tính để bàn,54,49,5,0.09259259259259259,True
+1201,ct136310802,train,"Máy ảnh, máy quay",76,68,8,0.10526315789473684,True
+1202,ct132004406,train,Điện thoại,147,138,9,0.061224489795918366,True
+1203,ct136113749,test,Máy tính để bàn,67,66,1,0.014925373134328358,True
+1204,ct136225271,train,Máy tính bảng,43,41,2,0.046511627906976744,True
+1205,ct136316005,train,Linh kiện máy tính,15,15,0,0.0,True
+1206,ct135015745,train,Laptop,138,135,3,0.021739130434782608,True
+1207,ct136323989,train,Laptop,87,80,7,0.08045977011494253,True
+1208,ct136285342,train,"Phụ kiện (Màn hình, Chuột...)",32,32,0,0.0,True
+1209,ct136324814,train,"Phụ kiện (Màn hình, Chuột...)",47,41,6,0.1276595744680851,True
+1210,ct136167272,train,Máy tính để bàn,33,31,2,0.06060606060606061,True
+1211,ct136100568,test,"Máy ảnh, máy quay",33,28,5,0.15151515151515152,True
+1212,ct136335956,train,Laptop,38,38,0,0.0,True
+1213,ct136335409,train,"Tivi, Âm thanh",41,39,2,0.04878048780487805,True
+1214,ct136326175,train,"Phụ kiện (Màn hình, Chuột...)",19,19,0,0.0,True
+1215,ct136201883,train,Máy tính để bàn,72,71,1,0.013888888888888888,True
+1216,ct136223341,train,Máy tính để bàn,76,69,7,0.09210526315789473,True
+1217,ct135948093,train,Điện thoại,212,208,4,0.018867924528301886,True
+1218,ct136323244,train,Linh kiện máy tính,22,21,1,0.045454545454545456,True
+1219,ct136325481,train,"Phụ kiện (Màn hình, Chuột...)",47,46,1,0.02127659574468085,True
+1220,ct136316384,train,"Tivi, Âm thanh",67,67,0,0.0,True
+1221,ct136306217,test,"Phụ kiện (Màn hình, Chuột...)",18,12,6,0.3333333333333333,True
+1222,ct136268589,train,"Máy ảnh, máy quay",32,31,1,0.03125,True
+1223,ct136332552,train,Linh kiện máy tính,41,38,3,0.07317073170731707,True
+1224,ct136340093,train,Laptop,55,54,1,0.01818181818181818,True
+1225,ct136332935,dev,"Phụ kiện (Màn hình, Chuột...)",20,20,0,0.0,True
+1226,ct119477278,train,Máy tính để bàn,171,121,50,0.29239766081871343,True
+1227,ct136329340,train,Laptop,59,55,4,0.06779661016949153,True
+1228,ct136331298,train,Linh kiện máy tính,38,35,3,0.07894736842105263,True
+1229,ct136282086,train,"Phụ kiện (Màn hình, Chuột...)",19,18,1,0.05263157894736842,True
+1230,ct136174577,train,Linh kiện máy tính,71,68,3,0.04225352112676056,True
+1231,ct136205857,dev,Máy tính để bàn,89,76,13,0.14606741573033707,True
+1232,ct133318676,test,Máy tính bảng,38,35,3,0.07894736842105263,True
+1233,ct136294919,train,Máy tính để bàn,21,21,0,0.0,True
+1234,ct136134027,train,"Tivi, Âm thanh",108,100,8,0.07407407407407407,True
+1235,ct136322522,train,Linh kiện máy tính,16,16,0,0.0,True
+1236,ct136312060,train,"Máy ảnh, máy quay",43,40,3,0.06976744186046512,True
+1237,ct136311608,dev,Máy tính để bàn,59,56,3,0.05084745762711865,True
+1238,ct136328251,train,"Phụ kiện (Màn hình, Chuột...)",44,38,6,0.13636363636363635,True
+1239,ct136325557,train,"Phụ kiện (Màn hình, Chuột...)",53,52,1,0.018867924528301886,True
+1240,ct136282586,train,"Máy ảnh, máy quay",96,96,0,0.0,True
+1241,ct136344339,train,Laptop,44,41,3,0.06818181818181818,True
+1242,ct136199214,train,Máy tính để bàn,19,18,1,0.05263157894736842,True
+1243,ct136340764,train,Điện thoại,34,33,1,0.029411764705882353,True
+1244,ct136249868,train,"Máy ảnh, máy quay",94,92,2,0.02127659574468085,True
+1245,ct135918241,train,Điện thoại,41,40,1,0.024390243902439025,True
+1246,ct136338566,train,Điện thoại,36,36,0,0.0,True
+1247,ct136212536,train,Máy tính để bàn,71,71,0,0.0,True
+1248,ct136324314,dev,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+1249,ct136330992,train,"Tivi, Âm thanh",25,22,3,0.12,True
+1250,ct136327243,dev,Linh kiện máy tính,22,19,3,0.13636363636363635,True
+1251,ct136176975,test,Máy tính để bàn,71,64,7,0.09859154929577464,True
+1252,ct136155986,dev,Máy tính để bàn,70,55,15,0.21428571428571427,True
+1253,ct136254557,train,"Máy ảnh, máy quay",37,36,1,0.02702702702702703,True
+1254,ct136236746,test,"Máy ảnh, máy quay",36,34,2,0.05555555555555555,True
+1255,ct136227440,train,Máy tính bảng,52,50,2,0.038461538461538464,True
+1256,ct136327954,train,Linh kiện máy tính,34,34,0,0.0,True
+1257,ct136314969,train,"Máy ảnh, máy quay",36,34,2,0.05555555555555555,True
+1258,ct136328050,dev,"Tivi, Âm thanh",78,72,6,0.07692307692307693,True
+1259,ct136291402,train,"Phụ kiện (Màn hình, Chuột...)",50,48,2,0.04,True
+1260,ct136113182,test,Máy tính để bàn,60,56,4,0.06666666666666667,True
+1261,ct132676318,dev,"Tivi, Âm thanh",205,169,36,0.17560975609756097,True
+1262,ct136323102,train,"Máy ảnh, máy quay",83,75,8,0.0963855421686747,True
+1263,ct136324733,test,"Phụ kiện (Màn hình, Chuột...)",35,33,2,0.05714285714285714,True
+1264,ct136299949,train,Linh kiện máy tính,40,39,1,0.025,True
+1265,ct136336272,train,Linh kiện máy tính,17,16,1,0.058823529411764705,True
+1266,ct136227752,train,"Máy ảnh, máy quay",46,45,1,0.021739130434782608,True
+1267,ct136299902,test,"Phụ kiện (Màn hình, Chuột...)",37,35,2,0.05405405405405406,True
+1268,ct136329916,train,"Tivi, Âm thanh",21,20,1,0.047619047619047616,True
+1269,ct136226828,train,Máy tính để bàn,41,41,0,0.0,True
+1270,ct136315339,train,Linh kiện máy tính,34,33,1,0.029411764705882353,True
+1271,ct136314949,train,Linh kiện máy tính,21,20,1,0.047619047619047616,True
+1272,ct136113707,train,Máy tính để bàn,35,35,0,0.0,True
+1273,ct135377783,train,Laptop,184,181,3,0.016304347826086956,True
+1274,ct136132328,train,"Máy ảnh, máy quay",28,28,0,0.0,True
+1275,ct136085538,train,"Tivi, Âm thanh",32,31,1,0.03125,True
+1276,ct136247816,train,"Máy ảnh, máy quay",24,24,0,0.0,True
+1277,ct136315630,test,Linh kiện máy tính,40,36,4,0.1,True
+1278,ct136317728,test,Linh kiện máy tính,25,25,0,0.0,True
+1279,ct136245212,train,"Máy ảnh, máy quay",23,21,2,0.08695652173913043,True
+1280,ct136307491,test,"Phụ kiện (Màn hình, Chuột...)",45,41,4,0.08888888888888889,True
+1281,ct136227083,dev,Máy tính để bàn,87,77,10,0.11494252873563218,True
+1282,ct136330396,train,Linh kiện máy tính,20,20,0,0.0,True
+1283,ct136185907,train,Máy tính để bàn,36,35,1,0.027777777777777776,True
+1284,ct135598948,train,Laptop,31,30,1,0.03225806451612903,True
+1285,ct131351221,test,"Tivi, Âm thanh",25,24,1,0.04,True
+1286,ct136305791,dev,"Máy ảnh, máy quay",30,29,1,0.03333333333333333,True
+1287,ct136237303,train,Máy tính bảng,22,20,2,0.09090909090909091,True
+1288,ct136328359,dev,Linh kiện máy tính,63,61,2,0.031746031746031744,True
+1289,ct136282174,train,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+1290,ct136249094,train,Máy tính để bàn,67,59,8,0.11940298507462686,True
+1291,ct136317159,train,"Máy ảnh, máy quay",58,57,1,0.017241379310344827,True
+1292,ct136303724,train,"Phụ kiện (Màn hình, Chuột...)",85,75,10,0.11764705882352941,True
+1293,ct136312173,train,Linh kiện máy tính,23,23,0,0.0,True
+1294,ct128403364,train,Laptop,214,213,1,0.004672897196261682,True
+1295,ct136157521,train,Linh kiện máy tính,31,30,1,0.03225806451612903,True
+1296,ct136342073,train,"Tivi, Âm thanh",35,35,0,0.0,True
+1297,ct136303737,train,"Phụ kiện (Màn hình, Chuột...)",22,21,1,0.045454545454545456,True
+1298,ct135839337,test,Máy tính bảng,180,176,4,0.022222222222222223,True
+1299,ct135878538,train,Điện thoại,150,150,0,0.0,True
+1300,ct136334096,train,"Tivi, Âm thanh",52,49,3,0.057692307692307696,True
+1301,ct136259929,train,Máy tính bảng,38,37,1,0.02631578947368421,True
+1302,ct136340074,train,Điện thoại,67,65,2,0.029850746268656716,True
+1303,ct136312992,test,Linh kiện máy tính,40,36,4,0.1,True
+1304,ct136340896,train,"Tivi, Âm thanh",38,38,0,0.0,True
+1305,ct136228353,train,Máy tính bảng,29,27,2,0.06896551724137931,True
+1306,ct136325966,train,"Phụ kiện (Màn hình, Chuột...)",22,22,0,0.0,True
+1307,ct136161601,train,Máy tính bảng,49,45,4,0.08163265306122448,True
+1308,ct136284637,train,"Phụ kiện (Màn hình, Chuột...)",32,32,0,0.0,True
+1309,ct136327758,train,Laptop,81,80,1,0.012345679012345678,True
+1310,ct136339153,train,Linh kiện máy tính,23,23,0,0.0,True
+1311,ct136303263,train,Linh kiện máy tính,26,25,1,0.038461538461538464,True
+1312,ct136341274,train,Laptop,36,36,0,0.0,True
+1313,ct136238840,train,Máy tính để bàn,59,57,2,0.03389830508474576,True
+1314,ct129856377,train,Laptop,126,111,15,0.11904761904761904,True
+1315,ct100814895,train,"Tivi, Âm thanh",19,19,0,0.0,True
+1316,ct136281923,test,"Phụ kiện (Màn hình, Chuột...)",33,29,4,0.12121212121212122,True
+1317,ct136256231,dev,Máy tính bảng,14,14,0,0.0,True
+1318,ct135437385,dev,"Tivi, Âm thanh",25,20,5,0.2,True
+1319,ct104157041,test,Laptop,212,208,4,0.018867924528301886,True
+1320,ct136287828,test,"Máy ảnh, máy quay",58,56,2,0.034482758620689655,True
+1321,ct136236432,train,Máy tính bảng,53,53,0,0.0,True
+1322,ct136333242,test,Laptop,79,73,6,0.0759493670886076,True
+1323,ct136288183,train,"Phụ kiện (Màn hình, Chuột...)",23,22,1,0.043478260869565216,True
+1324,ct136324362,dev,Laptop,80,77,3,0.0375,True
+1325,ct135781388,train,Máy tính để bàn,101,98,3,0.0297029702970297,True
+1326,ct136343405,dev,Laptop,101,97,4,0.039603960396039604,True
+1327,ct136327093,train,"Tivi, Âm thanh",25,25,0,0.0,True
+1328,ct136339849,train,Điện thoại,28,28,0,0.0,True
+1329,ct136326268,train,"Phụ kiện (Màn hình, Chuột...)",42,41,1,0.023809523809523808,True
+1330,ct136322447,dev,Laptop,53,47,6,0.11320754716981132,True
+1331,ct131850381,train,Laptop,212,210,2,0.009433962264150943,True
+1332,ct122948469,train,Máy tính để bàn,130,119,11,0.08461538461538462,True
+1333,ct136277306,train,"Phụ kiện (Màn hình, Chuột...)",35,29,6,0.17142857142857143,True
+1334,ct136343445,train,Laptop,54,54,0,0.0,True
+1335,ct135858853,train,"Máy ảnh, máy quay",35,35,0,0.0,True
+1336,ct136207714,train,Laptop,51,50,1,0.0196078431372549,True
+1337,ct136101910,train,Điện thoại,37,36,1,0.02702702702702703,True
+1338,ct136331047,dev,"Phụ kiện (Màn hình, Chuột...)",156,143,13,0.08333333333333333,True
+1339,ct136059747,train,Laptop,64,62,2,0.03125,True
+1340,ct134879990,train,"Tivi, Âm thanh",15,15,0,0.0,True
+1341,ct136344101,train,Laptop,17,17,0,0.0,True
+1342,ct136323110,train,Laptop,164,155,9,0.054878048780487805,True
+1343,ct136272635,train,"Máy ảnh, máy quay",51,50,1,0.0196078431372549,True
+1344,ct136308674,train,Laptop,114,112,2,0.017543859649122806,True
+1345,ct136194711,train,Máy tính để bàn,113,107,6,0.05309734513274336,True
+1346,ct136255554,train,"Máy ảnh, máy quay",19,19,0,0.0,True
+1347,ct136114587,test,"Máy ảnh, máy quay",40,32,8,0.2,True
+1348,ct136300876,train,"Phụ kiện (Màn hình, Chuột...)",39,37,2,0.05128205128205128,True
+1349,ct136337660,train,"Tivi, Âm thanh",26,23,3,0.11538461538461539,True
+1350,ct135556374,train,Điện thoại,27,27,0,0.0,True
+1351,ct136323626,train,Laptop,33,33,0,0.0,True
+1352,ct136338913,train,Linh kiện máy tính,34,31,3,0.08823529411764706,True
+1353,ct136178254,train,Máy tính để bàn,48,44,4,0.08333333333333333,True
+1354,ct136341107,train,Điện thoại,24,23,1,0.041666666666666664,True
+1355,ct127203655,train,Điện thoại,158,158,0,0.0,True
+1356,ct136305500,test,Linh kiện máy tính,80,65,15,0.1875,True
+1357,ct133294993,test,Máy tính để bàn,90,75,15,0.16666666666666666,True
+1358,ct136147780,train,Máy tính để bàn,37,34,3,0.08108108108108109,True
+1359,ct136342588,dev,Laptop,21,19,2,0.09523809523809523,True
+1360,ct136329836,train,Linh kiện máy tính,29,27,2,0.06896551724137931,True
+1361,ct133431217,dev,Máy tính để bàn,48,46,2,0.041666666666666664,True
+1362,ct136267893,test,Máy tính bảng,51,51,0,0.0,True
+1363,ct136284525,train,"Phụ kiện (Màn hình, Chuột...)",68,62,6,0.08823529411764706,True
+1364,ct136316016,dev,"Máy ảnh, máy quay",18,18,0,0.0,True
+1365,ct136334359,test,Laptop,19,19,0,0.0,True
+1366,ct135874947,test,Điện thoại,143,140,3,0.02097902097902098,True
+1367,ct136323255,train,Laptop,66,60,6,0.09090909090909091,True
+1368,ct136342599,train,"Tivi, Âm thanh",19,17,2,0.10526315789473684,True
+1369,ct136299701,train,Linh kiện máy tính,26,22,4,0.15384615384615385,True
+1370,ct136339607,train,"Tivi, Âm thanh",25,25,0,0.0,True
+1371,ct136307708,train,Linh kiện máy tính,32,29,3,0.09375,True
+1372,ct135960966,train,"Tivi, Âm thanh",47,45,2,0.0425531914893617,True
+1373,ct136238988,train,Máy tính bảng,37,37,0,0.0,True
+1374,ct134822122,train,"Máy ảnh, máy quay",30,30,0,0.0,True
+1375,ct136247541,train,"Máy ảnh, máy quay",118,97,21,0.17796610169491525,True
+1376,ct136198250,test,Máy tính bảng,23,20,3,0.13043478260869565,True
+1377,ct135985101,train,Điện thoại,65,56,9,0.13846153846153847,True
+1378,ct136305920,dev,Linh kiện máy tính,25,23,2,0.08,True
+1379,ct136240320,train,Máy tính bảng,25,23,2,0.08,True
+1380,ct136207737,train,Máy tính để bàn,53,52,1,0.018867924528301886,True
+1381,ct136314388,train,"Máy ảnh, máy quay",35,35,0,0.0,True
+1382,ct136245318,train,"Máy ảnh, máy quay",39,39,0,0.0,True
+1383,ct136152037,train,Máy tính để bàn,16,15,1,0.0625,True
+1384,ct136290216,train,"Máy ảnh, máy quay",24,18,6,0.25,True
+1385,ct135932948,dev,Máy tính để bàn,122,118,4,0.03278688524590164,True
+1386,ct136322831,train,Laptop,49,49,0,0.0,True
+1387,ct136339374,train,Điện thoại,42,41,1,0.023809523809523808,True
+1388,ct136329658,test,"Tivi, Âm thanh",26,25,1,0.038461538461538464,True
+1389,ct136314260,train,Linh kiện máy tính,22,22,0,0.0,True
+1390,ct136302433,train,Laptop,47,44,3,0.06382978723404255,True
+1391,ct136282563,train,Máy tính bảng,41,34,7,0.17073170731707318,True
+1392,ct136336630,train,Linh kiện máy tính,21,21,0,0.0,True
+1393,ct136260721,dev,Máy tính bảng,47,43,4,0.0851063829787234,True
+1394,ct136239162,dev,Máy tính bảng,27,27,0,0.0,True
+1395,ct136308043,test,"Phụ kiện (Màn hình, Chuột...)",109,105,4,0.03669724770642202,True
+1396,ct135574582,train,"Máy ảnh, máy quay",28,28,0,0.0,True
+1397,ct136122143,dev,Máy tính để bàn,63,54,9,0.14285714285714285,True
+1398,ct136340618,test,"Tivi, Âm thanh",32,23,9,0.28125,True
+1399,ct136257445,test,Máy tính bảng,47,43,4,0.0851063829787234,True
+1400,ct136252019,test,Laptop,44,44,0,0.0,True
+1401,ct136293052,train,Máy tính bảng,27,27,0,0.0,True
+1402,ct136284994,dev,"Phụ kiện (Màn hình, Chuột...)",42,37,5,0.11904761904761904,True
+1403,ct136331148,train,"Phụ kiện (Màn hình, Chuột...)",24,23,1,0.041666666666666664,True
+1404,ct136336644,train,"Tivi, Âm thanh",26,24,2,0.07692307692307693,True
+1405,ct136319603,dev,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+1406,ct136309547,train,Điện thoại,38,35,3,0.07894736842105263,True
+1407,ct136247560,train,Linh kiện máy tính,32,31,1,0.03125,True
+1408,ct136313831,train,Linh kiện máy tính,27,25,2,0.07407407407407407,True
+1409,ct136320843,train,Laptop,49,48,1,0.02040816326530612,True
+1410,ct136226571,train,"Máy ảnh, máy quay",50,50,0,0.0,True
+1411,ct136307439,train,Linh kiện máy tính,22,21,1,0.045454545454545456,True
+1412,ct136334231,train,"Tivi, Âm thanh",49,48,1,0.02040816326530612,True
+1413,ct136300809,dev,"Phụ kiện (Màn hình, Chuột...)",34,34,0,0.0,True
+1414,ct136331728,test,Laptop,24,23,1,0.041666666666666664,True
+1415,ct136295539,train,Máy tính bảng,43,43,0,0.0,True
+1416,ct129574201,train,Máy tính để bàn,188,185,3,0.015957446808510637,True
+1417,ct136287236,train,"Máy ảnh, máy quay",43,41,2,0.046511627906976744,True
+1418,ct136293756,dev,Máy tính bảng,45,42,3,0.06666666666666667,True
+1419,ct128138517,dev,Máy tính bảng,190,169,21,0.11052631578947368,True
+1420,ct129888364,train,Máy tính bảng,39,39,0,0.0,True
+1421,ct122064936,train,Máy tính để bàn,130,126,4,0.03076923076923077,True
+1422,ct136307660,train,"Máy ảnh, máy quay",114,107,7,0.06140350877192982,True
+1423,ct135991752,train,Máy tính để bàn,103,99,4,0.038834951456310676,True
+1424,ct136332005,train,"Phụ kiện (Màn hình, Chuột...)",43,40,3,0.06976744186046512,True
+1425,ct136269186,train,"Máy ảnh, máy quay",94,92,2,0.02127659574468085,True
+1426,ct136186846,train,Máy tính để bàn,23,23,0,0.0,True
+1427,ct136154101,test,Máy tính để bàn,50,40,10,0.2,True
+1428,ct130972188,train,Máy tính bảng,42,41,1,0.023809523809523808,True
+1429,ct136312675,train,Linh kiện máy tính,65,62,3,0.046153846153846156,True
+1430,ct136309721,train,"Máy ảnh, máy quay",38,36,2,0.05263157894736842,True
+1431,ct135969783,test,Điện thoại,87,75,12,0.13793103448275862,True
+1432,ct136201449,train,Điện thoại,204,183,21,0.10294117647058823,True
+1433,ct136172318,test,Máy tính để bàn,93,84,9,0.0967741935483871,True
+1434,ct136237584,dev,"Máy ảnh, máy quay",48,46,2,0.041666666666666664,True
+1435,ct136121123,train,Máy tính để bàn,55,55,0,0.0,True
+1436,ct136280476,train,"Phụ kiện (Màn hình, Chuột...)",52,52,0,0.0,True
+1437,ct132737314,dev,"Tivi, Âm thanh",46,45,1,0.021739130434782608,True
+1438,ct136284697,dev,"Phụ kiện (Màn hình, Chuột...)",35,33,2,0.05714285714285714,True
+1439,ct135223055,train,"Tivi, Âm thanh",131,124,7,0.05343511450381679,True
+1440,ct130414659,train,Laptop,36,36,0,0.0,True
+1441,ct136332166,train,"Tivi, Âm thanh",65,55,10,0.15384615384615385,True
+1442,ct136170451,train,"Máy ảnh, máy quay",50,48,2,0.04,True
+1443,ct126899299,train,Laptop,45,43,2,0.044444444444444446,True
+1444,ct136337174,train,Linh kiện máy tính,20,20,0,0.0,True
+1445,ct135964561,test,Máy tính bảng,38,34,4,0.10526315789473684,True
+1446,ct136329617,train,Linh kiện máy tính,16,14,2,0.125,True
+1447,ct136271130,train,Laptop,95,95,0,0.0,True
+1448,ct136332409,test,"Phụ kiện (Màn hình, Chuột...)",26,24,2,0.07692307692307693,True
+1449,ct136306179,train,Laptop,143,126,17,0.11888111888111888,True
+1450,ct134248327,train,"Tivi, Âm thanh",59,56,3,0.05084745762711865,True
+1451,ct136219353,train,Máy tính để bàn,156,153,3,0.019230769230769232,True
+1452,ct136325497,train,"Máy ảnh, máy quay",32,31,1,0.03125,True
+1453,ct136320630,train,Linh kiện máy tính,40,40,0,0.0,True
+1454,ct136297662,train,"Phụ kiện (Màn hình, Chuột...)",41,41,0,0.0,True
+1455,ct136277340,train,"Máy ảnh, máy quay",42,41,1,0.023809523809523808,True
+1456,ct136307389,train,Linh kiện máy tính,48,48,0,0.0,True
+1457,ct136340174,test,Điện thoại,25,25,0,0.0,True
+1458,ct134985116,dev,Máy tính để bàn,60,57,3,0.05,True
+1459,ct136316995,dev,"Máy ảnh, máy quay",52,51,1,0.019230769230769232,True
+1460,ct136339898,dev,Điện thoại,59,56,3,0.05084745762711865,True
+1461,ct136337311,train,"Tivi, Âm thanh",35,35,0,0.0,True
+1462,ct136283514,train,Máy tính để bàn,33,33,0,0.0,True
+1463,ct136331995,train,"Tivi, Âm thanh",20,19,1,0.05,True
+1464,ct136339167,dev,Điện thoại,62,60,2,0.03225806451612903,True
+1465,ct136322813,train,Linh kiện máy tính,38,38,0,0.0,True
+1466,ct136320809,test,Laptop,33,29,4,0.12121212121212122,True
+1467,ct136329500,train,"Phụ kiện (Màn hình, Chuột...)",42,42,0,0.0,True
+1468,ct135957308,train,Máy tính bảng,175,171,4,0.022857142857142857,True
+1469,ct136241415,train,Máy tính bảng,39,37,2,0.05128205128205128,True
+1470,ct136334340,dev,Laptop,38,33,5,0.13157894736842105,True
+1471,ct136339306,train,"Tivi, Âm thanh",33,32,1,0.030303030303030304,True
+1472,ct136133956,train,"Tivi, Âm thanh",44,39,5,0.11363636363636363,True
+1473,ct127879009,train,"Máy ảnh, máy quay",91,86,5,0.054945054945054944,True
+1474,ct136321357,train,"Phụ kiện (Màn hình, Chuột...)",44,42,2,0.045454545454545456,True
+1475,ct133342809,test,Laptop,38,34,4,0.10526315789473684,True
+1476,ct134252512,dev,"Tivi, Âm thanh",124,110,14,0.11290322580645161,True
+1477,ct91503609,train,"Tivi, Âm thanh",100,98,2,0.02,True
+1478,ct136306312,dev,Linh kiện máy tính,20,19,1,0.05,True
+1479,ct136303875,train,"Phụ kiện (Màn hình, Chuột...)",57,52,5,0.08771929824561403,True
+1480,ct136267215,train,"Máy ảnh, máy quay",36,34,2,0.05555555555555555,True
+1481,ct134255055,train,Máy tính để bàn,48,48,0,0.0,True
+1482,ct136326278,train,"Tivi, Âm thanh",33,30,3,0.09090909090909091,True
+1483,ct136300420,dev,Máy tính để bàn,33,31,2,0.06060606060606061,True
+1484,ct136345716,dev,Laptop,24,22,2,0.08333333333333333,True
+1485,ct136319651,dev,"Máy ảnh, máy quay",35,33,2,0.05714285714285714,True
+1486,ct136327735,test,"Phụ kiện (Màn hình, Chuột...)",46,38,8,0.17391304347826086,True
+1487,ct136315512,train,Linh kiện máy tính,74,66,8,0.10810810810810811,True
+1488,ct136289180,train,"Phụ kiện (Màn hình, Chuột...)",43,43,0,0.0,True
+1489,ct136281957,test,Máy tính để bàn,60,55,5,0.08333333333333333,True
+1490,ct136286000,dev,"Máy ảnh, máy quay",28,20,8,0.2857142857142857,True
+1491,ct136319396,test,"Máy ảnh, máy quay",34,33,1,0.029411764705882353,True
+1492,ct136324866,train,"Phụ kiện (Màn hình, Chuột...)",65,61,4,0.06153846153846154,True
+1493,ct99850548,train,Linh kiện máy tính,83,81,2,0.024096385542168676,True
+1494,ct132091689,train,Máy tính bảng,42,42,0,0.0,True
+1495,ct136338614,test,Điện thoại,20,20,0,0.0,True
+1496,ct131745317,test,Laptop,123,117,6,0.04878048780487805,True
+1497,ct136308810,train,Linh kiện máy tính,33,31,2,0.06060606060606061,True
+1498,ct136301093,dev,"Phụ kiện (Màn hình, Chuột...)",32,30,2,0.0625,True
+1499,ct136172625,dev,Máy tính để bàn,35,35,0,0.0,True
+1500,ct136247789,train,"Máy ảnh, máy quay",28,26,2,0.07142857142857142,True
+1501,ct136337613,train,"Tivi, Âm thanh",61,52,9,0.14754098360655737,True
+1502,ct136328192,test,"Tivi, Âm thanh",30,27,3,0.1,True
+1503,ct136340562,train,Điện thoại,17,17,0,0.0,True
+1504,ct136287546,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+1505,ct136340770,train,Điện thoại,67,65,2,0.029850746268656716,True
+1506,ct135206891,test,Laptop,51,50,1,0.0196078431372549,True
+1507,ct136142119,train,Máy tính để bàn,83,68,15,0.18072289156626506,True
+1508,ct136336993,train,"Tivi, Âm thanh",28,28,0,0.0,True
+1509,ct136295515,dev,"Phụ kiện (Màn hình, Chuột...)",33,31,2,0.06060606060606061,True
+1510,ct136232469,test,Máy tính bảng,47,47,0,0.0,True
+1511,ct136300011,train,Linh kiện máy tính,26,26,0,0.0,True
+1512,ct136342481,train,Laptop,49,48,1,0.02040816326530612,True
+1513,ct136306395,test,"Máy ảnh, máy quay",40,34,6,0.15,True
+1514,ct136296914,dev,Máy tính để bàn,29,26,3,0.10344827586206896,True
+1515,ct136263081,test,Máy tính bảng,62,57,5,0.08064516129032258,True
+1516,ct136324279,test,"Phụ kiện (Màn hình, Chuột...)",43,42,1,0.023255813953488372,True
+1517,ct136270865,train,"Máy ảnh, máy quay",41,41,0,0.0,True
+1518,ct136266956,train,"Máy ảnh, máy quay",39,39,0,0.0,True
+1519,ct136325413,train,Linh kiện máy tính,78,77,1,0.01282051282051282,True
+1520,ct129699758,dev,Máy tính bảng,37,37,0,0.0,True
+1521,ct136326788,train,"Tivi, Âm thanh",19,17,2,0.10526315789473684,True
+1522,ct136289848,test,Máy tính để bàn,52,43,9,0.17307692307692307,True
+1523,ct136294511,train,Máy tính bảng,40,40,0,0.0,True
+1524,ct132776730,train,Laptop,102,102,0,0.0,True
+1525,ct136304956,train,Máy tính để bàn,31,31,0,0.0,True
+1526,ct136341731,train,"Tivi, Âm thanh",42,40,2,0.047619047619047616,True
+1527,ct136322088,train,Laptop,36,36,0,0.0,True
+1528,ct134815628,dev,Máy tính bảng,41,40,1,0.024390243902439025,True
+1529,ct115878490,dev,"Tivi, Âm thanh",64,53,11,0.171875,True
+1530,ct136301748,dev,Linh kiện máy tính,50,47,3,0.06,True
+1531,ct136145924,test,"Tivi, Âm thanh",37,29,8,0.21621621621621623,True
+1532,ct136342105,train,Điện thoại,39,38,1,0.02564102564102564,True
+1533,ct136322858,train,Linh kiện máy tính,57,56,1,0.017543859649122806,True
+1534,ct136302937,train,Linh kiện máy tính,61,59,2,0.03278688524590164,True
+1535,ct136342320,train,Laptop,79,78,1,0.012658227848101266,True
+1536,ct136341385,test,Điện thoại,49,34,15,0.30612244897959184,True
+1537,ct136265463,train,Máy tính bảng,42,41,1,0.023809523809523808,True
+1538,ct136344141,train,"Tivi, Âm thanh",24,20,4,0.16666666666666666,True
+1539,ct136279792,train,"Phụ kiện (Màn hình, Chuột...)",50,50,0,0.0,True
+1540,ct136248711,train,Máy tính bảng,28,27,1,0.03571428571428571,True
+1541,ct136269134,dev,"Máy ảnh, máy quay",88,84,4,0.045454545454545456,True
+1542,ct136148849,train,Máy tính để bàn,45,45,0,0.0,True
+1543,ct136310412,test,Linh kiện máy tính,37,37,0,0.0,True
+1544,ct136319533,train,"Máy ảnh, máy quay",54,52,2,0.037037037037037035,True
+1545,ct136277336,train,Máy tính bảng,115,111,4,0.034782608695652174,True
+1546,ct136263565,train,"Tivi, Âm thanh",58,57,1,0.017241379310344827,True
+1547,ct136326009,dev,Linh kiện máy tính,31,29,2,0.06451612903225806,True
+1548,ct136295466,train,Máy tính bảng,21,21,0,0.0,True
+1549,ct136042675,train,"Tivi, Âm thanh",81,80,1,0.012345679012345678,True
+1550,ct133375787,train,Máy tính bảng,19,19,0,0.0,True
+1551,ct136293136,train,Máy tính để bàn,65,56,9,0.13846153846153847,True
+1552,ct135339387,train,Laptop,75,75,0,0.0,True
+1553,ct136330376,train,"Tivi, Âm thanh",43,41,2,0.046511627906976744,True
+1554,ct133238329,train,Máy tính bảng,32,31,1,0.03125,True
+1555,ct136333769,train,"Tivi, Âm thanh",14,13,1,0.07142857142857142,True
+1556,ct134975922,test,Máy tính bảng,30,30,0,0.0,True
+1557,ct133532686,train,"Tivi, Âm thanh",42,37,5,0.11904761904761904,True
+1558,ct136340585,test,Điện thoại,36,32,4,0.1111111111111111,True
+1559,ct136258615,train,"Tivi, Âm thanh",82,80,2,0.024390243902439025,True
+1560,ct133459619,train,Máy tính để bàn,226,222,4,0.017699115044247787,True
+1561,ct136251406,dev,Máy tính bảng,70,69,1,0.014285714285714285,True
+1562,ct135210894,train,Máy tính để bàn,52,51,1,0.019230769230769232,True
+1563,ct136321705,train,"Máy ảnh, máy quay",37,35,2,0.05405405405405406,True
+1564,ct136324403,train,Linh kiện máy tính,29,29,0,0.0,True
+1565,ct136312502,train,Linh kiện máy tính,19,19,0,0.0,True
+1566,ct136336534,train,Laptop,51,51,0,0.0,True
+1567,ct93299020,dev,"Tivi, Âm thanh",95,88,7,0.07368421052631578,True
+1568,ct136341382,dev,Điện thoại,35,34,1,0.02857142857142857,True
+1569,ct135792052,train,Điện thoại,109,104,5,0.045871559633027525,True
+1570,ct134891183,train,"Tivi, Âm thanh",28,27,1,0.03571428571428571,True
+1571,ct136265066,train,"Máy ảnh, máy quay",86,73,13,0.1511627906976744,True
+1572,ct135989373,test,Máy tính bảng,54,50,4,0.07407407407407407,True
+1573,ct127596314,train,Laptop,29,27,2,0.06896551724137931,True
+1574,ct136258664,train,Máy tính bảng,34,33,1,0.029411764705882353,True
+1575,ct122351296,dev,"Tivi, Âm thanh",87,79,8,0.09195402298850575,True
+1576,ct116736762,test,"Tivi, Âm thanh",32,27,5,0.15625,True
+1577,ct136131693,dev,Máy tính để bàn,38,36,2,0.05263157894736842,True
+1578,ct135875202,train,Điện thoại,153,152,1,0.006535947712418301,True
+1579,ct136287238,train,"Máy ảnh, máy quay",26,25,1,0.038461538461538464,True
+1580,ct136318642,dev,"Máy ảnh, máy quay",44,43,1,0.022727272727272728,True
+1581,ct136230005,test,"Máy ảnh, máy quay",40,38,2,0.05,True
+1582,ct136300701,test,"Phụ kiện (Màn hình, Chuột...)",71,57,14,0.19718309859154928,True
+1583,ct136341929,train,"Tivi, Âm thanh",21,20,1,0.047619047619047616,True
+1584,ct136338938,train,"Tivi, Âm thanh",127,124,3,0.023622047244094488,True
+1585,ct136334830,train,Laptop,68,68,0,0.0,True
+1586,ct136332236,test,Điện thoại,126,114,12,0.09523809523809523,True
+1587,ct136333765,train,"Phụ kiện (Màn hình, Chuột...)",18,18,0,0.0,True
+1588,ct136306148,train,"Phụ kiện (Màn hình, Chuột...)",13,11,2,0.15384615384615385,True
+1589,ct136339653,train,Điện thoại,19,19,0,0.0,True
+1590,ct136301077,train,"Phụ kiện (Màn hình, Chuột...)",52,47,5,0.09615384615384616,True
+1591,ct136271155,train,"Máy ảnh, máy quay",98,75,23,0.23469387755102042,True
+1592,ct136131093,train,Máy tính để bàn,95,92,3,0.031578947368421054,True
+1593,ct136300660,train,Linh kiện máy tính,36,36,0,0.0,True
+1594,ct136328751,train,Linh kiện máy tính,27,27,0,0.0,True
+1595,ct136286681,test,Máy tính bảng,60,59,1,0.016666666666666666,True
+1596,ct136258715,dev,Laptop,50,44,6,0.12,True
+1597,ct136326620,train,"Phụ kiện (Màn hình, Chuột...)",30,29,1,0.03333333333333333,True
+1598,ct136303726,test,Linh kiện máy tính,45,40,5,0.1111111111111111,True
+1599,ct136327965,train,"Phụ kiện (Màn hình, Chuột...)",35,34,1,0.02857142857142857,True
+1600,ct135100399,train,Laptop,39,39,0,0.0,True
+1601,ct136277959,test,"Phụ kiện (Màn hình, Chuột...)",50,46,4,0.08,True
+1602,ct136248507,test,"Máy ảnh, máy quay",14,12,2,0.14285714285714285,True
+1603,ct136306844,train,"Phụ kiện (Màn hình, Chuột...)",40,40,0,0.0,True
+1604,ct116790748,dev,Máy tính để bàn,180,174,6,0.03333333333333333,True
+1605,ct136283523,train,"Máy ảnh, máy quay",44,42,2,0.045454545454545456,True
+1606,ct136258956,train,Máy tính bảng,17,17,0,0.0,True
+1607,ct136330816,test,Linh kiện máy tính,19,18,1,0.05263157894736842,True
+1608,ct136309079,train,Máy tính để bàn,24,24,0,0.0,True
+1609,ct134414070,train,Laptop,76,72,4,0.05263157894736842,True
+1610,ct136266213,dev,"Máy ảnh, máy quay",80,70,10,0.125,True
+1611,ct134663263,train,Điện thoại,69,66,3,0.043478260869565216,True
+1612,ct136209728,train,"Máy ảnh, máy quay",39,39,0,0.0,True
+1613,ct136327054,train,"Tivi, Âm thanh",24,21,3,0.125,True
+1614,ct136267998,train,Máy tính bảng,73,73,0,0.0,True
+1615,ct134917233,dev,Máy tính để bàn,36,35,1,0.027777777777777776,True
+1616,ct136292030,dev,Máy tính bảng,25,25,0,0.0,True
+1617,ct136243238,train,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+1618,ct136189510,train,Laptop,43,42,1,0.023255813953488372,True
+1619,ct135183443,train,Máy tính để bàn,41,41,0,0.0,True
+1620,ct136261638,train,"Máy ảnh, máy quay",21,21,0,0.0,True
+1621,ct136311259,train,"Máy ảnh, máy quay",17,16,1,0.058823529411764705,True
+1622,ct136324631,train,Linh kiện máy tính,30,30,0,0.0,True
+1623,ct136278610,train,Máy tính bảng,34,34,0,0.0,True
+1624,ct136308225,train,Linh kiện máy tính,45,44,1,0.022222222222222223,True
+1625,ct131518136,dev,"Tivi, Âm thanh",44,35,9,0.20454545454545456,True
+1626,ct136247786,train,"Máy ảnh, máy quay",78,70,8,0.10256410256410256,True
+1627,ct136342606,train,"Tivi, Âm thanh",27,27,0,0.0,True
+1628,ct130392909,train,"Tivi, Âm thanh",91,86,5,0.054945054945054944,True
+1629,ct136277421,dev,"Phụ kiện (Màn hình, Chuột...)",44,42,2,0.045454545454545456,True
+1630,ct136253359,train,"Máy ảnh, máy quay",18,16,2,0.1111111111111111,True
+1631,ct136344099,dev,Laptop,40,40,0,0.0,True
+1632,ct136307803,dev,"Phụ kiện (Màn hình, Chuột...)",43,38,5,0.11627906976744186,True
+1633,ct136318563,dev,"Máy ảnh, máy quay",36,34,2,0.05555555555555555,True
+1634,ct136279112,test,"Máy ảnh, máy quay",84,77,7,0.08333333333333333,True
+1635,ct136315279,dev,Linh kiện máy tính,26,24,2,0.07692307692307693,True
+1636,ct136340592,train,Điện thoại,16,15,1,0.0625,True
+1637,ct136306293,dev,Linh kiện máy tính,44,40,4,0.09090909090909091,True
+1638,ct136340813,dev,Điện thoại,36,30,6,0.16666666666666666,True
+1639,ct135494916,train,Máy tính bảng,101,100,1,0.009900990099009901,True
+1640,ct136278501,train,"Máy ảnh, máy quay",44,44,0,0.0,True
+1641,ct136334603,dev,Linh kiện máy tính,26,26,0,0.0,True
+1642,ct136180644,train,Máy tính để bàn,193,191,2,0.010362694300518135,True
+1643,ct136316755,dev,Linh kiện máy tính,23,22,1,0.043478260869565216,True
+1644,ct136291580,dev,"Phụ kiện (Màn hình, Chuột...)",79,69,10,0.12658227848101267,True
+1645,ct136307562,train,Linh kiện máy tính,37,36,1,0.02702702702702703,True
+1646,ct132623224,train,"Tivi, Âm thanh",54,54,0,0.0,True
+1647,ct136253011,train,Máy tính bảng,165,158,7,0.04242424242424243,True
+1648,ct136279489,test,Máy tính bảng,49,49,0,0.0,True
+1649,ct136247372,train,Máy tính bảng,30,30,0,0.0,True
+1650,ct136225678,train,Máy tính để bàn,35,32,3,0.08571428571428572,True
+1651,ct136341532,train,Laptop,64,58,6,0.09375,True
+1652,ct136331261,test,"Tivi, Âm thanh",92,77,15,0.16304347826086957,True
+1653,ct136283282,test,"Máy ảnh, máy quay",52,50,2,0.038461538461538464,True
+1654,ct136323709,train,Laptop,79,79,0,0.0,True
+1655,ct136140006,train,Máy tính để bàn,55,49,6,0.10909090909090909,True
+1656,ct136325282,train,Linh kiện máy tính,39,38,1,0.02564102564102564,True
+1657,ct136328111,test,Linh kiện máy tính,126,100,26,0.20634920634920634,True
+1658,ct136330350,train,Laptop,178,175,3,0.016853932584269662,True
+1659,ct136343480,train,Laptop,100,100,0,0.0,True
+1660,ct136094105,dev,Laptop,76,71,5,0.06578947368421052,True
+1661,ct135586701,test,Máy tính để bàn,143,134,9,0.06293706293706294,True
+1662,ct136339493,dev,"Tivi, Âm thanh",93,75,18,0.1935483870967742,True
+1663,ct136328837,test,Laptop,45,45,0,0.0,True
+1664,ct136174320,train,Máy tính để bàn,30,29,1,0.03333333333333333,True
+1665,ct136237241,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+1666,ct136291679,train,Máy tính để bàn,61,56,5,0.08196721311475409,True
+1667,ct136241871,train,Máy tính bảng,29,28,1,0.034482758620689655,True
+1668,ct136340031,train,Điện thoại,33,32,1,0.030303030303030304,True
+1669,ct136277613,train,"Phụ kiện (Màn hình, Chuột...)",14,13,1,0.07142857142857142,True
+1670,ct136249888,train,"Máy ảnh, máy quay",92,91,1,0.010869565217391304,True
+1671,ct136118522,train,Máy tính để bàn,48,48,0,0.0,True
+1672,ct122950790,train,"Tivi, Âm thanh",215,203,12,0.05581395348837209,True
+1673,ct133943394,train,Điện thoại,205,203,2,0.00975609756097561,True
+1674,ct134971694,dev,Điện thoại,127,119,8,0.06299212598425197,True
+1675,ct136329907,train,Laptop,45,44,1,0.022222222222222223,True
+1676,ct130480961,train,Laptop,99,93,6,0.06060606060606061,True
+1677,ct136304352,train,"Phụ kiện (Màn hình, Chuột...)",37,35,2,0.05405405405405406,True
+1678,ct136211320,train,Máy tính để bàn,59,56,3,0.05084745762711865,True
+1679,ct136322361,train,"Phụ kiện (Màn hình, Chuột...)",32,29,3,0.09375,True
+1680,ct135651143,train,Máy tính bảng,24,24,0,0.0,True
+1681,ct136256123,train,Máy tính bảng,24,23,1,0.041666666666666664,True
+1682,ct136325691,dev,Linh kiện máy tính,52,50,2,0.038461538461538464,True
+1683,ct133537999,train,Laptop,79,76,3,0.0379746835443038,True
+1684,ct136108421,train,Điện thoại,42,41,1,0.023809523809523808,True
+1685,ct135456450,train,Máy tính bảng,60,58,2,0.03333333333333333,True
+1686,ct136335963,train,"Tivi, Âm thanh",27,27,0,0.0,True
+1687,ct136333118,train,"Phụ kiện (Màn hình, Chuột...)",61,59,2,0.03278688524590164,True
+1688,ct136340918,test,"Tivi, Âm thanh",24,23,1,0.041666666666666664,True
+1689,ct136302324,train,"Phụ kiện (Màn hình, Chuột...)",20,20,0,0.0,True
+1690,ct136333902,train,"Tivi, Âm thanh",47,44,3,0.06382978723404255,True
+1691,ct136127698,train,Máy tính để bàn,38,38,0,0.0,True
+1692,ct135945956,train,"Tivi, Âm thanh",73,72,1,0.0136986301369863,True
+1693,ct136305264,train,Máy tính để bàn,23,21,2,0.08695652173913043,True
+1694,ct136275300,train,"Máy ảnh, máy quay",117,114,3,0.02564102564102564,True
+1695,ct136286223,train,"Phụ kiện (Màn hình, Chuột...)",32,32,0,0.0,True
+1696,ct136326409,train,Laptop,38,38,0,0.0,True
+1697,ct136338465,test,Điện thoại,54,48,6,0.1111111111111111,True
+1698,ct136317938,train,"Tivi, Âm thanh",47,43,4,0.0851063829787234,True
+1699,ct136275426,train,"Máy ảnh, máy quay",81,81,0,0.0,True
+1700,ct136322672,train,"Phụ kiện (Màn hình, Chuột...)",44,41,3,0.06818181818181818,True
+1701,ct129977428,train,Điện thoại,25,25,0,0.0,True
+1702,ct136341845,test,Laptop,32,30,2,0.0625,True
+1703,ct136308758,train,"Máy ảnh, máy quay",64,64,0,0.0,True
+1704,ct136330758,test,Linh kiện máy tính,24,24,0,0.0,True
+1705,ct136341387,train,Điện thoại,41,38,3,0.07317073170731707,True
+1706,ct136336515,test,"Tivi, Âm thanh",19,18,1,0.05263157894736842,True
+1707,ct136306398,dev,"Máy ảnh, máy quay",27,25,2,0.07407407407407407,True
+1708,ct136326470,dev,"Tivi, Âm thanh",36,34,2,0.05555555555555555,True
+1709,ct135867285,train,Laptop,73,72,1,0.0136986301369863,True
+1710,ct136165041,dev,Máy tính để bàn,39,35,4,0.10256410256410256,True
+1711,ct136304558,dev,"Phụ kiện (Màn hình, Chuột...)",33,29,4,0.12121212121212122,True
+1712,ct136281365,train,Máy tính để bàn,195,191,4,0.020512820512820513,True
+1713,ct136304808,test,"Phụ kiện (Màn hình, Chuột...)",19,19,0,0.0,True
+1714,ct136165638,test,Máy tính để bàn,51,49,2,0.0392156862745098,True
+1715,ct136303299,dev,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+1716,ct136329644,train,Linh kiện máy tính,27,26,1,0.037037037037037035,True
+1717,ct136201637,train,Máy tính để bàn,56,56,0,0.0,True
+1718,ct134702118,train,Máy tính để bàn,79,77,2,0.02531645569620253,True
+1719,ct116813435,test,Máy tính để bàn,154,148,6,0.03896103896103896,True
+1720,ct136288251,test,"Máy ảnh, máy quay",22,22,0,0.0,True
+1721,ct135304956,train,Điện thoại,108,103,5,0.046296296296296294,True
+1722,ct136327390,train,Linh kiện máy tính,35,35,0,0.0,True
+1723,ct136335114,train,Linh kiện máy tính,47,46,1,0.02127659574468085,True
+1724,ct136322186,dev,Laptop,69,66,3,0.043478260869565216,True
+1725,ct136333102,train,Laptop,53,53,0,0.0,True
+1726,ct136335628,train,Laptop,53,48,5,0.09433962264150944,True
+1727,ct136244055,train,"Máy ảnh, máy quay",36,35,1,0.027777777777777776,True
+1728,ct136229047,dev,Máy tính bảng,23,23,0,0.0,True
+1729,ct136327573,test,"Phụ kiện (Màn hình, Chuột...)",30,26,4,0.13333333333333333,True
+1730,ct136083350,train,Điện thoại,56,55,1,0.017857142857142856,True
+1731,ct136333505,train,Linh kiện máy tính,30,30,0,0.0,True
+1732,ct136289361,train,Máy tính bảng,37,37,0,0.0,True
+1733,ct135949145,train,Laptop,77,77,0,0.0,True
+1734,ct136295169,train,Máy tính bảng,41,41,0,0.0,True
+1735,ct136342401,train,Laptop,58,58,0,0.0,True
+1736,ct136295953,train,"Phụ kiện (Màn hình, Chuột...)",25,24,1,0.04,True
+1737,ct136279875,train,"Máy ảnh, máy quay",39,39,0,0.0,True
+1738,ct136277349,train,"Phụ kiện (Màn hình, Chuột...)",56,55,1,0.017857142857142856,True
+1739,ct136338542,train,Điện thoại,45,45,0,0.0,True
+1740,ct136334777,train,"Tivi, Âm thanh",39,39,0,0.0,True
+1741,ct126677085,train,Laptop,104,104,0,0.0,True
+1742,ct136141000,train,Máy tính để bàn,19,18,1,0.05263157894736842,True
+1743,ct136280821,train,"Máy ảnh, máy quay",43,39,4,0.09302325581395349,True
+1744,ct136341835,train,Điện thoại,73,73,0,0.0,True
+1745,ct136274857,dev,"Tivi, Âm thanh",118,108,10,0.0847457627118644,True
+1746,ct133338657,train,Máy tính để bàn,131,123,8,0.061068702290076333,True
+1747,ct136323062,train,Laptop,35,35,0,0.0,True
+1748,ct134604625,train,"Máy ảnh, máy quay",27,27,0,0.0,True
+1749,ct136111841,train,Máy tính để bàn,58,56,2,0.034482758620689655,True
+1750,ct136339123,train,"Tivi, Âm thanh",12,11,1,0.08333333333333333,True
+1751,ct136292041,train,"Phụ kiện (Màn hình, Chuột...)",42,41,1,0.023809523809523808,True
+1752,ct136252921,train,Máy tính bảng,46,41,5,0.10869565217391304,True
+1753,ct136176279,dev,Máy tính để bàn,51,47,4,0.0784313725490196,True
+1754,ct136233674,train,Máy tính bảng,19,19,0,0.0,True
+1755,ct130678868,train,"Tivi, Âm thanh",77,76,1,0.012987012987012988,True
+1756,ct133577591,train,Laptop,210,207,3,0.014285714285714285,True
+1757,ct136328512,test,"Phụ kiện (Màn hình, Chuột...)",15,14,1,0.06666666666666667,True
+1758,ct136218366,train,Máy tính để bàn,34,34,0,0.0,True
+1759,ct135882151,dev,Laptop,115,111,4,0.034782608695652174,True
+1760,ct136340661,train,Điện thoại,36,36,0,0.0,True
+1761,ct136313586,train,Linh kiện máy tính,27,25,2,0.07407407407407407,True
+1762,ct136165708,train,Máy tính để bàn,117,113,4,0.03418803418803419,True
+1763,ct136249416,test,"Máy ảnh, máy quay",93,86,7,0.07526881720430108,True
+1764,ct136323113,train,Linh kiện máy tính,66,64,2,0.030303030303030304,True
+1765,ct135048538,train,Máy tính bảng,145,138,7,0.04827586206896552,True
+1766,ct136078303,test,Điện thoại,37,34,3,0.08108108108108109,True
+1767,ct134954816,train,"Tivi, Âm thanh",106,95,11,0.10377358490566038,True
+1768,ct136191625,test,Máy tính để bàn,45,40,5,0.1111111111111111,True
+1769,ct136324123,train,"Phụ kiện (Màn hình, Chuột...)",90,86,4,0.044444444444444446,True
+1770,ct126398685,train,Điện thoại,46,45,1,0.021739130434782608,True
+1771,ct135539725,train,Máy tính bảng,61,58,3,0.04918032786885246,True
+1772,ct135312297,train,Máy tính bảng,31,31,0,0.0,True
+1773,ct136236759,train,"Máy ảnh, máy quay",35,32,3,0.08571428571428572,True
+1774,ct136315822,test,Linh kiện máy tính,38,36,2,0.05263157894736842,True
+1775,ct136327129,train,"Phụ kiện (Màn hình, Chuột...)",40,40,0,0.0,True
+1776,ct136256460,dev,Máy tính bảng,71,58,13,0.18309859154929578,True
+1777,ct136326939,train,"Phụ kiện (Màn hình, Chuột...)",50,48,2,0.04,True
+1778,ct136327716,train,"Tivi, Âm thanh",41,39,2,0.04878048780487805,True
+1779,ct136324131,train,Linh kiện máy tính,110,110,0,0.0,True
+1780,ct136298400,train,"Phụ kiện (Màn hình, Chuột...)",38,38,0,0.0,True
+1781,ct136255953,dev,"Máy ảnh, máy quay",82,75,7,0.08536585365853659,True
+1782,ct136324896,dev,Linh kiện máy tính,24,24,0,0.0,True
+1783,ct134446266,train,Điện thoại,42,40,2,0.047619047619047616,True
+1784,ct136328520,train,"Phụ kiện (Màn hình, Chuột...)",30,25,5,0.16666666666666666,True
+1785,ct136183070,dev,Máy tính để bàn,36,31,5,0.1388888888888889,True
+1786,ct136304183,train,Máy tính để bàn,34,32,2,0.058823529411764705,True
+1787,ct136229121,train,Máy tính bảng,22,22,0,0.0,True
+1788,ct136330896,dev,Laptop,25,23,2,0.08,True
+1789,ct135123540,train,Điện thoại,41,40,1,0.024390243902439025,True
+1790,ct136259644,train,Laptop,65,64,1,0.015384615384615385,True
+1791,ct136206119,train,Máy tính để bàn,27,26,1,0.037037037037037035,True
+1792,ct134641070,train,Máy tính để bàn,203,203,0,0.0,True
+1793,ct136340415,train,Điện thoại,44,40,4,0.09090909090909091,True
+1794,ct136284003,dev,"Phụ kiện (Màn hình, Chuột...)",51,50,1,0.0196078431372549,True
+1795,ct136174392,train,Máy tính để bàn,57,54,3,0.05263157894736842,True
+1796,ct136340738,train,Điện thoại,22,18,4,0.18181818181818182,True
+1797,ct135581100,train,Laptop,75,71,4,0.05333333333333334,True
+1798,ct136334992,dev,"Tivi, Âm thanh",20,18,2,0.1,True
+1799,ct136325004,train,Linh kiện máy tính,22,22,0,0.0,True
+1800,ct136120372,train,Laptop,90,87,3,0.03333333333333333,True
+1801,ct136252557,train,"Phụ kiện (Màn hình, Chuột...)",21,21,0,0.0,True
+1802,ct136334705,train,"Tivi, Âm thanh",23,21,2,0.08695652173913043,True
+1803,ct136303939,train,"Tivi, Âm thanh",31,28,3,0.0967741935483871,True
+1804,ct136326616,train,Linh kiện máy tính,41,41,0,0.0,True
+1805,ct136334426,train,Linh kiện máy tính,40,40,0,0.0,True
+1806,ct136283379,test,"Máy ảnh, máy quay",50,48,2,0.04,True
+1807,ct136304739,train,Linh kiện máy tính,33,33,0,0.0,True
+1808,ct135624574,dev,Laptop,115,113,2,0.017391304347826087,True
+1809,ct136341644,train,Điện thoại,17,17,0,0.0,True
+1810,ct136277152,dev,Máy tính bảng,55,52,3,0.05454545454545454,True
+1811,ct136343935,dev,Laptop,87,85,2,0.022988505747126436,True
+1812,ct104284514,train,Laptop,160,156,4,0.025,True
+1813,ct136339434,train,Điện thoại,19,18,1,0.05263157894736842,True
+1814,ct136339494,train,Điện thoại,57,56,1,0.017543859649122806,True
+1815,ct136238776,train,Máy tính bảng,42,42,0,0.0,True
+1816,ct131193544,test,"Tivi, Âm thanh",85,65,20,0.23529411764705882,True
+1817,ct136268948,train,"Máy ảnh, máy quay",61,58,3,0.04918032786885246,True
+1818,ct136323970,train,Linh kiện máy tính,100,100,0,0.0,True
+1819,ct135934013,train,"Tivi, Âm thanh",163,153,10,0.06134969325153374,True
+1820,ct136268001,train,Máy tính bảng,22,22,0,0.0,True
+1821,ct136332190,train,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+1822,ct136331701,test,Laptop,84,82,2,0.023809523809523808,True
+1823,ct136229327,train,Máy tính bảng,26,26,0,0.0,True
+1824,ct136294441,train,Máy tính bảng,45,43,2,0.044444444444444446,True
+1825,ct136330400,dev,Laptop,89,86,3,0.033707865168539325,True
+1826,ct136095190,train,Máy tính bảng,66,65,1,0.015151515151515152,True
+1827,ct133265713,dev,"Máy ảnh, máy quay",24,24,0,0.0,True
+1828,ct135971109,train,Máy tính để bàn,61,61,0,0.0,True
+1829,ct136198823,train,Máy tính bảng,44,44,0,0.0,True
+1830,ct136325670,train,Laptop,50,49,1,0.02,True
+1831,ct136278112,train,Máy tính để bàn,97,90,7,0.07216494845360824,True
+1832,ct136328853,train,Laptop,35,35,0,0.0,True
+1833,ct136342210,test,Laptop,133,123,10,0.07518796992481203,True
+1834,ct136266398,train,"Máy ảnh, máy quay",44,43,1,0.022727272727272728,True
+1835,ct135944238,test,Laptop,105,97,8,0.0761904761904762,True
+1836,ct136339501,dev,Điện thoại,65,64,1,0.015384615384615385,True
+1837,ct136329638,train,"Tivi, Âm thanh",24,23,1,0.041666666666666664,True
+1838,ct136341561,train,Điện thoại,22,22,0,0.0,True
+1839,ct136335236,train,"Tivi, Âm thanh",37,37,0,0.0,True
+1840,ct136335679,train,Laptop,111,109,2,0.018018018018018018,True
+1841,ct136189705,train,Laptop,140,139,1,0.007142857142857143,True
+1842,ct136339091,train,Linh kiện máy tính,18,17,1,0.05555555555555555,True
+1843,ct136259931,train,Máy tính bảng,59,54,5,0.0847457627118644,True
+1844,ct136063986,dev,Máy tính để bàn,63,61,2,0.031746031746031744,True
+1845,ct136326422,dev,Laptop,107,106,1,0.009345794392523364,True
+1846,ct136195783,train,Máy tính để bàn,83,79,4,0.04819277108433735,True
+1847,ct136317866,train,Linh kiện máy tính,22,21,1,0.045454545454545456,True
+1848,ct136303082,dev,Linh kiện máy tính,43,42,1,0.023255813953488372,True
+1849,ct136322902,train,Laptop,42,41,1,0.023809523809523808,True
+1850,ct136290570,test,"Phụ kiện (Màn hình, Chuột...)",45,42,3,0.06666666666666667,True
+1851,ct136329259,test,"Tivi, Âm thanh",14,14,0,0.0,True
+1852,ct136263361,train,Điện thoại,145,143,2,0.013793103448275862,True
+1853,ct136299559,train,"Phụ kiện (Màn hình, Chuột...)",55,54,1,0.01818181818181818,True
+1854,ct136288518,train,Máy tính để bàn,45,45,0,0.0,True
+1855,ct132841680,test,Laptop,60,57,3,0.05,True
+1856,ct136314170,train,Linh kiện máy tính,18,18,0,0.0,True
+1857,ct135772207,train,Máy tính để bàn,34,34,0,0.0,True
+1858,ct136327904,train,Linh kiện máy tính,23,21,2,0.08695652173913043,True
+1859,ct136321375,test,"Phụ kiện (Màn hình, Chuột...)",45,44,1,0.022222222222222223,True
+1860,ct136253835,train,"Máy ảnh, máy quay",17,16,1,0.058823529411764705,True
+1861,ct136344254,dev,Laptop,47,45,2,0.0425531914893617,True
+1862,ct136342929,train,Laptop,27,27,0,0.0,True
+1863,ct136326153,train,Linh kiện máy tính,40,40,0,0.0,True
+1864,ct136336985,train,"Tivi, Âm thanh",28,26,2,0.07142857142857142,True
+1865,ct136236774,train,Máy tính bảng,44,40,4,0.09090909090909091,True
+1866,ct135754712,train,"Máy ảnh, máy quay",30,30,0,0.0,True
+1867,ct136325935,train,Laptop,49,49,0,0.0,True
+1868,ct136343085,test,Laptop,19,18,1,0.05263157894736842,True
+1869,ct135629862,train,Máy tính bảng,40,40,0,0.0,True
+1870,ct136290083,train,Máy tính để bàn,89,86,3,0.033707865168539325,True
+1871,ct136212023,train,Máy tính để bàn,34,34,0,0.0,True
+1872,ct135043719,test,Máy tính để bàn,23,19,4,0.17391304347826086,True
+1873,ct134467111,train,"Máy ảnh, máy quay",41,40,1,0.024390243902439025,True
+1874,ct136240281,train,"Máy ảnh, máy quay",25,24,1,0.04,True
+1875,ct136268617,train,Máy tính bảng,59,57,2,0.03389830508474576,True
+1876,ct136284303,train,"Phụ kiện (Màn hình, Chuột...)",22,21,1,0.045454545454545456,True
+1877,ct136279933,train,"Máy ảnh, máy quay",19,18,1,0.05263157894736842,True
+1878,ct136122732,train,Máy tính để bàn,30,29,1,0.03333333333333333,True
+1879,ct134948895,train,Máy tính để bàn,34,34,0,0.0,True
+1880,ct112600412,train,Điện thoại,185,151,34,0.1837837837837838,True
+1881,ct136241977,train,"Máy ảnh, máy quay",56,55,1,0.017857142857142856,True
+1882,ct136330762,train,Laptop,152,139,13,0.08552631578947369,True
+1883,ct115637167,train,"Tivi, Âm thanh",64,57,7,0.109375,True
+1884,ct136299388,train,Linh kiện máy tính,23,23,0,0.0,True
+1885,ct136201330,train,"Phụ kiện (Màn hình, Chuột...)",101,100,1,0.009900990099009901,True
+1886,ct136326607,train,"Tivi, Âm thanh",30,30,0,0.0,True
+1887,ct135685366,train,"Phụ kiện (Màn hình, Chuột...)",66,65,1,0.015151515151515152,True
+1888,ct136311785,train,"Máy ảnh, máy quay",41,40,1,0.024390243902439025,True
+1889,ct136338533,train,Điện thoại,72,72,0,0.0,True
+1890,ct136287681,train,Máy tính bảng,25,25,0,0.0,True
+1891,ct136205370,test,Máy tính để bàn,43,40,3,0.06976744186046512,True
+1892,ct136333483,train,Laptop,51,51,0,0.0,True
+1893,ct136311758,train,Linh kiện máy tính,29,27,2,0.06896551724137931,True
+1894,ct136301330,train,"Phụ kiện (Màn hình, Chuột...)",37,37,0,0.0,True
+1895,ct136307102,train,Máy tính để bàn,66,59,7,0.10606060606060606,True
+1896,ct136163442,train,Máy tính để bàn,35,35,0,0.0,True
+1897,ct136326660,dev,"Tivi, Âm thanh",40,36,4,0.1,True
+1898,ct136262188,dev,"Tivi, Âm thanh",24,23,1,0.041666666666666664,True
+1899,ct136322479,test,Laptop,67,65,2,0.029850746268656716,True
+1900,ct109891206,train,Điện thoại,200,190,10,0.05,True
+1901,ct136331139,train,"Phụ kiện (Màn hình, Chuột...)",39,39,0,0.0,True
+1902,ct117161225,train,Máy tính để bàn,151,148,3,0.019867549668874173,True
+1903,ct135784451,train,Laptop,65,64,1,0.015384615384615385,True
+1904,ct136279014,train,Máy tính để bàn,39,36,3,0.07692307692307693,True
+1905,ct136334442,train,Laptop,46,45,1,0.021739130434782608,True
+1906,ct136278166,dev,"Máy ảnh, máy quay",19,17,2,0.10526315789473684,True
+1907,ct136211348,train,"Tivi, Âm thanh",141,128,13,0.09219858156028368,True
+1908,ct136123212,train,Máy tính để bàn,46,45,1,0.021739130434782608,True
+1909,ct128308144,train,"Tivi, Âm thanh",204,197,7,0.03431372549019608,True
+1910,ct136206721,dev,Điện thoại,83,80,3,0.03614457831325301,True
+1911,ct136303983,dev,"Tivi, Âm thanh",39,35,4,0.10256410256410256,True
+1912,ct136288564,test,Máy tính để bàn,23,23,0,0.0,True
+1913,ct136341281,test,Laptop,41,38,3,0.07317073170731707,True
+1914,ct136339544,dev,Linh kiện máy tính,38,38,0,0.0,True
+1915,ct136323845,train,Linh kiện máy tính,103,102,1,0.009708737864077669,True
+1916,ct135965897,train,"Tivi, Âm thanh",33,32,1,0.030303030303030304,True
+1917,ct136256521,train,Máy tính bảng,37,36,1,0.02702702702702703,True
+1918,ct135699460,train,Laptop,24,23,1,0.041666666666666664,True
+1919,ct136184934,train,Máy tính để bàn,48,43,5,0.10416666666666667,True
+1920,ct136317149,train,Linh kiện máy tính,40,39,1,0.025,True
+1921,ct136241668,train,"Máy ảnh, máy quay",22,20,2,0.09090909090909091,True
+1922,ct136257780,train,"Máy ảnh, máy quay",35,35,0,0.0,True
+1923,ct136239399,dev,"Máy ảnh, máy quay",26,26,0,0.0,True
+1924,ct136297796,train,"Phụ kiện (Màn hình, Chuột...)",30,28,2,0.06666666666666667,True
+1925,ct136298679,train,Máy tính để bàn,109,104,5,0.045871559633027525,True
+1926,ct136323840,train,Laptop,24,24,0,0.0,True
+1927,ct136322729,train,"Phụ kiện (Màn hình, Chuột...)",18,17,1,0.05555555555555555,True
+1928,ct136312109,train,Linh kiện máy tính,31,31,0,0.0,True
+1929,ct136258930,train,"Máy ảnh, máy quay",67,67,0,0.0,True
+1930,ct136323827,test,"Máy ảnh, máy quay",33,29,4,0.12121212121212122,True
+1931,ct136196002,train,Máy tính để bàn,116,107,9,0.07758620689655173,True
+1932,ct136321678,test,"Máy ảnh, máy quay",27,27,0,0.0,True
+1933,ct136307785,test,"Phụ kiện (Màn hình, Chuột...)",114,98,16,0.14035087719298245,True
+1934,ct136295125,train,"Phụ kiện (Màn hình, Chuột...)",24,23,1,0.041666666666666664,True
+1935,ct136328087,train,"Phụ kiện (Màn hình, Chuột...)",37,37,0,0.0,True
+1936,ct136268661,train,Máy tính bảng,27,26,1,0.037037037037037035,True
+1937,ct129538578,train,Máy tính để bàn,137,135,2,0.014598540145985401,True
+1938,ct136341674,train,Điện thoại,65,37,28,0.4307692307692308,True
+1939,ct136315972,test,Linh kiện máy tính,49,44,5,0.10204081632653061,True
+1940,ct136181910,test,Máy tính để bàn,103,99,4,0.038834951456310676,True
+1941,ct136272073,train,Máy tính bảng,57,55,2,0.03508771929824561,True
+1942,ct136318869,train,Linh kiện máy tính,21,21,0,0.0,True
+1943,ct136287817,dev,"Phụ kiện (Màn hình, Chuột...)",74,63,11,0.14864864864864866,True
+1944,ct136338241,train,"Tivi, Âm thanh",20,20,0,0.0,True
+1945,ct136203167,test,Máy tính để bàn,38,38,0,0.0,True
+1946,ct136326141,train,Linh kiện máy tính,26,23,3,0.11538461538461539,True
+1947,ct136270283,train,Laptop,167,146,21,0.12574850299401197,True
+1948,ct136306301,train,"Phụ kiện (Màn hình, Chuột...)",93,70,23,0.24731182795698925,True
+1949,ct136259753,train,"Máy ảnh, máy quay",18,16,2,0.1111111111111111,True
+1950,ct136305758,train,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+1951,ct118330977,train,Laptop,212,194,18,0.08490566037735849,True
+1952,ct136265703,test,Máy tính bảng,20,20,0,0.0,True
+1953,ct136296918,train,"Phụ kiện (Màn hình, Chuột...)",24,22,2,0.08333333333333333,True
+1954,ct136327101,train,"Phụ kiện (Màn hình, Chuột...)",21,21,0,0.0,True
+1955,ct136314082,train,"Máy ảnh, máy quay",41,41,0,0.0,True
+1956,ct136247218,dev,Máy tính bảng,60,59,1,0.016666666666666666,True
+1957,ct136298100,train,Máy tính để bàn,34,33,1,0.029411764705882353,True
+1958,ct136268698,train,"Máy ảnh, máy quay",61,58,3,0.04918032786885246,True
+1959,ct136319582,train,Linh kiện máy tính,32,31,1,0.03125,True
+1960,ct136325543,train,Laptop,89,86,3,0.033707865168539325,True
+1961,ct136332527,train,"Phụ kiện (Màn hình, Chuột...)",41,34,7,0.17073170731707318,True
+1962,ct136330233,train,Linh kiện máy tính,24,24,0,0.0,True
+1963,ct128981769,train,Điện thoại,78,77,1,0.01282051282051282,True
+1964,ct135285656,train,Điện thoại,34,34,0,0.0,True
+1965,ct136092307,dev,Linh kiện máy tính,24,19,5,0.20833333333333334,True
+1966,ct135704776,train,Máy tính để bàn,86,85,1,0.011627906976744186,True
+1967,ct135368451,test,"Máy ảnh, máy quay",49,42,7,0.14285714285714285,True
+1968,ct136148747,train,Máy tính để bàn,13,13,0,0.0,True
+1969,ct136301918,train,Laptop,181,178,3,0.016574585635359115,True
+1970,ct136268678,train,"Máy ảnh, máy quay",22,22,0,0.0,True
+1971,ct136153119,train,Máy tính bảng,43,42,1,0.023255813953488372,True
+1972,ct136327340,train,"Tivi, Âm thanh",57,54,3,0.05263157894736842,True
+1973,ct136322262,test,"Phụ kiện (Màn hình, Chuột...)",24,23,1,0.041666666666666664,True
+1974,ct136183850,dev,Máy tính bảng,53,52,1,0.018867924528301886,True
+1975,ct136307570,train,"Phụ kiện (Màn hình, Chuột...)",51,48,3,0.058823529411764705,True
+1976,ct136093030,train,Laptop,69,65,4,0.057971014492753624,True
+1977,ct136318336,train,Linh kiện máy tính,61,60,1,0.01639344262295082,True
+1978,ct136249684,train,"Máy ảnh, máy quay",90,90,0,0.0,True
+1979,ct136258693,train,Máy tính bảng,65,60,5,0.07692307692307693,True
+1980,ct136240047,train,Máy tính bảng,18,17,1,0.05555555555555555,True
+1981,ct136332414,train,Laptop,44,44,0,0.0,True
+1982,ct136308038,test,Linh kiện máy tính,45,42,3,0.06666666666666667,True
+1983,ct136323809,train,"Phụ kiện (Màn hình, Chuột...)",42,41,1,0.023809523809523808,True
+1984,ct136307872,test,Linh kiện máy tính,50,45,5,0.1,True
+1985,ct136274321,dev,"Máy ảnh, máy quay",39,39,0,0.0,True
+1986,ct136337237,dev,Laptop,111,105,6,0.05405405405405406,True
+1987,ct111236557,train,Laptop,211,211,0,0.0,True
+1988,ct136307013,train,"Phụ kiện (Màn hình, Chuột...)",36,36,0,0.0,True
+1989,ct136320884,train,Laptop,62,60,2,0.03225806451612903,True
+1990,ct135859427,train,Laptop,43,40,3,0.06976744186046512,True
+1991,ct123263864,dev,Máy tính bảng,23,21,2,0.08695652173913043,True
+1992,ct136297765,train,"Phụ kiện (Màn hình, Chuột...)",37,36,1,0.02702702702702703,True
+1993,ct136325533,train,"Phụ kiện (Màn hình, Chuột...)",35,35,0,0.0,True
+1994,ct136277502,train,"Máy ảnh, máy quay",43,42,1,0.023255813953488372,True
+1995,ct136326878,train,"Tivi, Âm thanh",25,25,0,0.0,True
+1996,ct136140353,train,"Máy ảnh, máy quay",44,44,0,0.0,True
+1997,ct136321897,test,"Phụ kiện (Màn hình, Chuột...)",34,32,2,0.058823529411764705,True
+1998,ct134815517,train,Linh kiện máy tính,38,35,3,0.07894736842105263,True
+1999,ct136116858,train,Linh kiện máy tính,23,23,0,0.0,True
+2000,ct136283230,train,Máy tính bảng,32,32,0,0.0,True
+2001,ct136301844,train,"Phụ kiện (Màn hình, Chuột...)",20,20,0,0.0,True
+2002,ct136319852,dev,"Máy ảnh, máy quay",68,67,1,0.014705882352941176,True
+2003,ct136291021,train,"Phụ kiện (Màn hình, Chuột...)",77,71,6,0.07792207792207792,True
+2004,ct136322801,train,"Phụ kiện (Màn hình, Chuột...)",43,41,2,0.046511627906976744,True
+2005,ct136338991,train,Linh kiện máy tính,35,34,1,0.02857142857142857,True
+2006,ct136329497,train,Laptop,41,30,11,0.2682926829268293,True
+2007,ct135360593,dev,Điện thoại,62,58,4,0.06451612903225806,True
+2008,ct136297916,test,"Phụ kiện (Màn hình, Chuột...)",40,38,2,0.05,True
+2009,ct135676525,train,"Máy ảnh, máy quay",24,24,0,0.0,True
+2010,ct136250096,dev,"Máy ảnh, máy quay",46,46,0,0.0,True
+2011,ct136339373,train,Điện thoại,21,19,2,0.09523809523809523,True
+2012,ct135371292,train,"Phụ kiện (Màn hình, Chuột...)",24,24,0,0.0,True
+2013,ct135432613,train,"Tivi, Âm thanh",42,41,1,0.023809523809523808,True
+2014,ct136252801,dev,"Máy ảnh, máy quay",49,48,1,0.02040816326530612,True
+2015,ct136335040,train,"Tivi, Âm thanh",19,19,0,0.0,True
+2016,ct135998489,dev,Laptop,21,21,0,0.0,True
+2017,ct135991187,dev,"Tivi, Âm thanh",27,27,0,0.0,True
+2018,ct136316655,train,Linh kiện máy tính,25,25,0,0.0,True
+2019,ct136326326,test,"Tivi, Âm thanh",27,26,1,0.037037037037037035,True
+2020,ct136263371,train,"Máy ảnh, máy quay",26,25,1,0.038461538461538464,True
+2021,ct136325259,train,"Phụ kiện (Màn hình, Chuột...)",19,17,2,0.10526315789473684,True
+2022,ct136341320,train,Điện thoại,123,120,3,0.024390243902439025,True
+2023,ct136310249,test,Linh kiện máy tính,145,142,3,0.020689655172413793,True
+2024,ct136259548,train,Máy tính bảng,23,23,0,0.0,True
+2025,ct136250095,train,"Máy ảnh, máy quay",45,44,1,0.022222222222222223,True
+2026,ct136158537,train,Máy tính để bàn,69,60,9,0.13043478260869565,True
+2027,ct136335062,train,"Tivi, Âm thanh",21,18,3,0.14285714285714285,True
+2028,ct133705453,test,Máy tính để bàn,33,32,1,0.030303030303030304,True
+2029,ct136231179,train,Máy tính bảng,46,46,0,0.0,True
+2030,ct133350525,train,"Máy ảnh, máy quay",65,61,4,0.06153846153846154,True
+2031,ct135986547,train,Laptop,35,35,0,0.0,True
+2032,ct136287573,train,"Máy ảnh, máy quay",67,63,4,0.05970149253731343,True
+2033,ct136286761,train,Máy tính bảng,28,27,1,0.03571428571428571,True
+2034,ct136340431,train,Điện thoại,42,38,4,0.09523809523809523,True
+2035,ct136325141,dev,Laptop,28,27,1,0.03571428571428571,True
+2036,ct121062420,train,Máy tính bảng,117,117,0,0.0,True
+2037,ct136311334,train,"Máy ảnh, máy quay",19,17,2,0.10526315789473684,True
+2038,ct136344403,train,Laptop,23,21,2,0.08695652173913043,True
+2039,ct136145877,dev,Máy tính để bàn,131,118,13,0.09923664122137404,True
+2040,ct136293916,dev,Máy tính để bàn,150,150,0,0.0,True
+2041,ct136326261,test,Linh kiện máy tính,18,16,2,0.1111111111111111,True
+2042,ct123973847,dev,"Tivi, Âm thanh",106,73,33,0.3113207547169811,True
+2043,ct136313759,dev,Linh kiện máy tính,41,39,2,0.04878048780487805,True
+2044,ct136305005,dev,"Phụ kiện (Màn hình, Chuột...)",25,19,6,0.24,True
+2045,ct136053436,train,"Phụ kiện (Màn hình, Chuột...)",100,93,7,0.07,True
+2046,ct136339276,dev,Điện thoại,72,71,1,0.013888888888888888,True
+2047,ct136305151,train,Linh kiện máy tính,28,27,1,0.03571428571428571,True
+2048,ct136339769,train,Điện thoại,34,33,1,0.029411764705882353,True
+2049,ct136341336,train,"Tivi, Âm thanh",27,27,0,0.0,True
+2050,ct136206825,train,Máy tính để bàn,229,227,2,0.008733624454148471,True
+2051,ct136286372,dev,"Phụ kiện (Màn hình, Chuột...)",36,34,2,0.05555555555555555,True
+2052,ct136252863,train,"Máy ảnh, máy quay",21,21,0,0.0,True
+2053,ct136294042,train,"Phụ kiện (Màn hình, Chuột...)",16,16,0,0.0,True
+2054,ct135356692,train,Máy tính bảng,55,53,2,0.03636363636363636,True
+2055,ct136220708,train,Máy tính để bàn,28,26,2,0.07142857142857142,True
+2056,ct136256914,train,"Máy ảnh, máy quay",47,47,0,0.0,True
+2057,ct133770704,dev,"Tivi, Âm thanh",55,53,2,0.03636363636363636,True
+2058,ct136210088,train,Laptop,35,35,0,0.0,True
+2059,ct136333972,train,Laptop,36,35,1,0.027777777777777776,True
+2060,ct135318228,train,Laptop,158,154,4,0.02531645569620253,True
+2061,ct136344520,test,Laptop,191,180,11,0.05759162303664921,True
+2062,ct135826535,train,Laptop,62,60,2,0.03225806451612903,True
+2063,ct124652042,train,Laptop,37,36,1,0.02702702702702703,True
+2064,ct136078663,test,"Máy ảnh, máy quay",33,30,3,0.09090909090909091,True
+2065,ct136254358,dev,"Máy ảnh, máy quay",30,30,0,0.0,True
+2066,ct136286723,train,"Phụ kiện (Màn hình, Chuột...)",36,34,2,0.05555555555555555,True
+2067,ct136225463,train,Máy tính để bàn,63,56,7,0.1111111111111111,True
+2068,ct136311836,train,"Máy ảnh, máy quay",16,15,1,0.0625,True
+2069,ct136303654,train,"Phụ kiện (Màn hình, Chuột...)",49,49,0,0.0,True
+2070,ct136262249,dev,"Máy ảnh, máy quay",93,80,13,0.13978494623655913,True
+2071,ct136327102,train,Linh kiện máy tính,46,46,0,0.0,True
+2072,ct136308016,dev,Laptop,43,40,3,0.06976744186046512,True
+2073,ct135744546,train,Điện thoại,41,41,0,0.0,True
+2074,ct136328319,dev,"Phụ kiện (Màn hình, Chuột...)",18,15,3,0.16666666666666666,True
+2075,ct136300910,train,"Phụ kiện (Màn hình, Chuột...)",36,36,0,0.0,True
+2076,ct134628456,train,Laptop,17,16,1,0.058823529411764705,True
+2077,ct136334120,train,"Tivi, Âm thanh",36,36,0,0.0,True
+2078,ct136129227,test,Điện thoại,13,13,0,0.0,True
+2079,ct136328588,train,"Tivi, Âm thanh",27,25,2,0.07407407407407407,True
+2080,ct136026784,train,"Phụ kiện (Màn hình, Chuột...)",29,28,1,0.034482758620689655,True
+2081,ct136114610,train,"Phụ kiện (Màn hình, Chuột...)",64,62,2,0.03125,True
+2082,ct136340113,train,Laptop,32,32,0,0.0,True
+2083,ct136126669,test,Laptop,90,86,4,0.044444444444444446,True
+2084,ct136333099,train,Laptop,56,56,0,0.0,True
+2085,ct136336685,train,"Tivi, Âm thanh",27,24,3,0.1111111111111111,True
+2086,ct136307841,train,"Phụ kiện (Màn hình, Chuột...)",15,13,2,0.13333333333333333,True
+2087,ct136334411,train,Linh kiện máy tính,67,63,4,0.05970149253731343,True
+2088,ct136317645,train,Linh kiện máy tính,19,19,0,0.0,True
+2089,ct136333897,train,"Phụ kiện (Màn hình, Chuột...)",38,35,3,0.07894736842105263,True
+2090,ct135709908,test,Laptop,211,210,1,0.004739336492890996,True
+2091,ct136334789,train,"Tivi, Âm thanh",17,17,0,0.0,True
+2092,ct136322657,test,"Phụ kiện (Màn hình, Chuột...)",47,46,1,0.02127659574468085,True
+2093,ct136338587,dev,Điện thoại,70,66,4,0.05714285714285714,True
+2094,ct136024475,test,Laptop,102,99,3,0.029411764705882353,True
+2095,ct136322295,train,Laptop,26,26,0,0.0,True
+2096,ct129888368,dev,Máy tính bảng,39,39,0,0.0,True
+2097,ct134954441,train,"Tivi, Âm thanh",28,25,3,0.10714285714285714,True
+2098,ct136247126,train,Máy tính bảng,37,36,1,0.02702702702702703,True
+2099,ct136281622,train,"Phụ kiện (Màn hình, Chuột...)",20,19,1,0.05,True
+2100,ct136310403,train,Linh kiện máy tính,28,27,1,0.03571428571428571,True
+2101,ct136269216,train,"Máy ảnh, máy quay",100,100,0,0.0,True
+2102,ct134768069,train,Điện thoại,67,67,0,0.0,True
+2103,ct136339062,test,Điện thoại,22,20,2,0.09090909090909091,True
+2104,ct136334816,train,"Tivi, Âm thanh",29,28,1,0.034482758620689655,True
+2105,ct136299752,test,Máy tính để bàn,32,29,3,0.09375,True
+2106,ct136341215,train,Điện thoại,43,37,6,0.13953488372093023,True
+2107,ct136308030,test,"Phụ kiện (Màn hình, Chuột...)",119,104,15,0.12605042016806722,True
+2108,ct136330395,train,Linh kiện máy tính,62,50,12,0.1935483870967742,True
+2109,ct136336148,test,"Tivi, Âm thanh",45,36,9,0.2,True
+2110,ct136338918,dev,Điện thoại,23,22,1,0.043478260869565216,True
+2111,ct136279369,train,"Máy ảnh, máy quay",143,133,10,0.06993006993006994,True
+2112,ct135004646,test,"Tivi, Âm thanh",49,40,9,0.1836734693877551,True
+2113,ct136326287,test,"Tivi, Âm thanh",48,44,4,0.08333333333333333,True
+2114,ct136336197,test,Laptop,79,78,1,0.012658227848101266,True
+2115,ct136277189,train,"Phụ kiện (Màn hình, Chuột...)",41,40,1,0.024390243902439025,True
+2116,ct136338212,test,"Tivi, Âm thanh",26,23,3,0.11538461538461539,True
+2117,ct136336847,train,Laptop,25,25,0,0.0,True
+2118,ct136329169,train,Linh kiện máy tính,22,22,0,0.0,True
+2119,ct136287840,train,"Máy ảnh, máy quay",48,45,3,0.0625,True
+2120,ct136286278,train,"Máy ảnh, máy quay",22,20,2,0.09090909090909091,True
+2121,ct136325602,test,Linh kiện máy tính,12,12,0,0.0,True
+2122,ct136322958,train,"Máy ảnh, máy quay",43,42,1,0.023255813953488372,True
+2123,ct136151445,dev,Máy tính để bàn,43,41,2,0.046511627906976744,True
+2124,ct136299594,train,"Phụ kiện (Màn hình, Chuột...)",32,31,1,0.03125,True
+2125,ct136245412,train,Máy tính bảng,29,29,0,0.0,True
+2126,ct136273104,test,"Máy ảnh, máy quay",20,18,2,0.1,True
+2127,ct136245173,train,"Máy ảnh, máy quay",16,16,0,0.0,True
+2128,ct136326430,dev,Laptop,22,18,4,0.18181818181818182,True
+2129,ct134822865,train,Laptop,119,116,3,0.025210084033613446,True
+2130,ct136341144,train,Điện thoại,28,25,3,0.10714285714285714,True
+2131,ct136324126,train,"Phụ kiện (Màn hình, Chuột...)",69,63,6,0.08695652173913043,True
+2132,ct136126025,train,Máy tính để bàn,83,79,4,0.04819277108433735,True
+2133,ct136326085,train,Linh kiện máy tính,17,17,0,0.0,True
+2134,ct136285469,test,"Phụ kiện (Màn hình, Chuột...)",50,46,4,0.08,True
+2135,ct136323803,test,Laptop,78,76,2,0.02564102564102564,True
+2136,ct136282280,train,"Phụ kiện (Màn hình, Chuột...)",38,38,0,0.0,True
+2137,ct136291689,dev,"Phụ kiện (Màn hình, Chuột...)",87,81,6,0.06896551724137931,True
+2138,ct136284665,dev,Máy tính để bàn,79,79,0,0.0,True
+2139,ct136231897,train,Laptop,55,55,0,0.0,True
+2140,ct136277653,test,"Phụ kiện (Màn hình, Chuột...)",16,12,4,0.25,True
+2141,ct136341424,train,Điện thoại,47,45,2,0.0425531914893617,True
+2142,ct136224294,train,Máy tính để bàn,54,53,1,0.018518518518518517,True
+2143,ct136338766,train,Điện thoại,38,38,0,0.0,True
+2144,ct136255576,test,Máy tính bảng,94,87,7,0.07446808510638298,True
+2145,ct136295396,train,"Phụ kiện (Màn hình, Chuột...)",73,70,3,0.0410958904109589,True
+2146,ct136303843,train,Linh kiện máy tính,21,19,2,0.09523809523809523,True
+2147,ct134748496,train,Máy tính bảng,20,20,0,0.0,True
+2148,ct136281513,train,Máy tính bảng,121,117,4,0.03305785123966942,True
+2149,ct136250504,test,"Máy ảnh, máy quay",153,143,10,0.06535947712418301,True
+2150,ct136288514,dev,"Phụ kiện (Màn hình, Chuột...)",82,72,10,0.12195121951219512,True
+2151,ct136255625,train,"Máy ảnh, máy quay",42,41,1,0.023809523809523808,True
+2152,ct136328516,train,"Tivi, Âm thanh",19,18,1,0.05263157894736842,True
+2153,ct136343603,train,Laptop,80,74,6,0.075,True
+2154,ct136296404,train,Linh kiện máy tính,35,35,0,0.0,True
+2155,ct136341328,train,Điện thoại,24,24,0,0.0,True
+2156,ct136315742,train,Linh kiện máy tính,39,39,0,0.0,True
+2157,ct136260075,train,Máy tính bảng,61,60,1,0.01639344262295082,True
+2158,ct136341684,train,Điện thoại,35,35,0,0.0,True
+2159,ct136323451,train,Laptop,99,97,2,0.020202020202020204,True
+2160,ct131964009,train,Linh kiện máy tính,142,139,3,0.02112676056338028,True
+2161,ct136340489,test,Điện thoại,44,35,9,0.20454545454545456,True
+2162,ct136306510,train,"Phụ kiện (Màn hình, Chuột...)",25,25,0,0.0,True
+2163,ct136268664,train,"Máy ảnh, máy quay",66,63,3,0.045454545454545456,True
+2164,ct136340623,train,Điện thoại,19,17,2,0.10526315789473684,True
+2165,ct136331362,train,"Phụ kiện (Màn hình, Chuột...)",34,31,3,0.08823529411764706,True
+2166,ct136328514,test,Laptop,36,35,1,0.027777777777777776,True
+2167,ct136286594,train,Máy tính bảng,48,47,1,0.020833333333333332,True
+2168,ct136319962,train,"Máy ảnh, máy quay",36,33,3,0.08333333333333333,True
+2169,ct120092533,train,Điện thoại,182,182,0,0.0,True
+2170,ct136284694,train,Máy tính để bàn,82,82,0,0.0,True
+2171,ct136339741,train,Điện thoại,15,14,1,0.06666666666666667,True
+2172,ct136341948,test,Điện thoại,26,26,0,0.0,True
+2173,ct136282008,train,"Phụ kiện (Màn hình, Chuột...)",19,18,1,0.05263157894736842,True
+2174,ct136227536,train,Máy tính bảng,43,38,5,0.11627906976744186,True
+2175,ct136327055,test,"Tivi, Âm thanh",23,18,5,0.21739130434782608,True
+2176,ct136338512,dev,Linh kiện máy tính,38,37,1,0.02631578947368421,True
+2177,ct136264231,train,Máy tính bảng,102,101,1,0.00980392156862745,True
+2178,ct135658319,test,Điện thoại,101,100,1,0.009900990099009901,True
+2179,ct136293758,train,"Phụ kiện (Màn hình, Chuột...)",27,26,1,0.037037037037037035,True
+2180,ct136283014,train,Máy tính bảng,63,60,3,0.047619047619047616,True
+2181,ct136294010,train,Máy tính bảng,110,103,7,0.06363636363636363,True
+2182,ct136328161,dev,"Phụ kiện (Màn hình, Chuột...)",20,18,2,0.1,True
+2183,ct136306566,test,"Phụ kiện (Màn hình, Chuột...)",209,187,22,0.10526315789473684,True
+2184,ct136324359,train,Linh kiện máy tính,20,17,3,0.15,True
+2185,ct136271491,test,Máy tính bảng,65,59,6,0.09230769230769231,True
+2186,ct136339834,train,Điện thoại,33,32,1,0.030303030303030304,True
+2187,ct136326166,train,Laptop,179,178,1,0.00558659217877095,True
+2188,ct136319654,train,Laptop,66,66,0,0.0,True
+2189,ct136326700,train,Linh kiện máy tính,21,19,2,0.09523809523809523,True
+2190,ct136319472,train,Linh kiện máy tính,26,26,0,0.0,True
+2191,ct136324259,train,"Phụ kiện (Màn hình, Chuột...)",39,37,2,0.05128205128205128,True
+2192,ct136324084,train,Linh kiện máy tính,105,105,0,0.0,True
+2193,ct136336074,train,Laptop,35,33,2,0.05714285714285714,True
+2194,ct136341824,train,Điện thoại,25,25,0,0.0,True
+2195,ct136305434,test,"Máy ảnh, máy quay",45,42,3,0.06666666666666667,True
+2196,ct136313334,dev,Linh kiện máy tính,24,20,4,0.16666666666666666,True
+2197,ct136335671,train,Linh kiện máy tính,77,76,1,0.012987012987012988,True
+2198,ct136283902,train,"Phụ kiện (Màn hình, Chuột...)",41,39,2,0.04878048780487805,True
+2199,ct136167976,train,Laptop,45,45,0,0.0,True
+2200,ct136344481,train,Laptop,23,21,2,0.08695652173913043,True
+2201,ct136312019,test,Linh kiện máy tính,70,65,5,0.07142857142857142,True
+2202,ct135952248,train,Điện thoại,22,21,1,0.045454545454545456,True
+2203,ct136285653,train,Laptop,32,30,2,0.0625,True
+2204,ct136324435,train,Laptop,29,28,1,0.034482758620689655,True
+2205,ct136327502,train,"Phụ kiện (Màn hình, Chuột...)",21,21,0,0.0,True
+2206,ct136342634,train,"Tivi, Âm thanh",25,23,2,0.08,True
+2207,ct125014684,dev,Điện thoại,91,88,3,0.03296703296703297,True
+2208,ct135589809,train,Máy tính bảng,51,49,2,0.0392156862745098,True
+2209,ct136051732,train,Điện thoại,22,22,0,0.0,True
+2210,ct136257092,train,Máy tính bảng,25,25,0,0.0,True
+2211,ct136324364,dev,Laptop,33,33,0,0.0,True
+2212,ct136307478,dev,"Phụ kiện (Màn hình, Chuột...)",19,14,5,0.2631578947368421,True
+2213,ct136318229,dev,Linh kiện máy tính,41,40,1,0.024390243902439025,True
+2214,ct136111932,train,Máy tính để bàn,45,45,0,0.0,True
+2215,ct126458817,train,Máy tính để bàn,207,207,0,0.0,True
+2216,ct136331891,test,Laptop,74,60,14,0.1891891891891892,True
+2217,ct136300019,dev,Linh kiện máy tính,29,27,2,0.06896551724137931,True
+2218,ct136274488,train,"Máy ảnh, máy quay",49,49,0,0.0,True
+2219,ct133843006,train,Điện thoại,63,54,9,0.14285714285714285,True
+2220,ct135693984,train,"Tivi, Âm thanh",38,37,1,0.02631578947368421,True
+2221,ct127585310,dev,Laptop,92,85,7,0.07608695652173914,True
+2222,ct136211124,train,Máy tính để bàn,27,27,0,0.0,True
+2223,ct135567906,train,Máy tính bảng,76,76,0,0.0,True
+2224,ct136327334,dev,Laptop,37,36,1,0.02702702702702703,True
+2225,ct136267638,train,Máy tính bảng,44,43,1,0.022727272727272728,True
+2226,ct136310194,train,Linh kiện máy tính,147,145,2,0.013605442176870748,True
+2227,ct136178697,train,Máy tính để bàn,117,110,7,0.05982905982905983,True
+2228,ct136323932,train,Laptop,21,19,2,0.09523809523809523,True
+2229,ct136242449,train,Máy tính bảng,37,37,0,0.0,True
+2230,ct135969113,test,Máy tính để bàn,122,105,17,0.13934426229508196,True
+2231,ct136300430,train,Điện thoại,32,32,0,0.0,True
+2232,ct136305769,train,"Phụ kiện (Màn hình, Chuột...)",22,22,0,0.0,True
+2233,ct136324741,train,"Máy ảnh, máy quay",28,26,2,0.07142857142857142,True
+2234,ct136013598,dev,Laptop,73,65,8,0.1095890410958904,True
+2235,ct136301264,test,"Phụ kiện (Màn hình, Chuột...)",33,30,3,0.09090909090909091,True
+2236,ct136291909,dev,Máy tính để bàn,63,58,5,0.07936507936507936,True
+2237,ct136322231,train,Laptop,61,61,0,0.0,True
+2238,ct136308771,train,"Phụ kiện (Màn hình, Chuột...)",36,35,1,0.027777777777777776,True
+2239,ct136297741,test,"Phụ kiện (Màn hình, Chuột...)",20,16,4,0.2,True
+2240,ct130427558,test,Máy tính để bàn,183,177,6,0.03278688524590164,True
+2241,ct136297653,train,Máy tính để bàn,45,43,2,0.044444444444444446,True
+2242,ct136295046,train,"Phụ kiện (Màn hình, Chuột...)",41,41,0,0.0,True
+2243,ct136253827,train,"Máy ảnh, máy quay",18,16,2,0.1111111111111111,True
+2244,ct136275016,train,Máy tính bảng,25,25,0,0.0,True
+2245,ct136220413,train,Laptop,47,47,0,0.0,True
+2246,ct136298108,dev,"Phụ kiện (Màn hình, Chuột...)",25,22,3,0.12,True
+2247,ct136297906,train,"Phụ kiện (Màn hình, Chuột...)",35,35,0,0.0,True
+2248,ct136293564,test,Máy tính bảng,45,41,4,0.08888888888888889,True
+2249,ct135854747,train,Máy tính bảng,40,40,0,0.0,True
+2250,ct136281394,train,Laptop,116,111,5,0.04310344827586207,True
+2251,ct136332899,train,Laptop,100,99,1,0.01,True
+2252,ct136302782,test,Linh kiện máy tính,59,57,2,0.03389830508474576,True
+2253,ct136324282,train,Linh kiện máy tính,34,32,2,0.058823529411764705,True
+2254,ct136324457,train,Laptop,73,70,3,0.0410958904109589,True
+2255,ct136280477,train,"Phụ kiện (Màn hình, Chuột...)",30,30,0,0.0,True
+2256,ct136313841,train,"Tivi, Âm thanh",59,56,3,0.05084745762711865,True
+2257,ct136320652,dev,Điện thoại,25,22,3,0.12,True
+2258,ct136325536,train,"Phụ kiện (Màn hình, Chuột...)",32,30,2,0.0625,True
+2259,ct136255489,train,"Tivi, Âm thanh",27,25,2,0.07407407407407407,True
+2260,ct136341715,train,Điện thoại,68,60,8,0.11764705882352941,True
+2261,ct134851775,train,Máy tính bảng,25,25,0,0.0,True
+2262,ct136289779,dev,"Phụ kiện (Màn hình, Chuột...)",53,43,10,0.18867924528301888,True
+2263,ct136282142,train,"Phụ kiện (Màn hình, Chuột...)",43,43,0,0.0,True
+2264,ct136304152,train,Laptop,76,74,2,0.02631578947368421,True
+2265,ct136316540,dev,Linh kiện máy tính,32,26,6,0.1875,True
+2266,ct136174659,train,Máy tính để bàn,236,224,12,0.05084745762711865,True
+2267,ct136339339,test,Điện thoại,63,59,4,0.06349206349206349,True
+2268,ct136286860,train,Máy tính bảng,48,48,0,0.0,True
+2269,ct136312378,dev,Máy tính để bàn,73,67,6,0.0821917808219178,True
+2270,ct136269197,test,"Máy ảnh, máy quay",97,93,4,0.041237113402061855,True
+2271,ct136338936,train,Điện thoại,42,42,0,0.0,True
+2272,ct136083084,train,Laptop,90,88,2,0.022222222222222223,True
+2273,ct136341852,test,Điện thoại,43,41,2,0.046511627906976744,True
+2274,ct136326976,train,"Tivi, Âm thanh",62,59,3,0.04838709677419355,True
+2275,ct136250098,train,"Máy ảnh, máy quay",47,47,0,0.0,True
+2276,ct135666208,train,Laptop,149,148,1,0.006711409395973154,True
+2277,ct136251919,dev,"Máy ảnh, máy quay",31,26,5,0.16129032258064516,True
+2278,ct136133185,dev,Máy tính để bàn,45,44,1,0.022222222222222223,True
+2279,ct136276034,dev,Máy tính để bàn,34,33,1,0.029411764705882353,True
+2280,ct136344875,train,Laptop,45,41,4,0.08888888888888889,True
+2281,ct135882990,train,Máy tính để bàn,100,96,4,0.04,True
+2282,ct136305076,train,"Máy ảnh, máy quay",38,38,0,0.0,True
+2283,ct136305167,train,Linh kiện máy tính,19,19,0,0.0,True
+2284,ct136285563,dev,Máy tính bảng,37,36,1,0.02702702702702703,True
+2285,ct136308259,train,"Phụ kiện (Màn hình, Chuột...)",43,42,1,0.023255813953488372,True
+2286,ct136316200,train,"Máy ảnh, máy quay",19,17,2,0.10526315789473684,True
+2287,ct133315615,train,Máy tính để bàn,92,91,1,0.010869565217391304,True
+2288,ct136337679,test,Điện thoại,32,32,0,0.0,True
+2289,ct134662386,train,"Tivi, Âm thanh",57,56,1,0.017543859649122806,True
+2290,ct135991088,test,Laptop,14,14,0,0.0,True
+2291,ct124580740,train,"Máy ảnh, máy quay",63,62,1,0.015873015873015872,True
+2292,ct136130213,train,Máy tính để bàn,27,27,0,0.0,True
+2293,ct136317341,train,"Máy ảnh, máy quay",22,22,0,0.0,True
+2294,ct136283951,train,"Phụ kiện (Màn hình, Chuột...)",46,46,0,0.0,True
+2295,ct136216427,test,Máy tính để bàn,59,49,10,0.1694915254237288,True
+2296,ct135960776,test,Điện thoại,42,41,1,0.023809523809523808,True
+2297,ct136258228,dev,"Máy ảnh, máy quay",74,70,4,0.05405405405405406,True
+2298,ct136313844,test,"Máy ảnh, máy quay",43,39,4,0.09302325581395349,True
+2299,ct136175711,train,Máy tính bảng,42,42,0,0.0,True
+2300,ct134162948,dev,Laptop,143,130,13,0.09090909090909091,True
+2301,ct136321401,test,Laptop,85,78,7,0.08235294117647059,True
+2302,ct136342532,train,"Tivi, Âm thanh",61,53,8,0.13114754098360656,True
+2303,ct136296145,test,Máy tính để bàn,62,58,4,0.06451612903225806,True
+2304,ct135161693,test,"Tivi, Âm thanh",59,48,11,0.1864406779661017,True
+2305,ct136325370,train,"Phụ kiện (Màn hình, Chuột...)",53,17,36,0.6792452830188679,True
+2306,ct136327090,train,Linh kiện máy tính,45,45,0,0.0,True
+2307,ct136131056,train,"Máy ảnh, máy quay",79,78,1,0.012658227848101266,True
+2308,ct136277354,train,Laptop,167,165,2,0.011976047904191617,True
+2309,ct136134530,train,Máy tính để bàn,54,53,1,0.018518518518518517,True
+2310,ct136310099,dev,"Máy ảnh, máy quay",39,38,1,0.02564102564102564,True
+2311,ct136287027,train,"Máy ảnh, máy quay",42,41,1,0.023809523809523808,True
+2312,ct136343107,train,Laptop,82,81,1,0.012195121951219513,True
+2313,ct136340932,test,"Tivi, Âm thanh",40,34,6,0.15,True
+2314,ct122255986,train,Máy tính để bàn,36,34,2,0.05555555555555555,True
+2315,ct136175634,train,Laptop,163,161,2,0.012269938650306749,True
+2316,ct136323198,test,Laptop,57,54,3,0.05263157894736842,True
+2317,ct136090742,train,"Tivi, Âm thanh",17,17,0,0.0,True
+2318,ct136324285,train,Laptop,39,38,1,0.02564102564102564,True
+2319,ct136303687,test,"Phụ kiện (Màn hình, Chuột...)",16,15,1,0.0625,True
+2320,ct136321975,test,Laptop,45,43,2,0.044444444444444446,True
+2321,ct136212176,train,Máy tính để bàn,90,88,2,0.022222222222222223,True
+2322,ct131797516,test,Laptop,168,163,5,0.02976190476190476,True
+2323,ct136326213,train,"Phụ kiện (Màn hình, Chuột...)",14,12,2,0.14285714285714285,True
+2324,ct136295336,train,Máy tính bảng,37,36,1,0.02702702702702703,True
+2325,ct136328550,train,"Tivi, Âm thanh",20,18,2,0.1,True
+2326,ct136343368,train,"Tivi, Âm thanh",18,14,4,0.2222222222222222,True
+2327,ct136276176,train,"Máy ảnh, máy quay",92,87,5,0.05434782608695652,True
+2328,ct135166000,test,Laptop,78,72,6,0.07692307692307693,True
+2329,ct135249026,train,"Tivi, Âm thanh",72,65,7,0.09722222222222222,True
+2330,ct136301362,test,"Phụ kiện (Màn hình, Chuột...)",61,60,1,0.01639344262295082,True
+2331,ct136307991,train,"Máy ảnh, máy quay",42,42,0,0.0,True
+2332,ct136304820,train,Máy tính để bàn,18,18,0,0.0,True
+2333,ct131017070,train,Laptop,37,37,0,0.0,True
+2334,ct136029520,dev,Linh kiện máy tính,82,79,3,0.036585365853658534,True
+2335,ct136330991,train,"Tivi, Âm thanh",73,68,5,0.0684931506849315,True
+2336,ct136283958,train,"Máy ảnh, máy quay",48,47,1,0.020833333333333332,True
+2337,ct136329100,train,Linh kiện máy tính,21,21,0,0.0,True
+2338,ct136339185,test,Điện thoại,82,79,3,0.036585365853658534,True
+2339,ct136345461,train,Laptop,56,53,3,0.05357142857142857,True
+2340,ct136182503,test,Máy tính để bàn,57,57,0,0.0,True
+2341,ct136300890,test,Linh kiện máy tính,52,50,2,0.038461538461538464,True
+2342,ct136328400,test,"Tivi, Âm thanh",33,31,2,0.06060606060606061,True
+2343,ct136222319,dev,Linh kiện máy tính,70,65,5,0.07142857142857142,True
+2344,ct136279589,train,Máy tính bảng,17,16,1,0.058823529411764705,True
+2345,ct136340133,train,Điện thoại,63,60,3,0.047619047619047616,True
+2346,ct118310237,train,Máy tính để bàn,163,160,3,0.018404907975460124,True
+2347,ct136338811,train,"Tivi, Âm thanh",21,18,3,0.14285714285714285,True
+2348,ct136331851,train,Laptop,47,47,0,0.0,True
+2349,ct136258988,dev,Máy tính bảng,24,24,0,0.0,True
+2350,ct136292933,dev,"Phụ kiện (Màn hình, Chuột...)",128,111,17,0.1328125,True
+2351,ct136020997,train,Điện thoại,32,31,1,0.03125,True
+2352,ct136160493,train,Máy tính để bàn,77,69,8,0.1038961038961039,True
+2353,ct136262276,dev,"Máy ảnh, máy quay",42,38,4,0.09523809523809523,True
+2354,ct136314813,test,Linh kiện máy tính,36,36,0,0.0,True
+2355,ct136336861,test,"Tivi, Âm thanh",28,22,6,0.21428571428571427,True
+2356,ct136266686,train,Máy tính bảng,35,34,1,0.02857142857142857,True
+2357,ct136234191,test,Máy tính bảng,34,34,0,0.0,True
+2358,ct136341217,train,Điện thoại,62,62,0,0.0,True
+2359,ct136165052,test,Máy tính để bàn,50,50,0,0.0,True
+2360,ct135861628,train,"Phụ kiện (Màn hình, Chuột...)",18,18,0,0.0,True
+2361,ct136327064,test,Laptop,30,29,1,0.03333333333333333,True
+2362,ct136325689,train,"Phụ kiện (Màn hình, Chuột...)",34,34,0,0.0,True
+2363,ct136284038,train,Điện thoại,25,24,1,0.04,True
+2364,ct136153961,train,Máy tính để bàn,83,78,5,0.060240963855421686,True
+2365,ct136310361,train,"Máy ảnh, máy quay",94,86,8,0.0851063829787234,True
+2366,ct136199139,train,Máy tính để bàn,43,39,4,0.09302325581395349,True
+2367,ct136300869,train,"Phụ kiện (Màn hình, Chuột...)",36,35,1,0.027777777777777776,True
+2368,ct136342445,train,Laptop,39,39,0,0.0,True
+2369,ct136151508,train,"Máy ảnh, máy quay",52,48,4,0.07692307692307693,True
+2370,ct135707437,train,Máy tính để bàn,87,87,0,0.0,True
+2371,ct136288627,train,"Máy ảnh, máy quay",29,28,1,0.034482758620689655,True
+2372,ct136323916,train,"Phụ kiện (Màn hình, Chuột...)",48,47,1,0.020833333333333332,True
+2373,ct136306786,train,"Máy ảnh, máy quay",24,22,2,0.08333333333333333,True
+2374,ct135464287,train,Laptop,179,179,0,0.0,True
+2375,ct136306168,train,"Phụ kiện (Màn hình, Chuột...)",41,38,3,0.07317073170731707,True
+2376,ct136241192,train,Máy tính bảng,48,45,3,0.0625,True
+2377,ct136246748,dev,Laptop,52,48,4,0.07692307692307693,True
+2378,ct136288220,train,"Máy ảnh, máy quay",31,30,1,0.03225806451612903,True
+2379,ct136188852,train,Máy tính để bàn,77,76,1,0.012987012987012988,True
+2380,ct136327817,train,Laptop,36,35,1,0.027777777777777776,True
+2381,ct116503651,train,Máy tính để bàn,47,37,10,0.2127659574468085,True
+2382,ct136295589,train,Máy tính bảng,73,73,0,0.0,True
+2383,ct136088775,train,Máy tính bảng,49,48,1,0.02040816326530612,True
+2384,ct136340376,test,Điện thoại,32,30,2,0.0625,True
+2385,ct136266755,train,Máy tính bảng,21,20,1,0.047619047619047616,True
+2386,ct133641856,train,Laptop,119,118,1,0.008403361344537815,True
+2387,ct136240167,train,"Máy ảnh, máy quay",26,24,2,0.07692307692307693,True
+2388,ct136174369,test,Máy tính để bàn,105,98,7,0.06666666666666667,True
+2389,ct135455411,train,Máy tính bảng,50,50,0,0.0,True
+2390,ct136322630,train,"Phụ kiện (Màn hình, Chuột...)",44,42,2,0.045454545454545456,True
+2391,ct136268126,train,Máy tính bảng,202,153,49,0.24257425742574257,True
+2392,ct136248746,train,"Phụ kiện (Màn hình, Chuột...)",15,15,0,0.0,True
+2393,ct135006243,train,Điện thoại,204,199,5,0.024509803921568627,True
+2394,ct136341132,train,Điện thoại,181,174,7,0.03867403314917127,True
+2395,ct136304829,train,"Phụ kiện (Màn hình, Chuột...)",40,40,0,0.0,True
+2396,ct136037460,train,Laptop,88,84,4,0.045454545454545456,True
+2397,ct136282823,train,"Máy ảnh, máy quay",27,26,1,0.037037037037037035,True
+2398,ct136286170,train,Máy tính để bàn,73,71,2,0.0273972602739726,True
+2399,ct136305296,train,Linh kiện máy tính,47,46,1,0.02127659574468085,True
+2400,ct136340485,train,Điện thoại,28,26,2,0.07142857142857142,True
+2401,ct136324223,train,Linh kiện máy tính,34,34,0,0.0,True
+2402,ct136308289,train,"Phụ kiện (Màn hình, Chuột...)",51,49,2,0.0392156862745098,True
+2403,ct135877074,train,Linh kiện máy tính,55,53,2,0.03636363636363636,True
+2404,ct135272006,train,Linh kiện máy tính,29,28,1,0.034482758620689655,True
+2405,ct136340875,train,Điện thoại,32,31,1,0.03125,True
+2406,ct136300317,dev,Máy tính để bàn,37,37,0,0.0,True
+2407,ct136239004,train,Máy tính bảng,23,23,0,0.0,True
+2408,ct136231747,train,Máy tính để bàn,25,24,1,0.04,True
+2409,ct136322939,train,"Máy ảnh, máy quay",53,53,0,0.0,True
+2410,ct136285064,train,"Máy ảnh, máy quay",15,13,2,0.13333333333333333,True
+2411,ct136344212,train,Laptop,114,111,3,0.02631578947368421,True
+2412,ct136099563,train,Laptop,120,108,12,0.1,True
+2413,ct136340594,train,Điện thoại,42,39,3,0.07142857142857142,True
+2414,ct136194199,train,Máy tính để bàn,23,22,1,0.043478260869565216,True
+2415,ct136211286,train,Laptop,48,46,2,0.041666666666666664,True
+2416,ct136260017,train,Máy tính bảng,37,37,0,0.0,True
+2417,ct136308540,train,"Máy ảnh, máy quay",22,22,0,0.0,True
+2418,ct136306431,train,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+2419,ct136321023,train,Linh kiện máy tính,36,36,0,0.0,True
+2420,ct134005580,train,Laptop,177,173,4,0.022598870056497175,True
+2421,ct136239831,train,"Máy ảnh, máy quay",53,52,1,0.018867924528301886,True
+2422,ct136289391,train,"Phụ kiện (Màn hình, Chuột...)",185,163,22,0.11891891891891893,True
+2423,ct136335131,train,Laptop,42,41,1,0.023809523809523808,True
+2424,ct136304041,train,"Phụ kiện (Màn hình, Chuột...)",43,41,2,0.046511627906976744,True
+2425,ct136339972,test,Điện thoại,38,38,0,0.0,True
+2426,ct111657750,test,Máy tính để bàn,176,167,9,0.05113636363636364,True
+2427,ct136199048,train,Máy tính để bàn,47,34,13,0.2765957446808511,True
+2428,ct136325039,test,"Máy ảnh, máy quay",22,22,0,0.0,True
+2429,ct136333587,train,"Phụ kiện (Màn hình, Chuột...)",20,20,0,0.0,True
+2430,ct136332502,train,"Phụ kiện (Màn hình, Chuột...)",20,20,0,0.0,True
+2431,ct136277709,train,"Máy ảnh, máy quay",22,21,1,0.045454545454545456,True
+2432,ct136315386,train,Linh kiện máy tính,145,141,4,0.027586206896551724,True
+2433,ct136323112,train,"Máy ảnh, máy quay",17,17,0,0.0,True
+2434,ct136317795,train,Linh kiện máy tính,22,22,0,0.0,True
+2435,ct134911469,train,Máy tính để bàn,52,49,3,0.057692307692307696,True
+2436,ct136313865,dev,Máy tính để bàn,69,67,2,0.028985507246376812,True
+2437,ct136335790,test,Linh kiện máy tính,16,16,0,0.0,True
+2438,ct135853332,train,"Máy ảnh, máy quay",62,61,1,0.016129032258064516,True
+2439,ct135489554,train,Laptop,41,39,2,0.04878048780487805,True
+2440,ct136335621,dev,Laptop,46,45,1,0.021739130434782608,True
+2441,ct135573628,train,"Máy ảnh, máy quay",32,32,0,0.0,True
+2442,ct136332545,train,Laptop,64,61,3,0.046875,True
+2443,ct122324528,test,"Tivi, Âm thanh",141,114,27,0.19148936170212766,True
+2444,ct136341608,train,Điện thoại,45,44,1,0.022222222222222223,True
+2445,ct136331584,train,Laptop,199,195,4,0.020100502512562814,True
+2446,ct136274271,train,"Máy ảnh, máy quay",56,55,1,0.017857142857142856,True
+2447,ct136306801,train,Linh kiện máy tính,53,53,0,0.0,True
+2448,ct136333951,test,Linh kiện máy tính,67,65,2,0.029850746268656716,True
+2449,ct136310177,train,Linh kiện máy tính,134,133,1,0.007462686567164179,True
+2450,ct136325901,test,Laptop,36,30,6,0.16666666666666666,True
+2451,ct136189172,train,Máy tính để bàn,75,73,2,0.02666666666666667,True
+2452,ct136304388,dev,Linh kiện máy tính,56,50,6,0.10714285714285714,True
+2453,ct136266930,dev,"Máy ảnh, máy quay",32,31,1,0.03125,True
+2454,ct135283300,test,Linh kiện máy tính,49,42,7,0.14285714285714285,True
+2455,ct136342344,train,Laptop,61,61,0,0.0,True
+2456,ct136297332,train,"Phụ kiện (Màn hình, Chuột...)",16,16,0,0.0,True
+2457,ct136281485,train,Máy tính bảng,70,70,0,0.0,True
+2458,ct136330557,train,Linh kiện máy tính,37,36,1,0.02702702702702703,True
+2459,ct136324927,train,"Phụ kiện (Màn hình, Chuột...)",121,112,9,0.0743801652892562,True
+2460,ct136187799,train,Linh kiện máy tính,17,14,3,0.17647058823529413,True
+2461,ct136322384,train,Laptop,51,50,1,0.0196078431372549,True
+2462,ct135859573,train,"Máy ảnh, máy quay",27,26,1,0.037037037037037035,True
+2463,ct136323234,train,Laptop,33,33,0,0.0,True
+2464,ct136289043,train,"Phụ kiện (Màn hình, Chuột...)",41,39,2,0.04878048780487805,True
+2465,ct94543432,train,"Tivi, Âm thanh",111,109,2,0.018018018018018018,True
+2466,ct136344656,test,Laptop,37,34,3,0.08108108108108109,True
+2467,ct136276678,test,"Máy ảnh, máy quay",52,49,3,0.057692307692307696,True
+2468,ct136326682,train,Laptop,66,65,1,0.015151515151515152,True
+2469,ct136157718,dev,Máy tính để bàn,86,78,8,0.09302325581395349,True
+2470,ct136339798,train,Điện thoại,29,28,1,0.034482758620689655,True
+2471,ct136243775,dev,Máy tính bảng,34,34,0,0.0,True
+2472,ct136247763,train,"Máy ảnh, máy quay",16,16,0,0.0,True
+2473,ct136327839,train,Laptop,49,49,0,0.0,True
+2474,ct136264220,dev,Máy tính bảng,37,35,2,0.05405405405405406,True
+2475,ct136337222,dev,Laptop,19,14,5,0.2631578947368421,True
+2476,ct136316327,test,"Máy ảnh, máy quay",66,60,6,0.09090909090909091,True
+2477,ct136341164,dev,Điện thoại,38,33,5,0.13157894736842105,True
+2478,ct136312447,dev,"Máy ảnh, máy quay",33,28,5,0.15151515151515152,True
+2479,ct136322730,train,Laptop,44,43,1,0.022727272727272728,True
+2480,ct126358328,train,Điện thoại,51,47,4,0.0784313725490196,True
+2481,ct136269993,train,Máy tính bảng,53,51,2,0.03773584905660377,True
+2482,ct136302911,train,Laptop,80,79,1,0.0125,True
+2483,ct136342115,train,Điện thoại,14,13,1,0.07142857142857142,True
+2484,ct135967585,train,"Tivi, Âm thanh",26,25,1,0.038461538461538464,True
+2485,ct136281531,train,"Phụ kiện (Màn hình, Chuột...)",31,31,0,0.0,True
+2486,ct136295312,train,"Phụ kiện (Màn hình, Chuột...)",43,40,3,0.06976744186046512,True
+2487,ct136341165,test,Điện thoại,65,48,17,0.26153846153846155,True
+2488,ct136265751,train,"Máy ảnh, máy quay",41,41,0,0.0,True
+2489,ct136344891,train,Laptop,66,41,25,0.3787878787878788,True
+2490,ct136282082,train,Máy tính bảng,21,19,2,0.09523809523809523,True
+2491,ct136178358,dev,Máy tính để bàn,68,62,6,0.08823529411764706,True
+2492,ct135423100,dev,Máy tính bảng,178,167,11,0.06179775280898876,True
+2493,ct135651228,dev,Laptop,133,116,17,0.12781954887218044,True
+2494,ct136325823,train,Laptop,131,127,4,0.030534351145038167,True
+2495,ct136251143,train,"Máy ảnh, máy quay",22,20,2,0.09090909090909091,True
+2496,ct134893530,train,Máy tính bảng,183,182,1,0.00546448087431694,True
+2497,ct136307507,test,Linh kiện máy tính,21,18,3,0.14285714285714285,True
+2498,ct135620828,dev,Máy tính để bàn,161,155,6,0.037267080745341616,True
+2499,ct130637078,dev,Laptop,208,188,20,0.09615384615384616,True
