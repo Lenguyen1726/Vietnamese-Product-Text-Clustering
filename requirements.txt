@@ -11,3 +11,4 @@ pyvi
 wordcloud
 streamlit
 tabulate
+gensim==4.4.0
