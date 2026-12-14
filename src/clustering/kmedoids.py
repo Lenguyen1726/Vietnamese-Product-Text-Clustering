@@ -8,9 +8,16 @@ from sklearn.metrics import pairwise_distances
 
 class KMedoids:
 
-    def __init__(self, n_clusters=3, max_iter=100, random_state=None):
+    def __init__(
+        self,
+        n_clusters=3,
+        metric="cosine",
+        max_iter=100,
+        random_state=0
+    ):
 
         self.n_clusters = n_clusters
+        self.metric = metric
         self.max_iter = max_iter
         self.random_state = random_state
 
@@ -19,15 +26,60 @@ class KMedoids:
         self.labels_ = None
         self.inertia_ = None
 
+        # Kiem tra tham so
+        if (
+            isinstance(n_clusters, (bool, np.bool_))
+            or not isinstance(n_clusters, (int, np.integer))
+        ):
+            raise ValueError("n_clusters must be an integer.")
+
+        if n_clusters < 2:
+            raise ValueError("n_clusters must be at least 2.")
+
+        if (
+            isinstance(max_iter, (bool, np.bool_))
+            or not isinstance(max_iter, (int, np.integer))
+            or max_iter <= 0
+        ):
+            raise ValueError("max_iter must be a positive integer.")
+
+        if not isinstance(metric, str) or not metric:
+            raise ValueError("metric must be a non-empty string.")
+
+        if (
+            isinstance(random_state, (bool, np.bool_))
+            or (
+                random_state is not None
+                and not isinstance(random_state, (int, np.integer))
+            )
+        ):
+            raise ValueError("random_state must be an integer or None.")
+
+        if random_state is not None and random_state < 0:
+            raise ValueError("random_state must be non-negative.")
+
     # 1. Chuan hoa va kiem tra du lieu
     def _prepare_data(self, X):
 
         if issparse(X):
+
             X = csr_matrix(X, dtype=float)
+
             valid = np.isfinite(X.data).all()
+
+            # Tinh norm cua tung hang
+            row_norms = np.sqrt(
+                np.asarray(X.multiply(X).sum(axis=1)).ravel()
+            )
+
         else:
+
             X = np.asarray(X, dtype=float)
+
             valid = np.isfinite(X).all()
+
+            # Tinh norm cua tung hang
+            row_norms = np.linalg.norm(X, axis=1) if X.ndim == 2 else None
 
         if X.ndim != 2:
             raise ValueError("X must be a 2D matrix.")
@@ -36,20 +88,43 @@ class KMedoids:
             raise ValueError("X must not be empty.")
 
         if not valid:
-            raise ValueError("X contains invalid values.")
+            raise ValueError("X contains NaN or infinite values.")
 
-        if self.n_clusters < 1 or self.n_clusters > X.shape[0]:
-            raise ValueError("Invalid number of clusters.")
+        # Kiem tra vector 0 khi su dung Cosine Distance
+        if self.metric == "cosine":
+
+            zero_rows = np.where(row_norms <= 1e-12)[0]
+
+            if len(zero_rows) > 0:
+                raise ValueError(
+                    f"X contains {len(zero_rows)} zero vectors. "
+                    f"Invalid row indices: {zero_rows[:10].tolist()}. "
+                    "Cosine distance is undefined for zero vectors."
+                )
+
+        # Kiem tra so luong mau
+        if self.n_clusters >= X.shape[0]:
+            raise ValueError(
+                "n_clusters must be smaller than the number of samples."
+            )
 
         return X
 
-    # 2. Tinh Cosine Distance
+    # 2. Tinh Distance Matrix
     def _calculate_distance(self, X):
 
-        return pairwise_distances(
+        distance_matrix = pairwise_distances(
             X,
-            metric="cosine"
+            metric=self.metric
         )
+
+        # Dam bao Distance Matrix khong co NaN hoac Inf
+        if not np.isfinite(distance_matrix).all():
+            raise ValueError(
+                "Distance matrix contains NaN or infinite values."
+            )
+
+        return distance_matrix
 
     # 3. Khoi tao Medoids bang BUILD
     def _initialize_medoids(self, distance_matrix, rng):
@@ -194,8 +269,13 @@ class KMedoids:
         distances = pairwise_distances(
             X,
             self.medoid_vectors_,
-            metric="cosine"
+            metric=self.metric
         )
+
+        if not np.isfinite(distances).all():
+            raise ValueError(
+                "Prediction distance contains NaN or infinite values."
+            )
 
         return np.argmin(distances, axis=1)
 
@@ -207,11 +287,18 @@ class KMedoids:
         return self.labels_
 
 
-# 9. Ham fit_predict cap module de Runner goi truc tiep
-def fit_predict(X, n_clusters=3, max_iter=100, random_state=None):
+# 9. Ham fit_predict cap module
+def fit_predict(
+    X,
+    n_clusters=3,
+    metric="cosine",
+    max_iter=100,
+    random_state=0
+):
 
     model = KMedoids(
         n_clusters=n_clusters,
+        metric=metric,
         max_iter=max_iter,
         random_state=random_state
     )
