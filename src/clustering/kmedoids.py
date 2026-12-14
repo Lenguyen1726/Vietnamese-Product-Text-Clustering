@@ -250,7 +250,7 @@ class KMedoids:
         if self.medoid_vectors_ is None:
             raise ValueError("Model has not been fitted.")
 
-        X = self._prepare_data(X)
+        X = self._prepare_data(X, check_n_clusters=False)
 
         distances = pairwise_distances(
             X,
