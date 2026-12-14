@@ -43,8 +43,8 @@ class KMedoids:
         ):
             raise ValueError("max_iter must be a positive integer.")
 
-        if not isinstance(metric, str) or not metric:
-            raise ValueError("metric must be a non-empty string.")
+        if metric != "cosine":
+            raise ValueError("Only cosine distance is supported.")
 
         if (
             isinstance(random_state, (bool, np.bool_))
@@ -59,55 +59,41 @@ class KMedoids:
             raise ValueError("random_state must be non-negative.")
 
     # 1. Chuan hoa va kiem tra du lieu
-    def _prepare_data(self, X):
-
+    def _prepare_data(self, X, check_n_clusters=True):
         if issparse(X):
-
             X = csr_matrix(X, dtype=float)
-
             valid = np.isfinite(X.data).all()
-
-            # Tinh norm cua tung hang
             row_norms = np.sqrt(
                 np.asarray(X.multiply(X).sum(axis=1)).ravel()
             )
-
         else:
-
             X = np.asarray(X, dtype=float)
-
             valid = np.isfinite(X).all()
-
-            # Tinh norm cua tung hang
             row_norms = np.linalg.norm(X, axis=1) if X.ndim == 2 else None
-
+    
         if X.ndim != 2:
             raise ValueError("X must be a 2D matrix.")
-
+    
         if X.shape[0] == 0 or X.shape[1] == 0:
             raise ValueError("X must not be empty.")
-
+    
         if not valid:
             raise ValueError("X contains NaN or infinite values.")
-
-        # Kiem tra vector 0 khi su dung Cosine Distance
-        if self.metric == "cosine":
-
-            zero_rows = np.where(row_norms <= 1e-12)[0]
-
-            if len(zero_rows) > 0:
-                raise ValueError(
-                    f"X contains {len(zero_rows)} zero vectors. "
-                    f"Invalid row indices: {zero_rows[:10].tolist()}. "
-                    "Cosine distance is undefined for zero vectors."
-                )
-
-        # Kiem tra so luong mau
-        if self.n_clusters >= X.shape[0]:
+    
+        # Cosine distance không xác định với vector 0
+        zero_rows = np.where(row_norms <= 1e-12)[0]
+    
+        if len(zero_rows) > 0:
+            raise ValueError(
+                f"X contains zero vectors at rows: {zero_rows[:10].tolist()}."
+            )
+    
+        # Chỉ kiểm tra số lượng mẫu khi huấn luyện
+        if check_n_clusters and self.n_clusters >= X.shape[0]:
             raise ValueError(
                 "n_clusters must be smaller than the number of samples."
             )
-
+    
         return X
 
     # 2. Tinh Distance Matrix
@@ -290,10 +276,9 @@ class KMedoids:
 # 9. Ham fit_predict cap module
 def fit_predict(
     X,
-    n_clusters=3,
-    metric="cosine",
-    max_iter=100,
-    random_state=0
+    n_clusters: int,
+    metric: str="cosine",
+    random_state: int=0
 ):
 
     model = KMedoids(
