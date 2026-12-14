@@ -1,11 +1,10 @@
 """K-Means cho 3 loại vector bài đăng: TF-IDF, Word2Vec, PhoBERT.
 
-Quy trình cho mỗi loại vector:
-    1. Nạp ma trận + mapping, kiểm tra kích thước, thứ tự, NaN/Inf, vector rỗng.
-    2. Nối với splits.csv theo listing_id (không phụ thuộc thứ tự dòng).
-    3. Chuẩn hóa L2, fit K-Means trên tập train, gán nhãn dev bằng predict.
-    4. Khảo sát k = 2..10, chấm bằng clustering_metrics, chọn k tối ưu.
-    5. Xuất kmeans_labels.csv (k tối ưu của cả 3 loại vector) vào artifacts/vectors/.
+Có 2 cách dùng:
+    1. fit_predict(X, n_clusters, random_state=0): Runner gọi từng K và seed.
+       Hàm này KHÔNG tự chọn K, chỉ chạy đúng K được truyền vào.
+    2. run_kmeans_tfidf / run_kmeans_word2vec / run_kmeans_phobert:
+       khảo sát k = 2..10, chọn k tối ưu và xuất kmeans_labels.csv.
 
 Chạy từ thư mục gốc dự án:
     python -m src.clustering.kmeans
@@ -52,7 +51,7 @@ SEED = 0
 K_VALUES = range(2, 11)      # khảo sát k = 2..10
 MIN_CLUSTER_FRAC = 0.02      # cụm trên dev nhỏ hơn 2% số mẫu bị coi là không hợp lệ
 
-_BASE_PARAMS = dict(init="k-means++", n_init=20, max_iter=300, tol=1e-4, random_state=SEED)
+_BASE_PARAMS = dict(init="k-means++", n_init=20, max_iter=300, tol=1e-4)
 # Mỗi loại vector một bộ tham số riêng, có thể tinh chỉnh độc lập.
 KMEANS_PARAMS = {
     "tfidf": dict(_BASE_PARAMS),
@@ -68,6 +67,38 @@ class KMeansResult:
     model: KMeans
     survey: pd.DataFrame   # bảng chỉ số cho từng k
     labels: pd.DataFrame   # nhãn cụm (train + dev) của k tối ưu
+
+
+# ---------------------------------------------------------------------------
+# fit_predict: hàm để Runner gọi từng K và seed
+# ---------------------------------------------------------------------------
+def _fit_kmeans(X, n_clusters: int, random_state: int, params: dict,
+                normalize_input: bool = True) -> KMeans:
+    """Fit K-Means trên X. Dùng chung cho fit_predict và pipeline."""
+    n_samples = X.shape[0]
+    if getattr(X, "ndim", None) != 2:
+        raise ValueError("X phải là ma trận 2 chiều.")
+    if not 2 <= n_clusters < n_samples:
+        raise ValueError(f"n_clusters phải thỏa 2 <= n_clusters < số mẫu ({n_samples}), nhận được {n_clusters}.")
+    X_fit = normalize(X, norm="l2", axis=1, copy=True) if normalize_input else X
+    return KMeans(n_clusters=n_clusters, random_state=random_state, **params).fit(X_fit)
+
+
+def fit_predict(X, n_clusters: int, random_state: int = 0) -> np.ndarray:
+    """Chạy K-Means với đúng n_clusters và random_state được truyền vào.
+
+    Không tự chọn K: Runner quyết định K và seed, hàm chỉ fit và trả nhãn.
+
+    Args:
+        X: ma trận (n_samples, n_features), dense hoặc scipy sparse.
+        n_clusters: số cụm K.
+        random_state: seed.
+
+    Returns:
+        np.ndarray shape (n_samples,): cluster_id của từng dòng trong X.
+    """
+    model = _fit_kmeans(X, n_clusters, random_state, _BASE_PARAMS)
+    return model.labels_.astype(int)
 
 
 # ---------------------------------------------------------------------------
@@ -191,15 +222,16 @@ def _run_kmeans(name: str, k: int | None = None, k_values=K_VALUES) -> KMeansRes
     k=<int> -> chỉ fit đúng k đó (dùng khi đã biết k tốt nhất).
     """
     X, ids = load_vectors(name)
-    X = normalize(X, norm="l2", axis=1, copy=True)  # sparse hay dense đều dùng được
+    X = normalize(X, norm="l2", axis=1, copy=True)  # chuẩn hóa một lần duy nhất
     X_tr, ids_tr, X_dev, ids_dev = split_matrix(X, ids, load_splits())
     print(f"[{name}] train={X_tr.shape[0]} | dev={X_dev.shape[0]}")
 
     ks = [k] if k is not None else list(k_values)
     fits, rows = {}, []
     for kk in ks:
-        model = KMeans(n_clusters=kk, **KMEANS_PARAMS[name]).fit(X_tr)
-        lab_tr, lab_dev = model.labels_, model.predict(X_dev)
+        model = _fit_kmeans(X_tr, kk, SEED, KMEANS_PARAMS[name], normalize_input=False)
+        lab_tr = model.labels_
+        lab_dev = model.predict(X_dev)
         fits[kk] = (model, lab_tr, lab_dev)
         rows.append(_survey_row(name, kk, model, X_tr, lab_tr, X_dev, lab_dev))
     survey = pd.DataFrame(rows)
