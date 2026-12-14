@@ -1,5 +1,5 @@
-""" Starter file. Owner: TV4 – Ngọc Minh."""
 
+"""Starter file. Owner: TV4 – Ngọc Minh."""
 
 import numpy as np
 from scipy.sparse import issparse, csr_matrix
@@ -8,10 +8,11 @@ from sklearn.metrics import pairwise_distances
 
 class KMedoids:
 
-    def __init__(self, n_clusters=3, max_iter=100):
+    def __init__(self, n_clusters=3, max_iter=100, random_state=None):
 
         self.n_clusters = n_clusters
         self.max_iter = max_iter
+        self.random_state = random_state
 
         self.medoid_indices_ = None
         self.medoid_vectors_ = None
@@ -51,21 +52,19 @@ class KMedoids:
         )
 
     # 3. Khoi tao Medoids bang BUILD
-    def _initialize_medoids(self, distance_matrix):
+    def _initialize_medoids(self, distance_matrix, rng):
 
         n_samples = distance_matrix.shape[0]
 
-        # Chon Medoid dau tien
-        total_distance = distance_matrix.sum(axis=1)
-
-        first_medoid = np.argmin(total_distance)
+        # Chon Medoid dau tien ngau nhien
+        first_medoid = rng.integers(n_samples)
 
         medoids = [first_medoid]
 
         # Khoang cach gan nhat den Medoids hien tai
         nearest_distance = distance_matrix[:, first_medoid].copy()
 
-        # Tiep tuc chon cac Medoids con lai
+        # Tiep tuc chon cac Medoids con lai bang BUILD
         while len(medoids) < self.n_clusters:
 
             best_candidate = None
@@ -153,10 +152,16 @@ class KMedoids:
 
         X = self._prepare_data(X)
 
+        # Khoi tao bo sinh so ngau nhien
+        rng = np.random.default_rng(self.random_state)
+
         distance_matrix = self._calculate_distance(X)
 
         # BUILD
-        medoids = self._initialize_medoids(distance_matrix)
+        medoids = self._initialize_medoids(
+            distance_matrix,
+            rng
+        )
 
         # SWAP
         medoids = self._update_medoids(
@@ -200,3 +205,15 @@ class KMedoids:
         self.fit(X)
 
         return self.labels_
+
+
+# 9. Ham fit_predict cap module de Runner goi truc tiep
+def fit_predict(X, n_clusters=3, max_iter=100, random_state=None):
+
+    model = KMedoids(
+        n_clusters=n_clusters,
+        max_iter=max_iter,
+        random_state=random_state
+    )
+
+    return model.fit_predict(X)
