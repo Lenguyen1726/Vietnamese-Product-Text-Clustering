@@ -62,40 +62,36 @@ class KMedoids:
     def _prepare_data(self, X, check_n_clusters=True):
         if issparse(X):
             X = csr_matrix(X, dtype=float)
+            if X.ndim != 2:
+                raise ValueError("X must be a 2D matrix.")
+            if X.shape[0] == 0 or X.shape[1] == 0:
+                raise ValueError("X must not be empty.")
             valid = np.isfinite(X.data).all()
-            row_norms = np.sqrt(
-                np.asarray(X.multiply(X).sum(axis=1)).ravel()
-            )
+            row_norms = np.sqrt(np.asarray(X.multiply(X).sum(axis=1)).ravel())
         else:
             X = np.asarray(X, dtype=float)
+            if X.ndim != 2:
+                raise ValueError("X must be a 2D matrix.")
+            if X.shape[0] == 0 or X.shape[1] == 0:
+                raise ValueError("X must not be empty.")
             valid = np.isfinite(X).all()
-            row_norms = np.linalg.norm(X, axis=1) if X.ndim == 2 else None
-    
-        if X.ndim != 2:
-            raise ValueError("X must be a 2D matrix.")
-    
-        if X.shape[0] == 0 or X.shape[1] == 0:
-            raise ValueError("X must not be empty.")
-    
+            row_norms = np.linalg.norm(X, axis=1)
+
         if not valid:
             raise ValueError("X contains NaN or infinite values.")
-    
-        # Cosine distance không xác định với vector 0
+
         zero_rows = np.where(row_norms <= 1e-12)[0]
-    
         if len(zero_rows) > 0:
             raise ValueError(
                 f"X contains zero vectors at rows: {zero_rows[:10].tolist()}."
             )
-    
-        # Chỉ kiểm tra số lượng mẫu khi huấn luyện
+
         if check_n_clusters and self.n_clusters >= X.shape[0]:
             raise ValueError(
                 "n_clusters must be smaller than the number of samples."
             )
-    
-        return X
 
+        return X
     # 2. Tinh Distance Matrix
     def _calculate_distance(self, X):
 
@@ -167,44 +163,42 @@ class KMedoids:
 
     # 5. Cap nhat Medoids bang SWAP
     def _update_medoids(self, distance_matrix, medoids):
-
         n_samples = distance_matrix.shape[0]
+        medoids = list(medoids)
 
-        for iteration in range(self.max_iter):
+        for _ in range(self.max_iter):
+            medoid_dists = distance_matrix[:, medoids]
+            # Tim khoang cach gan nhat (d1) va gan nhi (d2) cho moi diem
+            sorted_idx = np.argsort(medoid_dists, axis=1)
+            nearest_pos = sorted_idx[:, 0]
+            d1 = medoid_dists[np.arange(n_samples), nearest_pos]
+            d2 = medoid_dists[np.arange(n_samples), sorted_idx[:, 1]]
 
-            current_distance = distance_matrix[:, medoids].min(axis=1)
-
-            current_cost = current_distance.sum()
-
+            current_cost = d1.sum()
             best_cost = current_cost
-            best_medoids = medoids.copy()
+            best_swap = None
 
-            # Thu thay tung Medoid bang diem chua duoc chon
+            medoid_set = set(medoids)
+            candidates = [c for c in range(n_samples) if c not in medoid_set]
+
             for position in range(self.n_clusters):
+                # Neu bo medoid o `position`, khoang cach tam thoi cua cac diem thuoc cum do se la d2
+                dist_without_pos = np.where(nearest_pos == position, d2, d1)
 
-                for candidate in range(n_samples):
-
-                    if candidate in medoids:
-                        continue
-
-                    new_medoids = medoids.copy()
-
-                    new_medoids[position] = candidate
-
-                    new_distance = distance_matrix[:, new_medoids].min(axis=1)
-
-                    new_cost = new_distance.sum()
+                for candidate in candidates:
+                    new_cost = np.minimum(
+                        dist_without_pos, distance_matrix[:, candidate]
+                    ).sum()
 
                     if new_cost < best_cost - 1e-10:
-
                         best_cost = new_cost
-                        best_medoids = new_medoids
+                        best_swap = (position, candidate)
 
-            # Dung neu khong con phep SWAP tot hon
-            if best_cost >= current_cost - 1e-10:
+            if best_swap is None:
                 break
 
-            medoids = best_medoids
+            pos, cand = best_swap
+            medoids[pos] = cand
 
         return medoids
 
