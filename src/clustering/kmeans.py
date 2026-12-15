@@ -4,7 +4,9 @@ Có 2 cách dùng:
     1. fit_predict(X, n_clusters, random_state=0): Runner gọi từng K và seed.
        Hàm này KHÔNG tự chọn K, chỉ chạy đúng K được truyền vào.
     2. run_kmeans_tfidf / run_kmeans_word2vec / run_kmeans_phobert:
-       khảo sát k = 2..10, chọn k tối ưu và xuất kmeans_labels.csv.
+       chạy K-Means với MỌI k = 2..10 cho một loại vector, xuất nhãn của
+       tất cả các k vào kmeans_labels.csv (3 vector x 9 k = 27 run).
+       Bảng khảo sát vẫn chỉ ra k tối ưu theo silhouette trên dev.
 
 Chạy từ thư mục gốc dự án:
     python -m src.clustering.kmeans
@@ -48,7 +50,7 @@ VECTOR_FILES = {
 # Cấu hình
 # ---------------------------------------------------------------------------
 SEED = 0
-K_VALUES = range(2, 11)      # khảo sát k = 2..10
+K_VALUES = range(2, 11)      # khảo sát và xuất nhãn cho k = 2..10
 MIN_CLUSTER_FRAC = 0.02      # cụm trên dev nhỏ hơn 2% số mẫu bị coi là không hợp lệ
 
 _BASE_PARAMS = dict(init="k-means++", n_init=20, max_iter=300, tol=1e-4)
@@ -63,10 +65,9 @@ KMEANS_PARAMS = {
 @dataclass
 class KMeansResult:
     vectorization: str
-    best_k: int
-    model: KMeans
+    best_k: int            # k tối ưu theo silhouette dev (chỉ để tham khảo)
     survey: pd.DataFrame   # bảng chỉ số cho từng k
-    labels: pd.DataFrame   # nhãn cụm (train + dev) của k tối ưu
+    labels: pd.DataFrame   # nhãn cụm (train + dev) của TẤT CẢ các k đã chạy
 
 
 # ---------------------------------------------------------------------------
@@ -157,7 +158,7 @@ def split_matrix(X, ids: np.ndarray, split_by_id: pd.Series):
 
 
 # ---------------------------------------------------------------------------
-# Khảo sát k và chọn k tối ưu
+# Khảo sát k
 # ---------------------------------------------------------------------------
 def _survey_row(name, k, model, X_tr, lab_tr, X_dev, lab_dev) -> dict:
     m_tr = compute_clustering_metrics(X_tr, lab_tr)
@@ -189,6 +190,7 @@ def select_best_k(survey: pd.DataFrame) -> int:
     """Chọn k có silhouette cosine trên dev cao nhất trong các k hợp lệ.
 
     Nếu hòa thì lấy k nhỏ hơn. Nếu không k nào hợp lệ thì xét tất cả k.
+    Chỉ dùng để tham khảo: nhãn của mọi k vẫn được xuất ra.
     """
     candidates = survey[survey["valid"]]
     if candidates.empty:
@@ -218,8 +220,8 @@ def _labels_frame(name, k, ids_tr, lab_tr, ids_dev, lab_dev) -> pd.DataFrame:
 def _run_kmeans(name: str, k: int | None = None, k_values=K_VALUES) -> KMeansResult:
     """Chạy K-Means cho một loại vector.
 
-    k=None  -> khảo sát toàn bộ k_values rồi chọn k tối ưu.
-    k=<int> -> chỉ fit đúng k đó (dùng khi đã biết k tốt nhất).
+    k=None  -> chạy mọi k trong k_values (mặc định 2..10), xuất nhãn của tất cả.
+    k=<int> -> chỉ chạy đúng k đó.
     """
     X, ids = load_vectors(name)
     X = normalize(X, norm="l2", axis=1, copy=True)  # chuẩn hóa một lần duy nhất
@@ -227,22 +229,21 @@ def _run_kmeans(name: str, k: int | None = None, k_values=K_VALUES) -> KMeansRes
     print(f"[{name}] train={X_tr.shape[0]} | dev={X_dev.shape[0]}")
 
     ks = [k] if k is not None else list(k_values)
-    fits, rows = {}, []
+    rows, label_frames = [], []
     for kk in ks:
         model = _fit_kmeans(X_tr, kk, SEED, KMEANS_PARAMS[name], normalize_input=False)
         lab_tr = model.labels_
         lab_dev = model.predict(X_dev)
-        fits[kk] = (model, lab_tr, lab_dev)
         rows.append(_survey_row(name, kk, model, X_tr, lab_tr, X_dev, lab_dev))
+        label_frames.append(_labels_frame(name, kk, ids_tr, lab_tr, ids_dev, lab_dev))
+
     survey = pd.DataFrame(rows)
-
+    labels = pd.concat(label_frames, ignore_index=True)
     best_k = k if k is not None else select_best_k(survey)
-    model, lab_tr, lab_dev = fits[best_k]
-    labels = _labels_frame(name, best_k, ids_tr, lab_tr, ids_dev, lab_dev)
 
-    print(f"[{name}] k tối ưu = {best_k}")
+    print(f"[{name}] đã chạy k = {ks} | k tối ưu theo silhouette dev = {best_k}")
     print(survey.drop(columns="vectorization").round(4).to_string(index=False), "\n")
-    return KMeansResult(name, best_k, model, survey, labels)
+    return KMeansResult(name, best_k, survey, labels)
 
 
 # ---------------------------------------------------------------------------
@@ -276,8 +277,9 @@ def main() -> None:
     labels.to_csv(LABELS_PATH, index=False, encoding="utf-8")
     survey.to_csv(SURVEY_PATH, index=False, encoding="utf-8")
 
-    print("[summary] k tối ưu:", {r.vectorization: r.best_k for r in results})
-    print(f"[save] {LABELS_PATH.relative_to(ROOT)}  ({len(labels):,} dòng)")
+    n_runs = labels["run_id"].nunique()
+    print("[summary] k tối ưu (tham khảo):", {r.vectorization: r.best_k for r in results})
+    print(f"[save] {LABELS_PATH.relative_to(ROOT)}  ({len(labels):,} dòng, {n_runs} run)")
     print(f"[save] {SURVEY_PATH.relative_to(ROOT)}")
 
 
