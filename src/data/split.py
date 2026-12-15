@@ -17,3 +17,20 @@ def split_data(df):
     result.loc[dev.index, "split"] = "dev"
     result.loc[test.index, "split"] = "test"
     return result
+
+
+def summarize_splits(splits):
+    """Bảng số bài theo (category_group x split) để kiểm tra phân tầng."""
+    table = splits.groupby(["category_group", "split"]).size().unstack(fill_value=0)
+    return table.reindex(columns=["train", "dev", "test"], fill_value=0)
+
+
+def check_split_ratio(splits, tolerance=0.02):
+    """Kiểm tra tỉ lệ train/dev/test đúng cấu hình (sai số tolerance). Ném ValueError nếu lệch."""
+    ratios = splits["split"].value_counts(normalize=True)
+    expected = {"train": config.TRAIN_SIZE, "dev": config.DEV_SIZE, "test": config.TEST_SIZE}
+    for name, target in expected.items():
+        actual = float(ratios.get(name, 0.0))
+        if abs(actual - target) > tolerance:
+            raise ValueError(f"Tỉ lệ {name} = {actual:.3f}, lệch quá {tolerance} so với {target}")
+    return {name: round(float(ratios.get(name, 0.0)), 4) for name in expected}
