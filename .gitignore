@@ -21,4 +21,5 @@ dist/
 *.egg-info/
 
 # Generated experiment outputs
-artifacts/
+artifacts/*
+!artifacts/eda/
