@@ -1,0 +1,4 @@
+﻿vectorization,n_matrix_rows,n_valid_rows,n_invalid_rows,n_common_rows
+tfidf,2500,2500,0,2500
+word2vec,2500,2500,0,2500
+phobert,2500,2500,0,2500
