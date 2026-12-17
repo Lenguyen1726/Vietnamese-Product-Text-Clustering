@@ -1,3 +1,5 @@
+"""TV3 • Đánh giá cụm trên cùng tập ID. Xem hướng dẫn trong gói bàn giao."""
+
 from __future__ import annotations
 
 import argparse
@@ -16,131 +18,217 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from src.evaluation.clustering_metrics import compute_clustering_metrics
 from src.evaluation.experiment_comparison import (
-    aggregate_experiment_results,
+    EXPERIMENTS,
     best_k_by_experiment,
-    select_candidate_configuration,
+    save_comparison,
 )
 from src.utils.experiment_io import load_aligned_vectors, make_default_specs
 
-LOGGER = logging.getLogger("evaluate")
+LOGGER = logging.getLogger(__name__)
+KEY = ["vectorization", "algorithm", "k", "seed"]
+LABEL_COLS = ["run_id", "listing_id", "split", *KEY, "cluster_id"]
+DETAIL_COLS = [
+    "listing_id",
+    "cluster_id",
+    "a_i",
+    "b_i",
+    "silhouette",
+    "nearest_other_cluster",
+    "split",
+    *KEY,
+    "run_id",
+]
 
 
-def _parse_csv_list(value):
-    return [item.strip() for item in value.split(",") if item.strip()]
-
-
-def evaluate_labels(
-    aligned_vectors,
-    labels_frame: pd.DataFrame,
-    split: str = "dev",
-    working_memory: int = 256,
-):
-    required = {"listing_id", "split", "vectorization", "algorithm", "k", "seed", "cluster_id"}
-    missing = required - set(labels_frame.columns)
+def prepare_labels(frame):
+    missing = set(LABEL_COLS[1:]).difference(frame.columns)
     if missing:
-        raise ValueError(f"Cluster labels thiếu cột: {sorted(missing)}")
+        raise ValueError(f"Thiếu cột nhãn {sorted(missing)}.")
+    frame = frame.copy()
+    if frame[LABEL_COLS[1:]].isna().any().any():
+        raise ValueError("Nhãn có giá trị thiếu.")
+    for col in ["listing_id", "split", "algorithm", "vectorization"]:
+        frame[col] = frame[col].astype(str).str.strip()
+        if frame[col].eq("").any():
+            raise ValueError(f"Cột {col} có giá trị rỗng.")
+    frame["split"] = frame["split"].str.lower()
+    if not frame["split"].isin(["train", "dev", "test"]).all():
+        raise ValueError("Split lạ trong nhãn.")
+    for col in ["k", "seed", "cluster_id"]:
+        num = pd.to_numeric(frame[col], errors="raise")
+        if not np.isfinite(num).all() or (num % 1 != 0).any():
+            raise ValueError(f"{col} phải là số nguyên.")
+        frame[col] = num.astype(int)
+    if (
+        (frame.k < 2).any()
+        or (frame.seed < 0).any()
+        or not ((frame.cluster_id >= 0) & (frame.cluster_id < frame.k)).all()
+    ):
+        raise ValueError("K, seed hoặc cluster_id ngoài phạm vi.")
+    if "run_id" not in frame:
+        frame["run_id"] = (
+            frame.vectorization
+            + "_"
+            + frame.algorithm
+            + "_k"
+            + frame.k.astype(str)
+            + "_seed"
+            + frame.seed.astype(str)
+        )
+    if frame.run_id.isna().any() or frame.run_id.astype(str).str.strip().eq("").any():
+        raise ValueError("run_id rỗng.")
+    runs = frame[KEY + ["run_id"]].drop_duplicates()
+    if runs.duplicated(KEY).any() or runs.run_id.duplicated().any():
+        raise ValueError("Mỗi run_id phải ứng với duy nhất một tổ hợp, K và seed.")
+    if frame.duplicated(["run_id", "listing_id"]).any():
+        raise ValueError("Trùng listing_id trong một run.")
+    return frame[LABEL_COLS]
 
-    selected_labels = labels_frame.loc[labels_frame["split"].astype(str).str.lower() == split].copy()
-    if selected_labels.empty:
+
+def check_grid(frame):
+    """The published protocol is 81 configurations, 189 runs, train and dev only."""
+    expected = {
+        (v, alg, k, seed)
+        for v, alg in EXPERIMENTS
+        for k in range(2, 11)
+        for seed in ([0] if alg == "agglomerative" else [0, 1, 2])
+    }
+    actual = set(frame[KEY].drop_duplicates().itertuples(index=False, name=None))
+    if actual != expected:
         raise ValueError(
-            f"Không có labels cho split='{split}'. "
-            "Với test, chỉ chạy sau khi khóa cấu hình và dùng --include-test ở run_clustering.py."
+            f"Lưới 189 lượt thiếu {len(expected - actual)}, thừa {len(actual - expected)}."
         )
+    if set(frame.split) != {"train", "dev"}:
+        raise ValueError("Lưới Dev chỉ nhận Train và Dev.")
 
-    metrics_rows = []
-    negative_rows = []
 
-    for vectorization, (X, meta) in aligned_vectors.items():
-        vector_labels = selected_labels.loc[
-            selected_labels["vectorization"] == vectorization
-        ]
-        if vector_labels.empty:
-            continue
-        id_to_row = {
-            str(listing_id): index
-            for index, listing_id in enumerate(meta["listing_id"].astype(str).tolist())
-        }
+def _validate_runs(frame, aligned, split, full):
+    if frame.empty:
+        raise ValueError(f"Không có nhãn cho {split}.")
+    if not set(frame.vectorization).issubset(aligned):
+        raise ValueError("Thiếu ma trận cho một biểu diễn trong nhãn.")
+    for name, block in frame.groupby("vectorization"):
+        X, meta = aligned[name]
+        if len(meta) != X.shape[0] or meta.listing_id.duplicated().any():
+            raise ValueError(f"Mapping {name} sai kích thước hoặc trùng ID.")
+        split_map = meta.set_index(meta.listing_id.astype(str))["split"]
+        if not block.listing_id.map(split_map).eq(block.split).all():
+            raise ValueError(f"{name} có ID ngoài mapping hoặc sai split.")
+        # Per-run uniqueness plus exact split sizes prove equality of the ID sets.
+        sizes = block.groupby(["run_id", "split"]).size().unstack(fill_value=0)
+        for part in ["train", split] if full else [split]:
+            if part not in sizes or not sizes[part].eq(int(split_map.eq(part).sum())).all():
+                raise ValueError(f"{name} thiếu ID thuộc {part}.")
+        if full:
+            found = block[block.split == "train"].groupby(["run_id", "k"]).cluster_id.nunique()
+            if not found.eq(found.index.get_level_values("k")).all():
+                raise ValueError("Số cụm Train thực tế khác K.")
 
-        group_columns = ["algorithm", "k", "seed"]
-        for (algorithm, k, seed), group in vector_labels.groupby(group_columns):
-            group = group.drop_duplicates(subset=["listing_id"])
-            ids = [str(value) for value in group["listing_id"].tolist()]
-            missing_ids = [value for value in ids if value not in id_to_row]
-            if missing_ids:
-                LOGGER.warning(
-                    "Bỏ %d IDs không có vector hợp lệ cho %s: %s",
-                    len(missing_ids), vectorization, missing_ids[:5]
-                )
-            kept = [(listing_id, id_to_row[listing_id]) for listing_id in ids if listing_id in id_to_row]
-            if not kept:
-                continue
-            kept_ids = [item[0] for item in kept]
-            row_indices = [item[1] for item in kept]
-            labels_lookup = group.set_index("listing_id")["cluster_id"]
-            y = np.asarray([labels_lookup.loc[item] for item in kept_ids])
-            X_eval = X[row_indices]
 
-            started = time.perf_counter()
-            try:
-                metric_values, details = compute_clustering_metrics(
-                    X_eval,
-                    y,
-                    ids=kept_ids,
-                    working_memory=working_memory,
-                    return_samples=True,
-                )
-                status = metric_values.get("status", "ok")
-                error = metric_values.get("status_detail", "")
-            except Exception as exc:
-                metric_values = {
-                    "n_samples": len(kept_ids),
-                    "n_clusters": int(len(np.unique(y))),
-                    "compactness_cosine": np.nan,
-                    "separation_cosine": np.nan,
-                    "silhouette_cosine": np.nan,
-                    "n_singleton_clusters": np.nan,
-                    "n_singleton_samples": np.nan,
-                    "n_negative_silhouette": np.nan,
-                    "negative_silhouette_rate": np.nan,
-                }
-                details = pd.DataFrame()
-                status = "failed"
-                error = f"{type(exc).__name__}: {exc}"
-
-            row = {
+def _evaluate(aligned, frame, split, working_memory):
+    metrics, negatives = [], []
+    dev = frame.loc[frame.split.eq(split)]
+    lookup = {name: pd.Index(meta.listing_id.astype(str)) for name, (_, meta) in aligned.items()}
+    for key, group in dev.groupby(["run_id", *KEY], sort=False):
+        identity = dict(zip(["run_id", *KEY], key))
+        name, algorithm = key[1:3]
+        ids = group.listing_id.to_numpy()
+        X = aligned[name][0][lookup[name].get_indexer(ids)]
+        start = time.perf_counter()
+        values, details = compute_clustering_metrics(
+            X,
+            group.cluster_id.to_numpy(),
+            ids=ids,
+            working_memory=working_memory,
+            return_samples=True,
+        )
+        metrics.append(
+            {
+                **identity,
                 "split": split,
-                "vectorization": vectorization,
-                "algorithm": algorithm,
-                "k": int(k),
-                "seed": int(seed),
-                **metric_values,
-                "elapsed_seconds": float(time.perf_counter() - started),
-                "status": status,
-                "error": error,
+                "experiment_id": EXPERIMENTS.get((name, algorithm), ""),
+                **values,
+                "elapsed_seconds": time.perf_counter() - start,
+                "error": values["status_detail"],
             }
-            metrics_rows.append(row)
-
-            if not details.empty:
-                negative = details.loc[details["silhouette"] < 0].copy()
-                if not negative.empty:
-                    negative["split"] = split
-                    negative["vectorization"] = vectorization
-                    negative["algorithm"] = algorithm
-                    negative["k"] = int(k)
-                    negative["seed"] = int(seed)
-                    negative_rows.append(negative)
-
-    metrics_frame = pd.DataFrame(metrics_rows)
-    negative_frame = (
-        pd.concat(negative_rows, ignore_index=True)
-        if negative_rows else pd.DataFrame(
-            columns=[
-                "listing_id", "cluster_id", "a_i", "b_i", "silhouette",
-                "nearest_other_cluster", "split", "vectorization", "algorithm", "k", "seed"
-            ]
         )
+        if not details.empty:
+            neg = details.loc[details.silhouette < 0].copy()
+            if len(neg):
+                negatives.append(neg.assign(split=split, **identity))
+    negative = (
+        pd.concat(negatives, ignore_index=True)[DETAIL_COLS]
+        if negatives
+        else pd.DataFrame(columns=DETAIL_COLS)
     )
-    return metrics_frame, negative_frame
+    return pd.DataFrame(metrics), negative
+
+
+def evaluate_labels(aligned_vectors, labels_frame, split="dev", working_memory=256):
+    frame = prepare_labels(labels_frame)
+    _validate_runs(frame, aligned_vectors, split, False)
+    return _evaluate(aligned_vectors, frame, split, working_memory)
+
+
+def export_selected(frame, metrics, selection, output_dir):
+    candidate = selection["global_candidate"]
+    if candidate is None:
+        raise ValueError("Không có cấu hình Dev hợp lệ.")
+    pair = metrics.loc[
+        metrics.vectorization.eq(candidate["vectorization"])
+        & metrics.algorithm.eq(candidate["algorithm"])
+        & metrics.k.eq(candidate["k"])
+    ]
+    # Use seed 0 by protocol. Never maximize over seeds for handoff.
+    run = pair.sort_values("seed").iloc[0]
+    labels = frame[frame.run_id.eq(run.run_id) & frame.split.isin(["train", "dev"])].copy()
+    train = labels[labels.split.eq("train")]
+    labels.to_csv(output_dir / "selected_cluster_labels.csv", index=False, encoding="utf-8-sig")
+    if len(train):
+        train.to_csv(output_dir / "selected_train_labels.csv", index=False, encoding="utf-8-sig")
+    sizes = labels.groupby(["cluster_id", "split"]).size().unstack(fill_value=0)
+    sizes.to_csv(output_dir / "selected_cluster_sizes.csv", encoding="utf-8-sig")
+    selection.update(
+        {
+            "run_id": run.run_id,
+            "vectorization": run.vectorization,
+            "algorithm": run.algorithm,
+            "k": int(run.k),
+            "seed": int(run.seed),
+            "fit_split": "train" if len(train) else None,
+            "evaluation_metric": "cosine",
+            "normalization": "L2 per row",
+            "selection_seeds": sorted(pair.seed.astype(int).tolist()),
+            "selection_k_values": sorted(metrics.k.unique().tolist()),
+            "n_configurations": len(metrics[KEY[:3]].drop_duplicates()),
+            "n_evaluation_runs": len(metrics),
+            "cluster_ids": sorted(labels.cluster_id.unique().tolist()),
+            "labels_file": "selected_cluster_labels.csv",
+            "train_labels_file": "selected_train_labels.csv" if len(train) else None,
+            "n_train": len(train),
+            "n_dev": len(labels) - len(train),
+            "selected_run_dev": {
+                c: float(run[c])
+                for c in (
+                    "compactness_cosine",
+                    "separation_cosine",
+                    "silhouette_cosine",
+                    "negative_silhouette_rate",
+                )
+            },
+            "n_negative_dev": int(run.n_negative_silhouette),
+            "test_used_for_selection": False,
+            "assignment_rule": {
+                "kmeans": "nearest train centroid by Euclidean distance",
+                "agglomerative": "minimum mean cosine distance to train members",
+                "kmedoids": "nearest train medoid by cosine distance",
+            }.get(run.algorithm),
+        }
+    )
+    (output_dir / "selected_configuration.json").write_text(
+        json.dumps(selection, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8"
+    )
+    LOGGER.info("Selected %s on Dev", run.run_id)
 
 
 def build_arg_parser():
@@ -166,88 +254,110 @@ def build_arg_parser():
     )
     parser.add_argument("--working-memory", type=int, default=256)
     parser.add_argument("--no-common-only", action="store_true")
+    parser.add_argument(
+        "--require-full-grid",
+        action="store_true",
+        help="Check 189 runs and full Train/Dev coverage.",
+    )
+    parser.add_argument("--run-log", type=Path, help="Optional clustering_run_log.csv for timings.")
     return parser
 
 
 def main():
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s | %(message)s")
     args = build_arg_parser().parse_args()
-    if args.split == "test":
-        if not args.allow_test:
-            raise PermissionError(
-                "Không mở Test để chọn mô hình. Nếu đã khóa cấu hình trên Dev, "
-                "chạy lại với --allow-test và --dev-comparison."
-            )
-        if not args.dev_comparison:
-            raise ValueError("Test evaluation cần --dev-comparison để lấy K đã chọn trên Dev.")
-
+    if args.split == "test" and not (args.allow_test and args.dev_comparison):
+        raise PermissionError("Test cần --allow-test và --dev-comparison sau khi khóa cấu hình.")
+    if args.require_full_grid and (args.no_common_only or args.split != "dev"):
+        raise ValueError("Lưới đầy đủ chỉ so sánh trên danh sách ID Dev chung.")
     specs = make_default_specs(
-        args.tfidf_matrix, args.tfidf_mapping,
-        args.word2vec_matrix, args.word2vec_mapping,
-        args.phobert_matrix, args.phobert_mapping,
+        args.tfidf_matrix,
+        args.tfidf_mapping,
+        args.word2vec_matrix,
+        args.word2vec_mapping,
+        args.phobert_matrix,
+        args.phobert_mapping,
     )
-    vectorizations = _parse_csv_list(args.vectorizations)
+    names = [item.strip() for item in args.vectorizations.split(",") if item.strip()]
+    if not names or len(set(names)) != len(names):
+        raise ValueError("Danh sách vectorization trống hoặc trùng.")
     aligned, coverage, _ = load_aligned_vectors(
         specs,
         Path(args.splits),
-        vectorizations=vectorizations,
+        vectorizations=names,
         common_only=not args.no_common_only,
     )
-
-    labels_path = Path(args.labels_file)
-    if not labels_path.exists():
-        raise FileNotFoundError(f"Không tìm thấy cluster labels: {labels_path}")
-    labels_frame = pd.read_csv(labels_path, dtype={"listing_id": str})
+    if args.require_full_grid:
+        for name in names:
+            source = pd.read_csv(specs[name].mapping_path, dtype=str, keep_default_na=False)
+            if "row_index" in source and not np.array_equal(
+                pd.to_numeric(source.row_index).to_numpy(), np.arange(len(source))
+            ):
+                raise ValueError(f"Cần sắp mapping {name} theo row_index trước khi chạy.")
+            if name == "phobert" and (
+                "text_column" not in source or not source.text_column.eq("clean_text").all()
+            ):
+                raise ValueError("Cần đúng cặp vector và mapping PhoBERT dùng clean_text.")
+            if "has_vector" in source:
+                declared = source.has_vector.str.lower().isin(["true", "1", "yes"])
+                if source.loc[~declared, "listing_id"].isin(aligned[name][1].listing_id).any():
+                    raise ValueError(
+                        f"{name} có ID được đánh dấu thiếu vector trong danh sách chung."
+                    )
+    frame = prepare_labels(
+        pd.read_csv(args.labels_file, dtype={"listing_id": str}, keep_default_na=False)
+    )
+    if args.require_full_grid:
+        check_grid(frame)
+    frame = frame.loc[frame.vectorization.isin(names)].copy()
     if args.split == "test":
-        dev_comparison = pd.read_csv(args.dev_comparison)
-        best = best_k_by_experiment(dev_comparison)
-        if best.empty:
-            raise ValueError("Không tìm thấy K hợp lệ đã chọn trên Dev.")
-        best_keys = best[["vectorization", "algorithm", "k"]].drop_duplicates()
-        labels_frame = labels_frame.merge(
-            best_keys.assign(_keep=True),
-            on=["vectorization", "algorithm", "k"],
+        dev_best = best_k_by_experiment(pd.read_csv(args.dev_comparison))
+        if dev_best.empty:
+            raise ValueError("Thiếu cấu hình đã chọn trên Dev.")
+        frame = frame.loc[frame.seed.eq(0)].merge(
+            dev_best[KEY[:3]],
+            on=KEY[:3],
             how="inner",
             validate="many_to_one",
-        ).drop(columns=["_keep"])
-        # The main comparison table in section 3.2.4 uses seed 0;
-        # other random seeds may be reported separately in the appendix.
-        if "seed" in labels_frame.columns:
-            labels_frame = labels_frame.loc[
-                pd.to_numeric(labels_frame["seed"], errors="coerce").eq(0)
-            ].copy()
-
-    metrics, negative = evaluate_labels(
-        aligned,
-        labels_frame,
-        split=args.split,
-        working_memory=args.working_memory,
-    )
+        )
+    _validate_runs(frame, aligned, args.split, args.require_full_grid)
+    metrics, negative = _evaluate(aligned, frame, args.split, args.working_memory)
+    if args.run_log:
+        log = pd.read_csv(args.run_log)
+        if args.require_full_grid and (len(log) != 189 or not log.status.eq("ok").all()):
+            raise ValueError("Cần đủ 189 lượt phân cụm thành công trong log.")
+        times = log.loc[log.status.eq("ok"), ["run_id", *KEY, "elapsed_seconds"]]
+        metrics = metrics.merge(
+            times.rename(columns={"elapsed_seconds": "clustering_seconds"}),
+            on=["run_id", *KEY],
+            how="left",
+            validate="one_to_one",
+        )
+        if metrics.clustering_seconds.isna().any():
+            raise ValueError("Không khớp nhãn với log phân cụm.")
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
-    coverage.to_csv(output_dir / "evaluation_vector_coverage.csv", index=False, encoding="utf-8-sig")
-
     suffix = "" if args.split == "dev" else "_test"
-    metrics_path = output_dir / f"clustering_metrics{suffix}.csv"
-    negative_path = output_dir / f"negative_silhouette_cases{suffix}.csv"
-    metrics.to_csv(metrics_path, index=False, encoding="utf-8-sig")
-    negative.to_csv(negative_path, index=False, encoding="utf-8-sig")
-
+    for name, data in [
+        ("clustering_metrics", metrics),
+        ("negative_silhouette_cases", negative),
+        ("evaluation_vector_coverage", coverage),
+    ]:
+        data.to_csv(output_dir / f"{name}{suffix}.csv", index=False, encoding="utf-8-sig")
     if args.split == "dev":
-        comparison = aggregate_experiment_results(metrics)
-        comparison.to_csv(
-            output_dir / "experiment_comparison.csv", index=False, encoding="utf-8-sig"
-        )
-        selection = select_candidate_configuration(comparison)
-        with (output_dir / "selected_configuration.json").open("w", encoding="utf-8") as file:
-            json.dump(selection, file, ensure_ascii=False, indent=2)
-        if not comparison.empty:
-            comparison.to_csv(
-                output_dir / "selection_candidates.csv", index=False, encoding="utf-8-sig"
-            )
-
-    LOGGER.info("Metrics saved: %s", metrics_path)
-    LOGGER.info("Negative silhouette cases saved: %s", negative_path)
+        comparison, selection = save_comparison(output_dir / "clustering_metrics.csv", output_dir)
+        if args.require_full_grid and (
+            len(comparison) != 81 or len(selection["per_experiment_best"]) != 9
+        ):
+            raise ValueError("Thiếu tổ hợp hợp lệ. Xem trạng thái trong clustering_metrics.csv.")
+        export_selected(frame, metrics, selection, output_dir)
+    LOGGER.info(
+        "%s | %d runs | %d negative silhouettes | %s",
+        args.split,
+        len(metrics),
+        len(negative),
+        output_dir,
+    )
 
 
 if __name__ == "__main__":

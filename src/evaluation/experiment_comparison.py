@@ -1,147 +1,139 @@
+"""TV3. Aggregate repeated runs, choose K on Dev and keep actual seed labels separate."""
+
 from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Dict, Optional
 
 import numpy as np
 import pandas as pd
 
-
+KEYS = ["split", "vectorization", "algorithm", "k"]
 METRICS = (
     "compactness_cosine",
     "separation_cosine",
     "silhouette_cosine",
     "negative_silhouette_rate",
 )
+# Table 3.1 of the project outline.
+EXPERIMENTS = {
+    ("tfidf", "kmeans"): "T1",
+    ("tfidf", "agglomerative"): "T2",
+    ("word2vec", "kmeans"): "T3",
+    ("word2vec", "agglomerative"): "T4",
+    ("phobert", "kmeans"): "T5",
+    ("phobert", "agglomerative"): "T6",
+    ("tfidf", "kmedoids"): "T7",
+    ("word2vec", "kmedoids"): "T8",
+    ("phobert", "kmedoids"): "T9",
+}
 
 
 def aggregate_experiment_results(metrics_frame: pd.DataFrame) -> pd.DataFrame:
-    required = {"vectorization", "algorithm", "k", "seed", "split"}
-    missing = required - set(metrics_frame.columns)
+    required = set(KEYS + ["seed", "silhouette_cosine"])
+    missing = required.difference(metrics_frame.columns)
     if missing:
-        raise ValueError(f"metrics DataFrame thiếu cột: {sorted(missing)}")
-
+        raise ValueError(f"Thiếu cột {sorted(missing)}.")
     frame = metrics_frame.copy()
-    if "status" in frame.columns:
-        frame = frame.loc[frame["status"].eq("ok")].copy()
-    if frame.empty:
-        return pd.DataFrame()
+    if frame[KEYS + ["seed"]].isna().any().any() or frame.duplicated(KEYS + ["seed"]).any():
+        raise ValueError("Khóa kết quả thiếu hoặc trùng seed trong một cấu hình.")
+    ok = np.isfinite(frame["silhouette_cosine"])
+    if "status" in frame:
+        ok &= frame["status"].eq("ok")
+    fields = [
+        c
+        for c in (
+            *METRICS,
+            "elapsed_seconds",
+            "clustering_seconds",
+            "n_samples",
+            "n_clusters",
+            "n_singleton_clusters",
+            "n_negative_silhouette",
+            "min_cluster_size",
+            "median_cluster_size",
+            "max_cluster_size",
+        )
+        if c in frame
+    ]
+    frame["_ok"] = ok.astype(int)
+    frame[fields] = frame[fields].where(ok, axis=0)
+    agg = {"n_runs": ("_ok", "sum"), "n_attempted": ("seed", "size")}
+    for name in fields:
+        agg[name + "_mean"] = (name, "mean")
+        if name in METRICS or name.endswith("_seconds"):
+            agg[name + "_std"] = (name, "std")
+    # Keep a record of incomplete configurations but do not rank them.
+    out = frame.groupby(KEYS, as_index=False).agg(**agg)
+    out["eligible"] = out["n_runs"].eq(out["n_attempted"]) & out["n_runs"].gt(0)
+    out["experiment_id"] = [
+        EXPERIMENTS.get(key, "") for key in zip(out["vectorization"], out["algorithm"])
+    ]
+    return out.sort_values(["split", "experiment_id", "k"]).reset_index(drop=True)
 
-    aggregations = {}
-    for metric in METRICS:
-        if metric in frame.columns:
-            aggregations[f"{metric}_mean"] = (metric, "mean")
-            aggregations[f"{metric}_std"] = (metric, "std")
-    for optional in (
-        "n_samples", "n_clusters", "n_singleton_clusters", "n_negative_silhouette",
-        "min_cluster_size", "median_cluster_size", "max_cluster_size",
-    ):
-        if optional in frame.columns:
-            aggregations[f"{optional}_mean"] = (optional, "mean")
-    if "elapsed_seconds" in frame.columns:
-        aggregations["elapsed_seconds_mean"] = ("elapsed_seconds", "mean")
-        aggregations["elapsed_seconds_std"] = ("elapsed_seconds", "std")
 
-    grouped = (
-        frame.groupby(["split", "vectorization", "algorithm", "k"], dropna=False)
-        .agg(**aggregations)
-        .reset_index()
+def rank_dev(comparison: pd.DataFrame) -> pd.DataFrame:
+    if comparison.empty:
+        return comparison.copy()
+    if "split" not in comparison:
+        raise ValueError("Comparison thiếu cột split.")
+    if "silhouette_cosine_mean" not in comparison:
+        return comparison.iloc[:0].copy()
+    # Only Dev can determine the ranking, including older files labelled "Dev".
+    dev = comparison["split"].astype(str).str.strip().str.lower().eq("dev")
+    valid = dev & np.isfinite(comparison["silhouette_cosine_mean"])
+    if "eligible" in comparison:
+        valid &= comparison["eligible"].eq(True)
+    return (
+        comparison.loc[valid]
+        .sort_values(
+            ["silhouette_cosine_mean", "k", "vectorization", "algorithm"],
+            ascending=[False, True, True, True],
+            kind="stable",
+        )
+        .reset_index(drop=True)
     )
-    run_counts = (
-        frame.groupby(["split", "vectorization", "algorithm", "k"], dropna=False)["seed"]
-        .nunique()
-        .rename("n_runs")
-        .reset_index()
-    )
-    grouped = grouped.merge(
-        run_counts,
-        on=["split", "vectorization", "algorithm", "k"],
-        how="left",
-        validate="one_to_one",
-    )
-    return grouped.sort_values(
-        ["split", "vectorization", "algorithm", "k"]
-    ).reset_index(drop=True)
 
 
 def best_k_by_experiment(comparison: pd.DataFrame) -> pd.DataFrame:
-    if comparison.empty:
-        return pd.DataFrame()
-    valid = comparison.loc[
-        comparison.get("silhouette_cosine_mean", pd.Series(index=comparison.index, dtype=float)).notna()
-    ].copy()
-    if valid.empty:
-        return pd.DataFrame()
-    # Primary criterion: highest mean dev Silhouette. Tie-break: smaller K.
-    valid = valid.sort_values(
-        ["vectorization", "algorithm", "silhouette_cosine_mean", "k"],
-        ascending=[True, True, False, True],
-        kind="stable",
-    )
-    return valid.groupby(["vectorization", "algorithm"], as_index=False).first()
+    ranked = rank_dev(comparison)
+    # Keep the full winning row, including missing standard deviations for single runs.
+    return ranked.drop_duplicates(["vectorization", "algorithm"]).reset_index(drop=True)
 
 
-def select_candidate_configuration(comparison: pd.DataFrame) -> Dict:
-    best_by_experiment = best_k_by_experiment(comparison)
-    if best_by_experiment.empty:
+def select_candidate_configuration(comparison: pd.DataFrame) -> dict:
+    best = best_k_by_experiment(comparison)
+    if best.empty:
         return {
             "selection_status": "not_available",
-            "reason": "Không có cấu hình hợp lệ để lựa chọn trên Dev.",
+            "selection_split": "dev",
             "global_candidate": None,
             "per_experiment_best": [],
         }
-
-    ordered = best_by_experiment.sort_values(
-        ["silhouette_cosine_mean", "k"],
-        ascending=[False, True],
-        kind="stable",
-    )
-    candidate = ordered.iloc[0].to_dict()
-
-    def json_safe(value):
-        if pd.isna(value):
-            return None
-        if isinstance(value, (np.integer,)):
-            return int(value)
-        if isinstance(value, (np.floating,)):
-            return float(value)
-        return value
-
-    candidate = {key: json_safe(value) for key, value in candidate.items()}
-    per_experiment = []
-    for _, row in best_by_experiment.iterrows():
-        per_experiment.append({key: json_safe(value) for key, value in row.to_dict().items()})
-
+    records = best.astype(object).where(best.notna(), None).to_dict(orient="records")
     return {
-        "selection_status": "metric_based_candidate_requires_qualitative_review",
+        "selection_status": "selected_on_dev",
         "selection_split": "dev",
-        "primary_criterion": "highest mean cosine Silhouette",
+        "primary_criterion": "highest mean cosine Silhouette across seeds",
         "tie_break": "smaller K",
-        "secondary_review_required": [
-            "Compactness and Separation",
-            "minimum and maximum cluster sizes",
-            "stability across seeds",
-            "caption/keyword interpretability",
-            "retrieval coverage and query latency",
-        ],
-        "warning": (
-            "Đây là ứng viên theo chỉ số nội tại trên Dev, chưa phải cấu hình triển khai cuối "
-            "cho đến khi rà soát nội dung cụm và Retrieval."
-        ),
-        "global_candidate": candidate,
-        "per_experiment_best": per_experiment,
+        "global_candidate": records[0],
+        "per_experiment_best": records,
+        "warning": "Chọn trên Dev theo điểm trung bình. Nhãn bàn giao thuộc một seed cụ thể.",
     }
 
 
 def save_comparison(metrics_csv: Path, output_dir: Path):
-    metrics_csv, output_dir = Path(metrics_csv), Path(output_dir)
-    metrics = pd.read_csv(metrics_csv)
-    comparison = aggregate_experiment_results(metrics)
+    output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
-    comparison_path = output_dir / "experiment_comparison.csv"
-    comparison.to_csv(comparison_path, index=False, encoding="utf-8-sig")
+    comparison = aggregate_experiment_results(pd.read_csv(metrics_csv))
     selection = select_candidate_configuration(comparison)
-    with (output_dir / "selected_configuration.json").open("w", encoding="utf-8") as file:
-        json.dump(selection, file, ensure_ascii=False, indent=2)
+    for name, frame in [
+        ("experiment_comparison", comparison),
+        ("selection_candidates", rank_dev(comparison)),
+        ("best_configuration_by_algorithm_vectorization", best_k_by_experiment(comparison)),
+    ]:
+        frame.to_csv(output_dir / f"{name}.csv", index=False, encoding="utf-8-sig")
+    (output_dir / "selected_configuration.json").write_text(
+        json.dumps(selection, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8"
+    )
     return comparison, selection
