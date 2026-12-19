@@ -1,5 +1,4 @@
-"""Starter file. Owner: TV4 – Ngọc Minh."""
-
+"""Topic keyword extraction using c-TF-IDF. Owner: TV4 – Ngọc Minh."""
 
 import numpy as np
 import pandas as pd
@@ -11,98 +10,59 @@ def extract_keywords(
     cluster_labels,
     top_n=10,
     ngram_range=(1, 2),
-    stop_words=None
+    stop_words=None,
 ):
-    # 1. Kiem tra du lieu dau vao
     if len(texts) != len(cluster_labels):
         raise ValueError("texts va cluster_labels phai co cung do dai.")
-
     if len(texts) == 0:
         raise ValueError("Danh sach texts khong duoc rong.")
-
     if top_n < 1:
         raise ValueError("top_n phai lon hon 0.")
-
     if any(pd.isna(label) for label in cluster_labels):
         raise ValueError("cluster_labels khong duoc chua gia tri thieu.")
 
-    # 2. Tao DataFrame de ket hop van ban va nhan cum
-    data = pd.DataFrame({
-        "text": texts,
-        "cluster_id": cluster_labels
-    })
-
+    data = pd.DataFrame({"text": texts, "cluster_id": cluster_labels})
     data["text"] = data["text"].fillna("").astype(str)
 
-    # 3. Gom van ban theo tung cum
-    cluster_docs = data.groupby(
-        "cluster_id",
-        sort=False
-    )["text"].apply(lambda x: " ".join(x)).reset_index()
+    cluster_docs = (
+        data.groupby("cluster_id", sort=True)["text"]
+        .apply(lambda x: " ".join(x))
+        .reset_index()
+    )
 
-    # 4. Dem tan suat tu trong tung cum
     vectorizer = CountVectorizer(
         ngram_range=ngram_range,
-        stop_words=stop_words
+        stop_words=stop_words,
+        token_pattern=r"(?u)\b\w+\b",  # Giữ được từ ghép kiểu tai_nghe
     )
-
-    count_matrix = vectorizer.fit_transform(
-        cluster_docs["text"]
-    )
-
+    count_matrix = vectorizer.fit_transform(cluster_docs["text"])
     terms = vectorizer.get_feature_names_out()
 
-    # 5. Tinh tong so tu cua tung cum
-    words_per_cluster = np.asarray(
-        count_matrix.sum(axis=1)
-    ).ravel()
+    # Chặn lỗi chia cho 0 nếu có cụm toàn chuỗi rỗng
+    words_per_cluster = np.asarray(count_matrix.sum(axis=1)).ravel().astype(float)
+    inv_words = np.where(words_per_cluster > 0, 1.0 / words_per_cluster, 0.0)
+    tf = count_matrix.multiply(inv_words[:, np.newaxis])
 
-    # 6. Tinh TF
-    tf = count_matrix.multiply(
-        (1 / words_per_cluster)[:, np.newaxis]
-    )
+    average_words = words_per_cluster.mean() if words_per_cluster.size else 1.0
+    total_term_frequency = np.asarray(count_matrix.sum(axis=0)).ravel().astype(float)
+    idf = np.log(1.0 + average_words / np.maximum(total_term_frequency, 1.0))
 
-    # 7. Tinh IDF
-    average_words = words_per_cluster.mean()
+    ctfidf = tf.multiply(idf).tocsr()
 
-    total_term_frequency = np.asarray(
-        count_matrix.sum(axis=0)
-    ).ravel()
-
-    idf = np.log(
-        1 + average_words / total_term_frequency
-    )
-
-    # 8. Tinh trong so c-TF-IDF
-    ctfidf = tf.multiply(idf)
-    # Chuyển COO sang CSR để có thể truy cập từng hàng
-    ctfidf = ctfidf.tocsr()
-
-    # 9. Lay top_n tu khoa cua tung cum
     results = []
-
     for i, cluster_id in enumerate(cluster_docs["cluster_id"]):
-        scores = np.asarray(
-            ctfidf[i].toarray()
-        ).ravel()
-
+        scores = np.asarray(ctfidf[i].toarray()).ravel()
         top_indices = np.argsort(scores)[::-1][:top_n]
-
         rank = 1
-
         for index in top_indices:
             if scores[index] <= 0:
                 continue
-
             results.append({
                 "cluster_id": cluster_id,
                 "keyword": terms[index],
-                "weight": scores[index],
-                "rank": rank
+                "weight": float(scores[index]),
+                "rank": rank,
             })
-
             rank += 1
 
-    # 10. Tra ve DataFrame
-    return pd.DataFrame(results)
-
+    return pd.DataFrame(results, columns=["cluster_id", "keyword", "weight", "rank"])
