@@ -1,3 +1,4 @@
+
 # Python cache
 __pycache__/
 *.py[cod]
@@ -8,6 +9,11 @@ __pycache__/
 venv/
 ENV/
 
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
 # Testing and linting cache
 .pytest_cache/
 .mypy_cache/
@@ -15,17 +21,40 @@ ENV/
 .coverage
 htmlcov/
 
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
 # Build files
 build/
 dist/
 *.egg-info/
 
-# Generated experiment outputs
-artifacts/*
-!artifacts/eda/
-# Regenerable data exports and collection checkpoint
-data/raw/checkpoint.jsonl
-data/raw/*.xlsx
-data/processed/*.xlsx
-reports/
+# Ignore temporary experiment outputs
+/artifacts/*
+
+# Keep official experiment artifacts
+!/artifacts/eda/
+!/artifacts/vectors/
+!/artifacts/vectorizers/
+!/artifacts/clustering_core_retest/
+!/artifacts/evaluation_core_retest/
+!/artifacts/topics_core_retest/
+!/artifacts/app_dev/
+
+# Regenerable data exports
+/data/raw/checkpoint.jsonl
+/data/raw/*.xlsx
+/data/processed/*.xlsx
+
+# Temporary reports and logs
+/reports/
 *.log
+*.tmp
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
