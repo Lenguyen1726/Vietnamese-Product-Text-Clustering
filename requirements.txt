@@ -1,14 +1,31 @@
-pandas>=2.0
-numpy
-scipy
-scikit-learn>=1.3
-joblib
+
+# Recommended Python: 3.12
+
+# Numerical computing and machine learning
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+
+# Data collection and processing
 requests
 openpyxl
-matplotlib
 nltk
-pyvi
+pyvi==0.1.1
+
+# NLP vectorization
+gensim==4.4.0
+
+# PhoBERT-based Vietnamese Bi-Encoder
+torch>=2.1
+transformers>=4.38,<5.0
+sentence-transformers>=2.7,<4.0
+
+# EDA and topic visualization
+matplotlib
 wordcloud
 tabulate
-gensim==4.4.0
+
+# Testing
 pytest>=7.4
