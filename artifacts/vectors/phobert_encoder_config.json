@@ -1,0 +1,24 @@
+{
+  "config": {
+    "model_name": "bkai-foundation-models/vietnamese-bi-encoder",
+    "revision": null,
+    "batch_size": 8,
+    "max_seq_length": 256,
+    "device": "cpu",
+    "normalize_embeddings": true,
+    "show_progress_bar": true
+  },
+  "resolved_model_commit_or_path": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+  "embedding_dimension": 768,
+  "pooling": "model-card SentenceTransformer masked mean pooling",
+  "word_segmenter": "PyVi ViTokenizer unless text column is already segmented",
+  "l2_normalized": true,
+  "n_rows": 2500,
+  "n_valid_rows": 2500,
+  "n_invalid_rows": 0,
+  "input_csv": "data\\processed\\listings_clean.csv",
+  "text_column": "clean_text",
+  "python_version": "3.10.9",
+  "sentence_transformers_version": "3.4.1",
+  "torch_version": "2.14.1+cpu"
+}

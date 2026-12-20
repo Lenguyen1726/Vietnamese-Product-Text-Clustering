@@ -1,0 +1,7 @@
+﻿cluster_id,caption,support_count,needs_review,title_count,title_weight,example_ids,run_id
+0,loa bluetooth,18,False,18,0.032186245739253175,ct135371292|ct136134027|ct136265225,word2vec_kmeans_k6_seed0
+1,máy ảnh,107,False,95,0.08354451689808559,ct133790939|ct134604625|ct134822122,word2vec_kmeans_k6_seed0
+2,camera an ninh,24,False,24,0.016213719240903268,ct136241067|ct136242607|ct136242785,word2vec_kmeans_k6_seed0
+3,máy tính,172,False,85,0.017125076445268624,ct114954260|ct123817976|ct126720144,word2vec_kmeans_k6_seed0
+4,apple ipad,62,False,62,0.02259499591444324,ct132091689|ct134842607|ct135651143,word2vec_kmeans_k6_seed0
+5,bàn phím,28,False,21,0.017829124542913473,ct136282142|ct136286165|ct136289043,word2vec_kmeans_k6_seed0

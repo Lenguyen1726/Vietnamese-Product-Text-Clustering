@@ -1,0 +1,42 @@
+﻿check,passed,detail
+dataset có đủ cột bắt buộc,True,
+listing_id không rỗng,True,0 dòng rỗng
+listing_id không trùng,True,0 dòng trùng
+tokens không rỗng,True,0 dòng rỗng
+clean_text không rỗng,True,0 dòng rỗng
+category_group khớp category,True,0 dòng lệch
+số dòng dataset = số dòng splits,True,2500 vs 2500
+listing_id trong splits không trùng,True,0 dòng trùng
+dataset và splits cùng tập listing_id,True,"chỉ có ở dataset: 0, chỉ có ở splits: 0"
+dataset và splits cùng thứ tự dòng,True,
+giá trị split hợp lệ (train/dev/test),True,
+category_group của dataset và splits trùng nhau,True,
+mỗi nhóm danh mục có mặt ở cả train/dev/test,True,
+[tfidf] số dòng ma trận = số dòng mapping,True,2500 vs 2500
+[tfidf] số dòng ma trận = số dòng dataset,True,2500 vs 2500
+[tfidf] listing_id và thứ tự dòng khớp dataset,True,
+[tfidf] row_index chạy 0..N-1 đúng thứ tự,True,
+[tfidf] split trong mapping khớp dataset,True,
+[tfidf] ma trận không có NaN/Inf,True,
+[tfidf] số vector toàn 0 (thông tin),True,0 dòng
+[word2vec] số dòng ma trận = số dòng mapping,True,2500 vs 2500
+[word2vec] số dòng ma trận = số dòng dataset,True,2500 vs 2500
+[word2vec] listing_id và thứ tự dòng khớp dataset,True,
+[word2vec] row_index chạy 0..N-1 đúng thứ tự,True,
+[word2vec] split trong mapping khớp dataset,True,
+[word2vec] ma trận không có NaN/Inf,True,
+[word2vec] số vector toàn 0 (thông tin),True,0 dòng
+[phobert] số dòng ma trận = số dòng mapping,True,2500 vs 2500
+[phobert] số dòng ma trận = số dòng dataset,True,2500 vs 2500
+[phobert] listing_id và thứ tự dòng khớp dataset,True,
+[phobert] row_index chạy 0..N-1 đúng thứ tự,True,
+[phobert] split trong mapping khớp dataset,True,
+[phobert] ma trận không có NaN/Inf,True,
+[phobert] số vector toàn 0 (thông tin),True,0 dòng
+"tfidf và word2vec cùng listing_id, cùng thứ tự",True,
+tfidf và word2vec cùng số dòng,True,2500 vs 2500
+"tfidf và phobert cùng listing_id, cùng thứ tự",True,
+tfidf và phobert cùng số dòng,True,2500 vs 2500
+"word2vec có chiều (n, 100)",True,"(2500, 100)"
+"phobert có chiều (n, 768)",True,"(2500, 768)"
+từ vựng TF-IDF phủ >= 90% trong từ vựng Word2Vec (cùng cột tokens),True,"{'tfidf_unigrams': 4026, 'in_word2vec_vocab': 4026, 'coverage': 1.0}"

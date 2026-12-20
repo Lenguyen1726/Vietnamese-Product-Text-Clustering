@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-12-19T17:39:03",
+  "n_rows": 2500,
+  "seed": 42,
+  "row_order": "giống listings_clean.csv và splits.csv; khóa đối chiếu là listing_id",
+  "matrices": {
+    "tfidf": {
+      "shape": [
+        2500,
+        15431
+      ],
+      "sparse": true,
+      "n_valid": 2500
+    },
+    "word2vec": {
+      "shape": [
+        2500,
+        100
+      ],
+      "sparse": false,
+      "n_valid": 2500
+    },
+    "phobert": {
+      "shape": [
+        2500,
+        768
+      ],
+      "sparse": false,
+      "n_valid": 2500
+    }
+  },
+  "missing": []
+}
