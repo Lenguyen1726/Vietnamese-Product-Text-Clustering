@@ -8,11 +8,6 @@ Vietnamese-Product-Text-Clustering/
 ├── requirements-app.txt
 ├── Chay_VietCluster.bat
 ├── .gitignore
-├── docs/
-│   ├── APP_GUIDE.md
-│   ├── DATA_DICTIONARY.md
-│   ├── EXPERIMENT_PROTOCOL.md
-│   └── INTERFACE_CONTRACT.md
 ├── data/
 │   ├── raw/
 │   └── processed/
