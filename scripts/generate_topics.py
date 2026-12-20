@@ -64,7 +64,7 @@ def main():
         cfg = json.loads(config_path.read_text(encoding="utf-8")).get("global_candidate") or {}
         vectorization = vectorization or cfg.get("vectorization")
         algorithm = algorithm or cfg.get("algorithm")
-        k = k if k is not None else int(cfg.get("k"))
+        k = k if k is not None else cfg.get("k")
 
     if not vectorization or not algorithm or k is None:
         raise ValueError(
@@ -73,7 +73,7 @@ def main():
 
     # 2. Xác định file labels
     labels_path = Path(args.labels_file) if args.labels_file else (
-        PROJECT_ROOT / "artifacts" / "clustering" / f"{algorithm}_labels.csv"
+        config_path.parent / "selected_train_labels.csv"
     )
     if not labels_path.exists():
         raise FileNotFoundError(f"Không tìm thấy file labels: {labels_path}")
@@ -86,7 +86,9 @@ def main():
         & (labels_df["k"].astype(int) == int(k))
         & (labels_df["seed"].astype(int) == int(args.seed))
     )
-    subset = labels_df.loc[mask, ["listing_id", "cluster_id"]].drop_duplicates("listing_id")
+    subset = labels_df.loc[mask, ["listing_id", "cluster_id"]].copy()
+    if subset.listing_id.duplicated().any():
+        raise ValueError("Trùng listing_id trong nhãn Train.")
     if subset.empty:
         raise ValueError(
             f"Không tìm thấy dữ liệu train cho {vectorization}/{algorithm}/k={k}/seed={args.seed} "
@@ -105,11 +107,15 @@ def main():
     )
     X_all, meta = aligned[vectorization]
 
-    merged = meta[["listing_id", "row_index_aligned"]].merge(subset, on="listing_id", how="inner")
+    merged = meta.loc[meta.split.eq("train"), ["listing_id", "row_index_aligned"]].merge(subset, on="listing_id", how="inner", validate="one_to_one")
+    if len(merged) != len(subset):
+        raise ValueError("Nhãn Train không khớp mapping vector.")
     merged = merged.merge(
-        listings[["listing_id", "clean_text"]], on="listing_id", how="left"
+        listings[["listing_id", "clean_text"]], on="listing_id", how="left", validate="one_to_one"
     )
-    texts = merged["clean_text"].fillna("").astype(str).tolist()
+    if merged.clean_text.isna().any():
+        raise ValueError("Thiếu văn bản tương ứng với nhãn Train.")
+    texts = merged["clean_text"].astype(str).tolist()
     cluster_labels = merged["cluster_id"].astype(int).tolist()
     listing_ids = merged["listing_id"].astype(str).tolist()
     X_train = X_all[merged["row_index_aligned"].to_numpy()]
@@ -128,7 +134,9 @@ def main():
         captions_df = add_llm_captions(captions_df, keywords_df, representatives_df)
 
     font_path = args.font_path or _find_vietnamese_font()
-    generate_wordclouds(keywords_df, output_dir=out_dir / "wordclouds", font_path=font_path)
+    clouds = generate_wordclouds(keywords_df, output_dir=out_dir / "wordclouds", font_path=font_path)
+    if set(clouds) != set(cluster_labels):
+        raise ValueError("Có cụm không có từ khóa hợp lệ để tạo WordCloud.")
 
     # 5. Lưu kết quả
     keywords_df.to_csv(out_dir / "keywords.csv", index=False, encoding="utf-8-sig")

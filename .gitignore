@@ -1,4 +1,4 @@
-﻿# Python cache
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
@@ -23,3 +23,9 @@ dist/
 # Generated experiment outputs
 artifacts/*
 !artifacts/eda/
+# Regenerable data exports and collection checkpoint
+data/raw/checkpoint.jsonl
+data/raw/*.xlsx
+data/processed/*.xlsx
+reports/
+*.log

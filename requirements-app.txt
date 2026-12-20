@@ -1,0 +1,8 @@
+# Python 3.10 or 3.12, local UI + reproducible generation of app tables
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+pyvi==0.1.1
+gensim==4.4.0

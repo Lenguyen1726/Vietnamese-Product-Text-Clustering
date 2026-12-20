@@ -126,6 +126,10 @@ class RetrievalIndex:
             raise ValueError(f"X có shape {X.shape} nhưng mapping có {len(mapping)} dòng.")
         mapping["listing_id"] = mapping["listing_id"].astype(str)
         listings["listing_id"] = listings["listing_id"].astype(str)
+        if mapping["listing_id"].duplicated().any() or listings["listing_id"].duplicated().any():
+            raise ValueError("listing_id trùng lặp.")
+        if "row_index" in mapping and not np.array_equal(pd.to_numeric(mapping["row_index"]).to_numpy(), np.arange(len(mapping))):
+            raise ValueError("Mapping không đúng thứ tự row_index.")
         missing = ~mapping["listing_id"].isin(listings["listing_id"])
         if missing.any():
             raise ValueError(f"{int(missing.sum())} listing_id trong mapping không có trong listings_clean.csv")
@@ -153,10 +157,24 @@ class RetrievalIndex:
 
         # --- nhãn cụm: K-Means k=6, seed=0 qua fit_predict của kmeans.py ---
         self.labels = np.full(len(self.ids), -1, dtype=int)
-        self.labels[self.valid] = fit_predict(X[self.valid], n_clusters=k, random_state=seed)
-        self.centroids = np.vstack(
-            [self.Xn[self.labels == c].mean(axis=0) for c in range(k)]
-        )
+        splits = pd.read_csv(ROOT / "data/processed/splits.csv", dtype={"listing_id": str})
+        if splits.listing_id.duplicated().any():
+            raise ValueError("Split có listing_id trùng.")
+        split = splits.set_index("listing_id")["split"].reindex(self.ids)
+        if split.isna().any():
+            raise ValueError("Thiếu split cho listing_id.")
+        if not split.isin(["train", "dev", "test"]).all():
+            raise ValueError("Split không hợp lệ.")
+        self.splits = split.to_numpy()
+        self.train_mask = split.eq("train").to_numpy()
+        train = self.valid & self.train_mask
+        self.labels[train] = fit_predict(self.Xn[train], n_clusters=k, random_state=seed)
+        if len(np.unique(self.labels[train])) != k:
+            raise ValueError("Số cụm Train không bằng K.")
+        self.centroids = np.vstack([self.Xn[train & (self.labels == c)].mean(axis=0) for c in range(k)])
+        # Dev/Test are assigned to frozen Train centroids, never fitted.
+        outside = self.valid & ~train
+        self.labels[outside] = np.argmin(((self.Xn[outside, None, :] - self.centroids[None, :, :]) ** 2).sum(axis=2), axis=1)
 
     # ----- tiện ích -----
     def _assign_cluster(self, q_vec: np.ndarray) -> int:
@@ -214,6 +232,8 @@ class RetrievalIndex:
         query_id  : listing_id của sản phẩm truy vấn (dùng vector có sẵn).
         query_text: văn bản truy vấn mới (tách từ bằng PyVi, vector hóa bằng model Word2Vec).
         """
+        if not isinstance(top_k, (int, np.integer)) or top_k < 1:
+            raise ValueError("top_k phải là số nguyên dương.")
         if mode not in ("global", "cluster"):
             raise ValueError("mode phải là 'global' hoặc 'cluster'.")
         if (query_id is None) == (query_text is None):
@@ -242,7 +262,7 @@ class RetrievalIndex:
 
         # --- cosine similarity (vector đã chuẩn hóa L2 nên tích vô hướng = cosine) ---
         sims = (self.Xn @ q_vec).astype(np.float64)
-        allowed = self.valid.copy()
+        allowed = self.valid & self.train_mask
         if q_idx is not None:
             allowed[q_idx] = False
         if mode == "cluster":
@@ -300,7 +320,7 @@ def search_top5_global(
     index: Optional[RetrievalIndex] = None,
     top_k: int = TOP_K,
 ) -> SearchResponse:
-    """Top 5 sản phẩm giống nhất trên TOÀN BỘ danh mục."""
+    """Top 5 sản phẩm giống nhất trên toàn danh mục Train."""
     return (index or get_index()).search("global", query_id, query_text, top_k)
 
 
@@ -322,10 +342,12 @@ def _precision(df: pd.DataFrame, category: str) -> float:
     return float((df["category_group"] == category).mean()) if len(df) else np.nan
 
 
-def run_retrieval_experiment(index: RetrievalIndex, top_k: int = TOP_K):
-    """Dùng từng sản phẩm hợp lệ làm truy vấn, so sánh Top-k toàn danh mục và trong cụm."""
+def run_retrieval_experiment(index: RetrievalIndex, top_k: int = TOP_K, *, query_split="dev", allow_test=False):
+    """Dùng truy vấn Dev mặc định, ứng viên chỉ thuộc Train."""
+    if query_split not in ("dev", "test") or (query_split == "test" and not allow_test):
+        raise ValueError("Chỉ đánh giá Dev mặc định; Test cần cho phép rõ ràng.")
     long_frames, rows = [], []
-    for q in np.flatnonzero(index.valid):
+    for q in np.flatnonzero(index.valid & (index.splits == query_split)):
         qid, qcat, qcluster = index.ids[q], index.groups[q], int(index.labels[q])
         resp = {m: index.search(m, query_id=qid, top_k=top_k) for m in ("global", "cluster")}
 
@@ -350,6 +372,8 @@ def run_retrieval_experiment(index: RetrievalIndex, top_k: int = TOP_K):
             row[f"{m}_dups"] = resp[m].n_excluded_duplicates
         rows.append(row)
 
+    if not rows:
+        raise ValueError("Không có truy vấn hợp lệ.")
     per_query = pd.DataFrame(rows)
     results = pd.concat(long_frames, ignore_index=True)
     results["cosine_similarity"] = results["cosine_similarity"].round(6)
@@ -399,6 +423,7 @@ def run_sanity_checks(index: RetrievalIndex) -> pd.DataFrame:
 
     returned = set(g.results["listing_id"]) | set(c.results["listing_id"])
     add("không trả về chính sản phẩm truy vấn", qid not in returned)
+    add("ứng viên chỉ thuộc Train", all(index.train_mask[index.id_to_idx[lid]] for lid in returned))
     add("không còn biến thể gần trùng trong kết quả", not any(
         index._is_near_duplicate(q, index.token_sets[q], index.id_to_idx[lid]) for lid in returned
     ))
@@ -410,7 +435,7 @@ def run_sanity_checks(index: RetrievalIndex) -> pd.DataFrame:
     add("toàn danh mục trả đủ Top 5", len(g.results) == TOP_K and g.status == "ok")
 
     # --- cụm nhỏ hơn top_k -> không đủ sản phẩm ---
-    sizes = np.bincount(index.labels[index.valid], minlength=index.k)
+    sizes = np.bincount(index.labels[index.valid & index.train_mask], minlength=index.k)
     smallest = int(np.argmin(sizes))
     q_small = int(np.flatnonzero(index.labels == smallest)[0])
     r = index.search("cluster", query_id=index.ids[q_small], top_k=int(sizes[smallest]) + TOP_K)
@@ -455,7 +480,7 @@ def _print_example(index: RetrievalIndex, qid: str) -> None:
 def main() -> None:
     index = RetrievalIndex()
     n, n_valid = len(index.ids), int(index.valid.sum())
-    sizes = np.bincount(index.labels[index.valid], minlength=index.k)
+    sizes = np.bincount(index.labels[index.valid & index.train_mask], minlength=index.k)
     print(f"[index] {SELECTED_VECTORIZATION} + {SELECTED_ALGORITHM} k={index.k} seed={index.seed}")
     print(f"[index] {n:,} sản phẩm | vector hợp lệ: {n_valid:,} | kích thước cụm: {sizes.tolist()}")
 

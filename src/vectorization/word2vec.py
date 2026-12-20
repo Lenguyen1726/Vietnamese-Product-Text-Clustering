@@ -62,8 +62,8 @@ SANITY_WORDS = ["laptop", "máy_ảnh", "màn_hình", "chuột", "ram", "ssd", "
 # ---------------------------------------------------------------------------
 def load_data() -> pd.DataFrame:
     """Đọc listings_clean.csv và splits.csv, ghép theo listing_id."""
-    listings = pd.read_csv(LISTINGS_PATH, encoding="utf-8-sig")
-    splits = pd.read_csv(SPLITS_PATH, encoding="utf-8-sig")
+    listings = pd.read_csv(LISTINGS_PATH, encoding="utf-8-sig", dtype={"listing_id": str})
+    splits = pd.read_csv(SPLITS_PATH, encoding="utf-8-sig", dtype={"listing_id": str})
 
     df = listings.merge(
         splits[["listing_id", "split"]], on="listing_id", how="left", validate="1:1"
@@ -156,7 +156,7 @@ def compute_oov_stats(mapping: pd.DataFrame) -> pd.DataFrame:
             }
         )
 
-    by_split = mapping.groupby("split").apply(_stats, include_groups=False)
+    by_split = mapping.groupby("split")[["n_tokens", "n_oov", "has_vector", "oov_rate"]].apply(_stats)
     order = [s for s in ["train", "dev", "test"] if s in by_split.index]
     by_split = by_split.loc[order]
     total = _stats(mapping).to_frame("all").T

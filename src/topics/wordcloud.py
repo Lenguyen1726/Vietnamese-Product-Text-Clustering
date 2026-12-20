@@ -2,6 +2,7 @@
 
 
 from pathlib import Path
+import math
 from wordcloud import WordCloud
 
 
@@ -42,7 +43,7 @@ def generate_wordclouds(
             keyword = str(row["keyword"]).strip()
             weight = float(row["weight"])
 
-            if keyword and weight > 0:
+            if keyword and math.isfinite(weight) and weight > 0:
                 frequencies[keyword] = weight
 
         # Bỏ qua cụm không có từ khóa hợp lệ
@@ -57,7 +58,8 @@ def generate_wordclouds(
             background_color="white",
             font_path=font_path,
             max_words=max_words,
-            collocations=False
+            collocations=False,
+            random_state=0
         )
 
         wordcloud.generate_from_frequencies(frequencies)

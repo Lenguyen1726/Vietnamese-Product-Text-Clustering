@@ -141,7 +141,7 @@ def cross_checks(matrices, report_rows):
             cov = vocab_coverage_with_word2vec(joblib.load(config.VECTORIZER), joblib.load(W2V_MODEL))
             add("từ vựng TF-IDF phủ >= 90% trong từ vựng Word2Vec (cùng cột tokens)", cov["coverage"] >= 0.9, cov)
         except Exception as exc:  # thiếu/hỏng gensim thì không mở được model Word2Vec
-            add("từ vựng TF-IDF so với Word2Vec", True, f"bỏ qua vì không mở được model Word2Vec (cần gensim): {type(exc).__name__}")
+            add("từ vựng TF-IDF so với Word2Vec", False, f"không kiểm chứng được model Word2Vec: {type(exc).__name__}")
 
 
 def main():
@@ -164,6 +164,8 @@ def main():
     if "word2vec" in args.run:
         if gensim_available():
             run_word2vec()
+        elif args.strict:
+            raise RuntimeError("--strict: yêu cầu chạy lại Word2Vec nhưng Gensim không khả dụng.")
         elif W2V_MATRIX.exists() and W2V_MAPPING.exists():
             print("-> Bỏ qua huấn luyện Word2Vec, dùng ma trận Word2Vec có sẵn trong artifacts/vectors/ (vẫn được kiểm tra bên dưới).")
         else:
@@ -172,6 +174,8 @@ def main():
         try:
             run_phobert(args)
         except (ImportError, ModuleNotFoundError) as exc:
+            if args.strict:
+                raise
             print(f"CẢNH BÁO: không chạy được PhoBERT vì thiếu thư viện ({exc}). Bỏ qua bước này.")
 
     print("\n== 3. Kiểm tra thứ tự dòng và listing_id của các ma trận ==")

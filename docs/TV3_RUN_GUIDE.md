@@ -70,7 +70,7 @@ python -m scripts.run_clustering \
   --seeds 0,1,2
 ```
 
-Smoke test riêng Agglomerative trên PhoBERT (không thay cho 9 tổ hợp chính thức):
+Smoke test riêng Agglomerative trên PhoBERT (không thay cho 9 tổ hợp):
 
 ```bash
 python -m scripts.run_clustering \
@@ -115,7 +115,7 @@ python -m scripts.evaluate \
   --dev-comparison artifacts/evaluation/experiment_comparison.csv
 ```
 
-Lệnh test sẽ chỉ giữ K tốt nhất trên Dev cho từng cặp vectorization/algorithm. Không dùng kết quả Test để quay lại thay đổi K hoặc cấu hình đã khóa.
+Mã gốc của lệnh này dùng K tốt nhất riêng cho từng tổ hợp trên Dev. Mục 3.2.4 yêu cầu cùng K cho bảng so sánh, vì vậy không dùng đầu ra có nhiều K làm Bảng 3.4. Thống nhất quy trình trước khi mở Test. Không dùng kết quả Test để quay lại thay đổi K hoặc cấu hình đã khóa.
 
 ## 6. Lưu ý tài nguyên
 

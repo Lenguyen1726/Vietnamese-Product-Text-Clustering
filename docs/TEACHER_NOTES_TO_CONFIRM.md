@@ -2,11 +2,9 @@
 
 Tài liệu có một số ghi chú ở trang đầu và một số quy định được cụ thể hóa ở các chương sau. Bộ code TV3 ưu tiên phần phương pháp và phân công đã được chốt trong đề cương; các điểm dưới đây không được tự ý diễn giải thành yêu cầu mới.
 
-## 1. Sáu tổ hợp chính hay chín tổ hợp?
+## 1. Quy ước so sánh của nhóm
 
-- Ghi chú trang đầu đề cập 2 phương pháp gom cụm × 3 phương pháp biểu diễn = 6 tổ hợp.
-- Mục 3.1.1 sau đó quy định T1–T6 là sáu tổ hợp chính và T7–T9 là ba tổ hợp K-Medoids dùng làm đối chứng.
-- Vì vậy, runner hiện tại tạo đủ 9 tổ hợp, nhưng khi viết báo cáo cần phân biệt rõ 6 tổ hợp chính và 3 tổ hợp đối chứng.
+Chín tổ hợp T1–T9 được so sánh ngang hàng. Ma trận 3 × 3 gồm TF-IDF, Word2Vec, PhoBERT kết hợp lần lượt với K-Means, Agglomerative và K-Medoids. Mã tổ hợp giữ nguyên theo Bảng 3.1.
 
 ## 2. Ghi chú Fuzzy Clustering
 

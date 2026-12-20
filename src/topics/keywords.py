@@ -40,7 +40,7 @@ def extract_keywords(
 
     # Chặn lỗi chia cho 0 nếu có cụm toàn chuỗi rỗng
     words_per_cluster = np.asarray(count_matrix.sum(axis=1)).ravel().astype(float)
-    inv_words = np.where(words_per_cluster > 0, 1.0 / words_per_cluster, 0.0)
+    inv_words = np.divide(1.0, words_per_cluster, out=np.zeros_like(words_per_cluster), where=words_per_cluster > 0)
     tf = count_matrix.multiply(inv_words[:, np.newaxis])
 
     average_words = words_per_cluster.mean() if words_per_cluster.size else 1.0

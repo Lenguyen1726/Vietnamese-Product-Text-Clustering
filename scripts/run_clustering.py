@@ -211,8 +211,8 @@ def run_experiments(
                         dev_labels = _predict_dev(
                             algorithm, X_train, train_labels, X_dev
                         )
-                        if len(np.unique(train_labels)) < 2:
-                            raise ValueError("Kết quả train có ít hơn 2 cụm.")
+                        if len(np.unique(train_labels)) != k:
+                            raise ValueError("Số cụm Train thực tế khác K.")
                         run_id = f"{vectorization}_{algorithm}_k{k}_seed{seed}"
                         for split_name, split_meta, split_labels in (
                             ("train", train_meta, train_labels),
@@ -388,6 +388,8 @@ def main():
             "Không có cấu hình nào chạy thành công. Xem clustering_run_log.csv để biết lỗi."
         )
     LOGGER.info("Completed. Successful runs: %d", int((runs["status"] == "ok").sum()))
+    if not runs["status"].eq("ok").all():
+        raise RuntimeError("Có lượt thực nghiệm thất bại hoặc bị bỏ qua; xem clustering_run_log.csv.")
 
 
 if __name__ == "__main__":
