@@ -1,0 +1,2 @@
+﻿run_id,vectorization,algorithm,k,seed,n_train,n_dev,n_train_clusters,elapsed_seconds,status,error
+tfidf_kmeans_k10_seed0,tfidf,kmeans,10,0,1750,375,10,1.3853091000346467,ok,

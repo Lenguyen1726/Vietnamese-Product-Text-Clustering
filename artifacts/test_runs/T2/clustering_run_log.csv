@@ -1,0 +1,2 @@
+﻿run_id,vectorization,algorithm,k,seed,n_train,n_dev,n_train_clusters,elapsed_seconds,status,error
+tfidf_agglomerative_k7_seed0,tfidf,agglomerative,7,0,1750,375,7,0.31869470002129674,ok,

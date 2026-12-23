@@ -1,0 +1,30 @@
+{
+  "vectorizations": [
+    "tfidf"
+  ],
+  "algorithms": [
+    "agglomerative"
+  ],
+  "k_values": [
+    7
+  ],
+  "random_seeds": [
+    0
+  ],
+  "agglomerative_seeds": [
+    0
+  ],
+  "common_only": true,
+  "n_common_ids": 2500,
+  "include_test": true,
+  "normalization": "L2 per row",
+  "agglomerative": {
+    "linkage": "average",
+    "metric": "cosine"
+  },
+  "dev_assignment": {
+    "kmeans": "nearest train centroid by Euclidean distance",
+    "agglomerative": "minimum average cosine distance to train cluster members",
+    "kmedoids": "nearest train medoid by cosine distance"
+  }
+}

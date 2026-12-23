@@ -1,0 +1,2 @@
+﻿run_id,vectorization,algorithm,k,seed,n_train,n_dev,n_train_clusters,elapsed_seconds,status,error
+phobert_agglomerative_k2_seed0,phobert,agglomerative,2,0,1750,375,2,0.16095250006765127,ok,

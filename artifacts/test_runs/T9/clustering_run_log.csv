@@ -1,0 +1,2 @@
+﻿run_id,vectorization,algorithm,k,seed,n_train,n_dev,n_train_clusters,elapsed_seconds,status,error
+phobert_kmedoids_k3_seed0,phobert,kmedoids,3,0,1750,375,3,0.18065270001534373,ok,
